@@ -1,0 +1,21 @@
+[
+{"c":"W1PIG","f":145.29,"o":-0.6,"t":"100.0","m":"FM","g":"EK09jh","lat":19.32045,"lon":-99.22242,"city":"Wales, ME"},
+{"c":"WA1ZJL","f":147.375,"o":0.6,"t":"100.0","m":"FM","g":"EK09va","lat":19.03184,"lon":-98.23152,"city":"Springfield, ME"},
+{"c":"XE1AF","f":29.62,"o":0.0,"t":"103.5","m":"FM","g":"EK09jj","lat":19.39195,"lon":-99.16979,"city":"Ciudad de Mexico"},
+{"c":"XE1AF","f":147.3,"o":0.6,"t":"CC1","m":"DMR","g":"EK09kj","lat":19.39076,"lon":-99.164,"city":"Del Valle, Mexico, Mexico City"},
+{"c":"XE1ALE","f":145.41,"o":-0.6,"t":"100.0","m":"FM","g":"EK09kl","lat":19.48466,"lon":-99.12039,"city":"Ciudad de Mexico, CMX Mexico"},
+{"c":"XE1ALE","f":438.075,"o":-5.0,"t":"CC1","m":"DMR","g":"EK09kl","lat":19.48472,"lon":-99.12059,"city":"Mexico City, Mexico, Mexico City"},
+{"c":"XE1E","f":438.25,"o":-5.0,"t":"CC1","m":"DMR","g":"EK09jj","lat":19.382,"lon":-99.174,"city":"Mexico City, Mexico, Mexico City"},
+{"c":"XE1EFQ","f":433.55,"o":0.0,"t":"103.5","m":"FM","g":"EK09jh","lat":19.30722,"lon":-99.22583,"city":"Mexico City, CMX Mexico"},
+{"c":"XE1EFQ","f":438.225,"o":-5.0,"t":"CC1","m":"DMR","g":"EK09jh","lat":19.32343,"lon":-99.2164,"city":"Mexico City, Mexico, Mexico City"},
+{"c":"XE1EFQ","f":438.25625,"o":-5.0,"t":"CC1","m":"DMR","g":"EK09kk","lat":19.43713,"lon":-99.1305,"city":"Mexico City, Mexico, Mexico City"},
+{"c":"XE1EFQ","f":438.275,"o":-5.0,"t":"103.5","m":"FM","g":"EK09kk","lat":19.4259,"lon":-99.1504,"city":"Mexico City, CMX Mexico"},
+{"c":"XE1F","f":147.39,"o":0.6,"t":"167.9","m":"FM","g":"EK09jg","lat":19.264,"lon":-99.19,"city":"Tlalpan, Mexico City"},
+{"c":"XE1F","f":433.525,"o":12.0,"t":"CC0","m":"DMR","g":"EK09kj","lat":19.3839,"lon":-99.1446,"city":"None, Mexico, Mexico City"},
+{"c":"XE1F","f":438.05,"o":12.0,"t":"CC0","m":"DMR","g":"EK09kj","lat":19.3834,"lon":-99.1446,"city":"None, Mexico, Mexico City"},
+{"c":"XE1LM","f":147.41,"o":0.0,"t":"100","m":"FM","g":"EK09ji","lat":19.36905,"lon":-99.198,"city":"MEXICO CITY, CMX Mexico"},
+{"c":"XE1RCS","f":147.06,"o":0.6,"t":"103.5","m":"FM","g":"EK09km","lat":19.53267,"lon":-99.13081,"city":"Ciudad de Mexico, CMX Mexico"},
+{"c":"XE1TTS","f":146.97,"o":-0.6,"t":"103.5","m":"FM","g":"EK09kk","lat":19.45245,"lon":-99.14417,"city":"Tlatelolco 2, CDMX"},
+{"c":"XE1VP","f":147.51,"o":0.0,"t":"186.2","m":"FM","g":"EK09ji","lat":19.33337,"lon":-99.18737,"city":"Ciudad de Mexico, CMX Mexico"},
+{"c":"XE1ZAT","f":146.73,"o":-0.6,"t":"100","m":"FM","g":"EK09cg","lat":19.28211,"lon":-99.76232,"city":"Toluca, Mex Mexico"}
+]

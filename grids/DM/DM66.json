@@ -1,0 +1,17 @@
+[
+{"c":"KB0PMY","f":443.075,"o":5.0,"t":"100.0","m":"FM","g":"DM66na","lat":36.01497,"lon":-106.84585,"city":"Cuba, NM"},
+{"c":"KB5ITS","f":147.1,"o":0.6,"t":"100.0","m":"FM","g":"DM66cp","lat":36.64215,"lon":-107.78237,"city":"Bloomfield, NM"},
+{"c":"KF5PFO","f":146.76,"o":-0.6,"t":"CC5","m":"DMR","g":"DM66xu","lat":36.85978,"lon":-106.01893,"city":"Taos, New Mexico"},
+{"c":"KF5PFO","f":442.075,"o":5.0,"t":"","m":"D-STAR","g":"DM66xu","lat":36.85873,"lon":-106.01889,"city":"Tres Piedras, NM"},
+{"c":"NM5ML","f":147.22,"o":0.6,"t":"100.0","m":"FM","g":"DM66xu","lat":36.85974,"lon":-106.01891,"city":"Tres Piedras, NM"},
+{"c":"NM5ML","f":147.24,"o":0.6,"t":"67.0","m":"FM","g":"DM66na","lat":36.01363,"lon":-106.84448,"city":"Cuba, NM"},
+{"c":"NM5ML","f":147.28,"o":0.6,"t":"67.0","m":"FM","g":"DM66co","lat":36.60661,"lon":-107.80615,"city":"Bloomfield, NM"},
+{"c":"NM5SJ","f":145.43,"o":-0.6,"t":"136.5","m":"FM","g":"DM66mx","lat":36.99723,"lon":-106.97031,"city":"Dulce, NM"},
+{"c":"NM5SJ","f":145.49,"o":-0.6,"t":"100.0","m":"FM","g":"DM66ff","lat":36.21563,"lon":-107.56058,"city":"Lybrook, NM"},
+{"c":"NM5SJ","f":146.74,"o":-0.6,"t":"100.0","m":"FM","g":"DM66bt","lat":36.81396,"lon":-107.8933,"city":"Aztec, NM"},
+{"c":"NM5SJ","f":146.92,"o":-0.6,"t":"100.0","m":"FM","g":"DM66bk","lat":36.42625,"lon":-107.8363,"city":"Bloomfield, NM"},
+{"c":"W5SF","f":147.08,"o":0.6,"t":"162.2","m":"FM","g":"DM66qv","lat":36.88864,"lon":-106.58337,"city":"Chama, NM"},
+{"c":"W7FED","f":442.875,"o":5.0,"t":"131.8","m":"FM","g":"DM66xu","lat":36.86086,"lon":-106.01895,"city":"Taos"},
+{"c":"W7FED","f":443.075,"o":5.0,"t":"100.0","m":"FM","g":"DM66na","lat":36.01558,"lon":-106.85468,"city":"Eureka Mesa (Cuba), NM"},
+{"c":"WR7HLN","f":444.3,"o":5.0,"t":"CC1","m":"DMR","g":"DM66qv","lat":36.8995,"lon":-106.60203,"city":"Chama, New Mexico"}
+]

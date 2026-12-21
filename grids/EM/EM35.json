@@ -1,0 +1,20 @@
+[
+{"c":"K5CS","f":442.3625,"o":5.0,"t":"CC1","m":"DMR","g":"EM35kg","lat":35.26456,"lon":-93.16234,"city":"Russellville, Arkansas"},
+{"c":"K5CS","f":444.9,"o":5.0,"t":"123.0","m":"FM","g":"EM35if","lat":35.21561,"lon":-93.30379,"city":"Spring Mtn., AR"},
+{"c":"KA0JTI","f":442.7,"o":5.0,"t":"CC1","m":"DMR","g":"EM35wu","lat":35.86841,"lon":-92.11765,"city":"Mountain View, Arkansas"},
+{"c":"KA0JTI","f":443.6,"o":5.0,"t":"CC1","m":"DMR","g":"EM35wu","lat":35.86841,"lon":-92.11765,"city":"Mountain View, Arkansas"},
+{"c":"KF6HFC","f":442.375,"o":5.0,"t":"100","m":"FM","g":"EM35ru","lat":35.83347,"lon":-92.54428,"city":"Leslie, AR"},
+{"c":"N5EWC","f":442.5,"o":5.0,"t":"CC10","m":"DMR","g":"EM35vc","lat":35.08398,"lon":-92.20793,"city":"Vilonia, Arkansas"},
+{"c":"N5EWC","f":449.0,"o":0.0,"t":"CC14","m":"DMR","g":"EM35vc","lat":35.08398,"lon":-92.20793,"city":"Vilonia, Arkansas"},
+{"c":"N5QZ","f":442.2,"o":5.0,"t":"CC1","m":"DMR","g":"EM35xi","lat":35.35963,"lon":-92.00916,"city":"Searcy, Arkansas"},
+{"c":"NE9DX","f":444.125,"o":5.0,"t":"114.8","m":"FM","g":"EM35so","lat":35.59165,"lon":-92.48277,"city":"Clinton Arkansas"},
+{"c":"W5AUU","f":145.21,"o":-0.6,"t":"CC1","m":"DMR","g":"EM35va","lat":35.01808,"lon":-92.21334,"city":"Conway, Arkansas"},
+{"c":"W5AUU","f":443.75,"o":5.0,"t":"CC1","m":"DMR","g":"EM35tf","lat":35.23884,"lon":-92.41426,"city":"Conway, Arkansas"},
+{"c":"W5DI","f":145.37,"o":-0.6,"t":"114.8","m":"FM","g":"EM35tp","lat":35.63861,"lon":-92.41562,"city":"Clinton, AR"},
+{"c":"W5DI","f":147.285,"o":0.6,"t":"114.8","m":"FM","g":"EM35gl","lat":35.47131,"lon":-93.46648,"city":"Clarksville, AR"},
+{"c":"W5STR","f":145.41,"o":-0.6,"t":"85.4","m":"FM","g":"EM35wa","lat":35.00195,"lon":-92.14343,"city":"Cabot, Arkansas"},
+{"c":"W5STR","f":442.475,"o":5.0,"t":"CC1","m":"DMR","g":"EM35wa","lat":35.00283,"lon":-92.13533,"city":"Cabot, Arkansas"},
+{"c":"W5SWL","f":927.625,"o":-25.0,"t":"CC1","m":"DMR","g":"EM35am","lat":35.50726,"lon":-93.96764,"city":"Mulberry, Arkansas"},
+{"c":"WB5NFC","f":443.5,"o":5.0,"t":"100.0","m":"FM","g":"EM35lf","lat":35.24263,"lon":-93.06891,"city":"Pottsville, AR"},
+{"c":"WB5NFC","f":444.975,"o":5.0,"t":"100","m":"FM","g":"EM35lf","lat":35.24271,"lon":-93.0688,"city":"Russellville, AR"}
+]

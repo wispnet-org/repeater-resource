@@ -1,0 +1,19 @@
+[
+{"c":"AD5T","f":443.2,"o":5.0,"t":"CC1","m":"DMR","g":"EM54tg","lat":34.27252,"lon":-88.40903,"city":"Amory, Mississippi"},
+{"c":"K5WHB","f":147.285,"o":0.6,"t":"203.5","m":"FM","g":"EM54sv","lat":34.89631,"lon":-88.47254,"city":"Corinth, MS"},
+{"c":"K5WHB","f":443.9,"o":5.0,"t":"CC1","m":"DMR","g":"EM54xa","lat":34.03,"lon":-88.01,"city":"Corinth, Mississippi"},
+{"c":"K5WHB","f":444.6,"o":5.0,"t":"CC1","m":"DMR","g":"EM54sv","lat":34.8959,"lon":-88.4723,"city":"Corinth, Mississippi"},
+{"c":"K5WHB","f":444.75,"o":5.0,"t":"203.5","m":"FM","g":"EM54sv","lat":34.89631,"lon":-88.47254,"city":"Corinth, Ms."},
+{"c":"KB5DMT","f":431.925,"o":15.0,"t":"CC1","m":"DMR","g":"EM54as","lat":34.75343,"lon":-89.97009,"city":"Love Station, Mississippi"},
+{"c":"KB5DMT","f":441.925,"o":5.0,"t":"CC1","m":"DMR","g":"EM54ct","lat":34.80278,"lon":-89.81194,"city":"Coldwater, Mississippi"},
+{"c":"KD5NDU","f":147.27,"o":0.6,"t":"107.2","m":"FM","g":"EM54fb","lat":34.06516,"lon":-89.53921,"city":"Water Valley, MS"},
+{"c":"KG5IRU","f":146.91,"o":-0.6,"t":"107.2","m":"FM","g":"EM54as","lat":34.75502,"lon":-89.98654,"city":"Love, MS"},
+{"c":"N3SDO","f":442.675,"o":5.0,"t":"100","m":"FM","g":"EM54rs","lat":34.76501,"lon":-88.57648,"city":"Rienzi, MS, USA"},
+{"c":"N5VGK","f":444.95,"o":5.0,"t":"CC1","m":"DMR","g":"EM54we","lat":34.18451,"lon":-88.1613,"city":"Tupelo, Mississippi"},
+{"c":"W5AWP","f":441.8,"o":5.0,"t":"CC1","m":"DMR","g":"EM54rx","lat":34.9872,"lon":-88.5016,"city":"Corinth, Mississippi"},
+{"c":"W5GWD","f":145.35,"o":-0.6,"t":"107.2","m":"FM","g":"EM54ax","lat":34.96958,"lon":-89.99778,"city":"Southhaven, MS"},
+{"c":"W5GWD","f":146.91,"o":-0.6,"t":"107.2","m":"FM","g":"EM54as","lat":34.77972,"lon":-89.96694,"city":"Hernando, MS"},
+{"c":"W5OBM","f":147.255,"o":0.6,"t":"79.7","m":"FM","g":"EM54bx","lat":34.97435,"lon":-89.86607,"city":"Olive Branch, MS"},
+{"c":"W5OBM","f":442.8,"o":5.0,"t":"107.2","m":"YSF/FM","g":"EM54bx","lat":34.97945,"lon":-89.85924,"city":"Olive Branch, MS"},
+{"c":"W5OBM","f":444.7,"o":5.0,"t":"107.2","m":"FM","g":"EM54bu","lat":34.86204,"lon":-89.83342,"city":"Lewisburg, MS"}
+]

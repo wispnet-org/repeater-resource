@@ -1,0 +1,21 @@
+[
+{"c":"AB0JW","f":145.35,"o":-0.6,"t":"100","m":"FM","g":"EM46ts","lat":36.75632,"lon":-90.39449,"city":"Poplar Bluff, MO"},
+{"c":"AB0JW","f":444.925,"o":5.0,"t":"179.9","m":"FM","g":"EM46ts","lat":36.75632,"lon":-90.39449,"city":"Poplar Bluff, MO"},
+{"c":"K0NXA","f":146.67,"o":-0.6,"t":"CC12","m":"YSF/FM","g":"EM46ax","lat":36.99228,"lon":-91.96987,"city":"Willow springs, MO"},
+{"c":"K0NXA","f":146.985,"o":-0.6,"t":"110.9","m":"FM","g":"EM46ax","lat":36.99228,"lon":-91.96987,"city":"Willow Springs, MO"},
+{"c":"KB0UFL","f":145.45,"o":-0.6,"t":"100","m":"FM","g":"EM46vo","lat":36.59589,"lon":-90.24732,"city":"Qulin, MO"},
+{"c":"KB0UFL","f":146.985,"o":-0.6,"t":"100","m":"YSF/FM","g":"EM46xf","lat":36.23811,"lon":-90.05516,"city":"Kennett, MO"},
+{"c":"KC0LAT","f":147.195,"o":0.6,"t":"","m":"FM","g":"EM46xf","lat":36.23811,"lon":-90.05516,"city":"Kennett, MO"},
+{"c":"KC0LAT","f":444.575,"o":5.0,"t":"107.2","m":"FM","g":"EM46xf","lat":36.23811,"lon":-90.05516,"city":"Kennett, MO"},
+{"c":"KC5DGC","f":443.975,"o":5.0,"t":"","m":"FM","g":"EM46ax","lat":36.99228,"lon":-91.96987,"city":"Willow Springs, MO"},
+{"c":"KD0PVP","f":147.225,"o":0.6,"t":"91.5","m":"FM","g":"EM46tr","lat":36.71513,"lon":-90.41464,"city":"Butler, MO"},
+{"c":"KM0HP","f":146.91,"o":-0.6,"t":"100","m":"FM","g":"EM46ts","lat":36.75632,"lon":-90.39449,"city":"Poplar Bluff, MO"},
+{"c":"N0IBV","f":146.865,"o":-0.6,"t":"100","m":"FM","g":"EM46lx","lat":36.99561,"lon":-91.01457,"city":"Van Buren, MO"},
+{"c":"N0IQM","f":442.525,"o":5.0,"t":"","m":"YSF/FM","g":"EM46kn","lat":36.55173,"lon":-91.1618,"city":"Calm, MO"},
+{"c":"N0LGR","f":147.045,"o":0.6,"t":"127.3","m":"FM","g":"EM46lg","lat":36.28128,"lon":-91.04995,"city":"Pocahontas, AR 72455"},
+{"c":"N0MIC","f":145.25,"o":-0.6,"t":"110.9","m":"FM","g":"EM46br","lat":36.72817,"lon":-91.85258,"city":"West Plains, MO"},
+{"c":"W0HCA","f":146.94,"o":-0.6,"t":"110.9","m":"FM","g":"EM46br","lat":36.72817,"lon":-91.85258,"city":"West Plains, MO"},
+{"c":"W0HCA","f":444.425,"o":5.0,"t":"110.9","m":"FM","g":"EM46br","lat":36.72784,"lon":-91.8747,"city":"West Plains, MO"},
+{"c":"W0WZR","f":146.805,"o":-0.6,"t":"110.9","m":"FM","g":"EM46fm","lat":36.52451,"lon":-91.5382,"city":"Thayer, MO"},
+{"c":"W5WRA","f":442.4,"o":5.0,"t":"CC1","m":"DMR","g":"EM46je","lat":36.17697,"lon":-91.21971,"city":"Imboden, Arkansas"}
+]

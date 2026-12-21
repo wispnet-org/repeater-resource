@@ -1,0 +1,20 @@
+[
+{"c":"AB7BS","f":145.13,"o":-0.6,"t":"DCS025","m":"FM","g":"CN92bn","lat":42.5676,"lon":-121.89819,"city":"Chiloquin, OR"},
+{"c":"AB7BS","f":147.2,"o":0.6,"t":"136.5","m":"FM","g":"CN92ab","lat":42.06952,"lon":-121.9708,"city":"***Roxy Ann Uplink***"},
+{"c":"AB7BS","f":440.5,"o":5.0,"t":"136.5","m":"FM","g":"CN92cf","lat":42.23565,"lon":-121.76458,"city":"Klamath Falls, OR"},
+{"c":"AB7BS","f":444.95,"o":5.0,"t":"136.5","m":"FM","g":"CN92bn","lat":42.5681,"lon":-121.89761,"city":"Chiloquin, OR"},
+{"c":"K6SIS","f":147.18,"o":0.6,"t":"100.0","m":"FM","g":"CN92ab","lat":42.06586,"lon":-121.97227,"city":"Klamath Falls, OR"},
+{"c":"K6YO","f":449.56,"o":-5.0,"t":"123.0","m":"FM","g":"CN92aa","lat":42.0,"lon":-122.0,"city":"Gardena"},
+{"c":"KD7TNG","f":442.525,"o":5.0,"t":"118.8","m":"FM","g":"CN92ac","lat":42.09924,"lon":-121.98738,"city":"Keno, OR"},
+{"c":"KE7QP","f":147.34,"o":0.6,"t":"173.8","m":"FM","g":"CN92qg","lat":42.2519,"lon":-120.6395,"city":"Lakeview, OR"},
+{"c":"N6ZCM","f":147.34,"o":0.6,"t":"173.8","m":"FM","g":"CN92qf","lat":42.21517,"lon":-120.59126,"city":"Oregon"},
+{"c":"N6ZCM","f":445.825,"o":-5.0,"t":"127.3","m":"FM","g":"CN92jl","lat":42.48071,"lon":-121.20376,"city":"Beatty, Oregon"},
+{"c":"PI1BLA","f":438.3,"o":7.6,"t":"CC1","m":"DMR","g":"CN92aa","lat":42.0,"lon":-122.0,"city":"Bladel"},
+{"c":"W7PRA","f":147.2,"o":0.6,"t":"136.5","m":"FM","g":"CN92ac","lat":42.0947,"lon":-121.99393,"city":"Klamath Falls"},
+{"c":"W7VW","f":146.61,"o":-0.6,"t":"118.8","m":"FM","g":"CN92df","lat":42.2432,"lon":-121.70612,"city":"Klamath Falls, OR"},
+{"c":"W7VW","f":146.85,"o":-0.6,"t":"118.8","m":"FM","g":"CN92ab","lat":42.06848,"lon":-121.9725,"city":"Keno, OR"},
+{"c":"W7VW","f":443.9,"o":5.0,"t":"118.8","m":"FM","g":"CN92df","lat":42.2432,"lon":-121.70612,"city":"Klamath Falls, OR"},
+{"c":"W7VW","f":444.75,"o":5.0,"t":"CC1","m":"DMR","g":"CN92df","lat":42.24259,"lon":-121.70662,"city":"Klamath Falls, Oregon"},
+{"c":"WO7V","f":442.225,"o":5.0,"t":"CC1","m":"DMR","g":"CN92de","lat":42.20276,"lon":-121.72778,"city":"Klamath Falls, Oregon"},
+{"c":"XE2EBC","f":438.1,"o":-5.0,"t":"","m":"FM","g":"CN92aa","lat":42.0,"lon":-122.0,"city":"Ensenada"}
+]

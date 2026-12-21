@@ -1,0 +1,16 @@
+[
+{"c":"HI3ACS","f":445.35,"o":-5.0,"t":"71.9","m":"FM","g":"FK49rm","lat":19.52905,"lon":-70.57994,"city":"Loma del Toro"},
+{"c":"HI3CP","f":443.475,"o":5.0,"t":"100.0","m":"FM","g":"FK49po","lat":19.58519,"lon":-70.7416,"city":"Diego de Ocampo"},
+{"c":"HI3FCFC","f":145.145,"o":-0.6,"t":"100.0","m":"FM","g":"FK49qn","lat":19.5447,"lon":-70.61709,"city":"La Cumbre"},
+{"c":"HI3FCFC","f":146.79,"o":-0.6,"t":"100.0","m":"FM","g":"FK49ra","lat":19.03505,"lon":-70.51942,"city":"La Vega"},
+{"c":"HI3FCFC","f":146.85,"o":-0.6,"t":"100.0","m":"FM","g":"FK49ps","lat":19.76367,"lon":-70.70962,"city":"Puerto Plata"},
+{"c":"HI3FCFC","f":146.94,"o":-0.6,"t":"100.0","m":"FM","g":"FK49rm","lat":19.51313,"lon":-70.54809,"city":"Amaceyes"},
+{"c":"HI3FCFC","f":146.97,"o":-0.6,"t":"100.0","m":"FM","g":"FK49oh","lat":19.32624,"lon":-70.80523,"city":"Janico"},
+{"c":"HI3FCFC","f":443.975,"o":5.0,"t":"100.0","m":"FM","g":"FK49xp","lat":19.64418,"lon":-70.06778,"city":"Rio San Juan"},
+{"c":"HI3JMN","f":445.0,"o":-5.0,"t":"71.9","m":"FM","g":"FK49uh","lat":19.30806,"lon":-70.26777,"city":"SAN FRANCISCO DE MACORIS"},
+{"c":"HI4MRE","f":443.0,"o":0.0,"t":"100.0","m":"FM","g":"FK49kj","lat":19.4034,"lon":-71.14275,"city":"Moncion Santiago Rodriguez"},
+{"c":"HI7REFEM","f":446.5,"o":-5.0,"t":"100.0","m":"FM","g":"FK49ra","lat":19.0372,"lon":-70.51753,"city":"La Vega"},
+{"c":"HI7REFEM","f":446.525,"o":-5.0,"t":"100.0","m":"FM","g":"FK49xo","lat":19.62231,"lon":-70.06512,"city":"Rio San Juan"},
+{"c":"HI7REFEM","f":447.5,"o":-5.0,"t":"100.0","m":"FM","g":"FK49ps","lat":19.76314,"lon":-70.70984,"city":"Puerto Plata"},
+{"c":"HI7REFEM","f":447.8,"o":-5.0,"t":"100.0","m":"FM","g":"FK49mq","lat":19.6737,"lon":-70.9484,"city":"El Murazo"}
+]

@@ -1,0 +1,18 @@
+[
+{"c":"K5GAR","f":146.98,"o":-0.6,"t":"103.5","m":"FM","g":"DM52wv","lat":32.90955,"lon":-108.16248,"city":"Silver City, NM"},
+{"c":"K7EAR","f":145.21,"o":-0.6,"t":"141.3","m":"FM","g":"DM52sn","lat":32.5823,"lon":-108.42532,"city":"Silver City, NM"},
+{"c":"K7EAR","f":145.35,"o":-0.6,"t":"141.3","m":"FM","g":"DM52bq","lat":32.70164,"lon":-109.87139,"city":"Cactus Flats, NM"},
+{"c":"K7EAR","f":146.86,"o":-0.6,"t":"141.3","m":"FM","g":"DM52bp","lat":32.65007,"lon":-109.84897,"city":"Safford, Arizona"},
+{"c":"K7EAR","f":146.9,"o":-0.6,"t":"141.3","m":"FM","g":"DM52bp","lat":32.65028,"lon":-109.84805,"city":"Safford, AZ USA"},
+{"c":"K7EAR","f":147.08,"o":0.6,"t":"141.3","m":"FM","g":"DM52kx","lat":32.97507,"lon":-109.10701,"city":"Bisbee in Cochise County, AZ"},
+{"c":"K7EAR","f":147.28,"o":0.6,"t":"141.3","m":"FM","g":"DM52iv","lat":32.88701,"lon":-109.31507,"city":"Morenci, AZ"},
+{"c":"K7EAR","f":440.075,"o":5.0,"t":"CC1","m":"DMR","g":"DM52iv","lat":32.88592,"lon":-109.31431,"city":"Solomon, Arizona"},
+{"c":"K7EAR","f":440.7,"o":5.0,"t":"141.3","m":"FM","g":"DM52bq","lat":32.70164,"lon":-109.87139,"city":"Safford, Arizona"},
+{"c":"K7EAR","f":440.75,"o":5.0,"t":"CC1","m":"DMR","g":"DM52bp","lat":32.65012,"lon":-109.85002,"city":"Safford, Arizona"},
+{"c":"KK7ISV","f":462.65,"o":0.0,"t":"0","m":"FM","g":"DM52aa","lat":32.0,"lon":-110.0,"city":"TUCSON, AZ USA"},
+{"c":"NM5ML","f":145.115,"o":-0.6,"t":"67.0","m":"FM","g":"DM52vu","lat":32.862,"lon":-108.2414,"city":"Silver City, NM"},
+{"c":"NM5ML","f":147.02,"o":0.6,"t":"100.0","m":"FM","g":"DM52sn","lat":32.5825,"lon":-108.42533,"city":"Silver City, NM"},
+{"c":"W7FED","f":440.25,"o":5.0,"t":"141.3","m":"FM","g":"DM52sn","lat":32.58243,"lon":-108.42545,"city":"Albuquerque, NM"},
+{"c":"W7FED","f":445.9,"o":0.0,"t":"88.5","m":"FM","g":"DM52sn","lat":32.58243,"lon":-108.42545,"city":"Albuquerque, NM"},
+{"c":"WB5QHS","f":145.25,"o":-0.6,"t":"88.5","m":"FM","g":"DM52sn","lat":32.58217,"lon":-108.42533,"city":"Silver City, NM USA"}
+]

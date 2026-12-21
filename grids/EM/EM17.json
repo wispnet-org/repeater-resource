@@ -1,0 +1,16 @@
+[
+{"c":"K0MXJ","f":443.1,"o":5.0,"t":"162.2","m":"FM","g":"EM17mv","lat":37.8967,"lon":-96.9331,"city":"El Dorado, KS"},
+{"c":"K5NSX","f":145.17,"o":-0.6,"t":"CC1","m":"DMR","g":"EM17cs","lat":37.751,"lon":-97.822,"city":"Little Rock, Arkansas"},
+{"c":"KC0SOK","f":443.275,"o":5.0,"t":"156.7","m":"FM","g":"EM17ko","lat":37.60722,"lon":-97.1618,"city":"Derby, KS"},
+{"c":"KD0HNA","f":147.165,"o":0.6,"t":"97.4","m":"FM","g":"EM17ki","lat":37.34563,"lon":-97.1457,"city":"Udall, KS"},
+{"c":"KF0KZN","f":145.21,"o":-0.6,"t":"CC1","m":"DMR","g":"EM17iq","lat":37.6872,"lon":-97.3301,"city":"Wichita, Kansas"},
+{"c":"KF0KZN","f":442.85,"o":5.0,"t":"CC1","m":"DMR","g":"EM17hq","lat":37.6901,"lon":-97.3387,"city":"Wichita, Kansas"},
+{"c":"N5API","f":442.1,"o":5.0,"t":"97.4","m":"FM","g":"EM17mf","lat":37.24031,"lon":-96.99727,"city":"Winfield, KS"},
+{"c":"N8NCC/R","f":442.0,"o":5.0,"t":"100.00","m":"FM","g":"EM17im","lat":37.50382,"lon":-97.25701,"city":"Mulvane, Kansas"},
+{"c":"W0SOE","f":145.17,"o":-0.6,"t":"CC3","m":"DMR","g":"EM17iq","lat":37.69354,"lon":-97.29353,"city":"Wichita, Kansas"},
+{"c":"W0SOE","f":442.175,"o":5.0,"t":"CC3","m":"DMR","g":"EM17hp","lat":37.6652,"lon":-97.33528,"city":"Wichita, Kansas"},
+{"c":"W0SY","f":444.975,"o":5.0,"t":"103.5","m":"FM","g":"EM17hn","lat":37.5583,"lon":-97.3686,"city":"Haysville - EchoIRLP #6895, KS USA"},
+{"c":"W0VFW","f":145.27,"o":-0.6,"t":"103.5","m":"FM","g":"EM17hq","lat":37.68344,"lon":-97.399,"city":"Wichita, KS"},
+{"c":"W8LM","f":440.44,"o":0.0,"t":"100","m":"FM","g":"EM17im","lat":37.50382,"lon":-97.25701,"city":"Mulvane, Kansas"},
+{"c":"WA0JBW","f":147.0,"o":0.6,"t":"97.4","m":"FM","g":"EM17lb","lat":37.07807,"lon":-97.03954,"city":"Arkansas City, KS"}
+]

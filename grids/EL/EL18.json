@@ -1,0 +1,14 @@
+[
+{"c":"K5COD","f":146.45,"o":0.0,"t":"103.5","m":"FM","g":"EL18mt","lat":28.82796,"lon":-96.99842,"city":"Victoria, TX USA"},
+{"c":"K5COD","f":441.35,"o":5.0,"t":"103.5","m":"FM","g":"EL18mt","lat":28.82792,"lon":-96.99832,"city":"Victoria, TX USA"},
+{"c":"K5COD/R","f":443.54,"o":5.0,"t":"103.5","m":"FM","g":"EL18mt","lat":28.80771,"lon":-96.99851,"city":"Victoria/TX/USA"},
+{"c":"K5DJS","f":145.715,"o":0.0,"t":"100","m":"FM","g":"EL18bt","lat":28.81316,"lon":-97.85383,"city":"Tuleta, TX USA"},
+{"c":"KE5NAJ","f":442.525,"o":0.0,"t":"118.8","m":"FM","g":"EL18la","lat":28.01,"lon":-97.01,"city":"Rockport, TX USA"},
+{"c":"W5KTC","f":442.675,"o":5.0,"t":"CC1","m":"DMR","g":"EL18qo","lat":28.6127,"lon":-96.62606,"city":"Port Lavaca, Texas"},
+{"c":"W5LCR","f":145.33,"o":-0.6,"t":"103.5","m":"FM","g":"EL18qv","lat":28.91611,"lon":-96.59493,"city":"Edna, TX"},
+{"c":"W5LCR","f":147.2,"o":0.6,"t":"107.2","m":"FM","g":"EL18ih","lat":28.30528,"lon":-97.27527,"city":"Refugio, TX"},
+{"c":"W5LCR","f":444.425,"o":5.0,"t":"103.5","m":"FM","g":"EL18lt","lat":28.79809,"lon":-97.00927,"city":"Victoria"},
+{"c":"W5LCR","f":444.5,"o":5.0,"t":"103.5","m":"FM","g":"EL18qv","lat":28.91611,"lon":-96.59493,"city":"Edna, TX"},
+{"c":"W5LCR","f":444.65,"o":5.0,"t":"103.5","m":"FM","g":"EL18tk","lat":28.44759,"lon":-96.40536,"city":"Port O' Connor"},
+{"c":"WO5O","f":147.02,"o":0.6,"t":"103.5","m":"FM","g":"EL18qp","lat":28.63366,"lon":-96.63468,"city":"Port Lavaca, Texas"}
+]

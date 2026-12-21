@@ -1,0 +1,17 @@
+[
+{"c":"VA2CWS","f":449.875,"o":-5.0,"t":"123","m":"FM","g":"FN45bj","lat":45.41253,"lon":-71.86685,"city":"Sherbrooke, QC, CAN"},
+{"c":"VA2RQF","f":442.2,"o":5.0,"t":"CC2","m":"DMR","g":"FN45bj","lat":45.40231,"lon":-71.87805,"city":"Sherbrooke, Canada, Quebec"},
+{"c":"VA2RQM","f":147.285,"o":0.6,"t":"156.7","m":"FM","g":"FN45bj","lat":45.40067,"lon":-71.89087,"city":"Sherbrooke, Qc"},
+{"c":"VA2RZZ","f":449.85,"o":0.0,"t":"118.8","m":"FM","g":"FN45cd","lat":45.12745,"lon":-71.82328,"city":"Coaticook, QC Canada"},
+{"c":"VE2BLT","f":442.55,"o":5.0,"t":"CC1","m":"DMR","g":"FN45bj","lat":45.40327,"lon":-71.88904,"city":"Sherbrooke, Canada, Quebec"},
+{"c":"VE2RFX","f":440.5,"o":-5.0,"t":"CC1","m":"DMR","g":"FN45bj","lat":45.41145,"lon":-71.86403,"city":"Sherbrooke, Canada, Quebec"},
+{"c":"VE2RFX","f":447.525,"o":-5.0,"t":"CC1","m":"DMR","g":"FN45ai","lat":45.36802,"lon":-71.99264,"city":"Sherbrooke, Canada, Quebec"},
+{"c":"VE2RGX","f":145.23,"o":-0.6,"t":"123.0","m":"FM","g":"FN45bk","lat":45.45508,"lon":-71.89788,"city":"Sherbrooke, QC Canada"},
+{"c":"VE2RHE","f":447.525,"o":-5.0,"t":"CC1","m":"DMR","g":"FN45bj","lat":45.40327,"lon":-71.88904,"city":"Sherbrooke, Canada, Quebec"},
+{"c":"VE2RHE","f":448.375,"o":-5.0,"t":"CC7","m":"DMR","g":"FN45bj","lat":45.38076,"lon":-71.91248,"city":"Sherbrooke, Canada, Quebec"},
+{"c":"VE2RWE","f":448.125,"o":-5.0,"t":"CC1","m":"DMR","g":"FN45cb","lat":45.06715,"lon":-71.76985,"city":"Mont-Tanguay, Canada, Quebec"},
+{"c":"VE2RWJ","f":449.95,"o":-5.0,"t":"CC1","m":"DMR","g":"FN45bj","lat":45.40099,"lon":-71.88243,"city":"Quebec, Canada, Quebec"},
+{"c":"VE2TWX","f":444.95,"o":5.0,"t":"CC1","m":"DMR","g":"FN45cj","lat":45.41376,"lon":-71.82858,"city":"Sherbrooke, Canada, Quebec"},
+{"c":"W1COS","f":145.25,"o":-0.6,"t":"CC0","m":"DMR","g":"FN45ia","lat":45.0079,"lon":-71.32774,"city":"Clarksville, NH"},
+{"c":"W1COS","f":146.715,"o":-0.6,"t":"100.0","m":"FM","g":"FN45ia","lat":45.0079,"lon":-71.32774,"city":"Clarksville, NH"}
+]

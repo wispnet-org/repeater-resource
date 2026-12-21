@@ -1,0 +1,20 @@
+[
+{"c":"AB7F","f":147.0,"o":0.6,"t":"123","m":"FM","g":"CN96bj","lat":46.4073,"lon":-121.8658,"city":"Randle, WA"},
+{"c":"AB7F","f":444.875,"o":5.0,"t":"100","m":"FM","g":"CN96bj","lat":46.4073,"lon":-121.8658,"city":"Randle, WA"},
+{"c":"KC7SR","f":146.92,"o":-0.6,"t":"88.5","m":"FM","g":"CN96qa","lat":46.00245,"lon":-120.66525,"city":"Goldendale, WA"},
+{"c":"KC7VQR","f":147.24,"o":0.6,"t":"192.8","m":"FM","g":"CN96rp","lat":46.65321,"lon":-120.53375,"city":"Yakima, WA"},
+{"c":"KD7LXL","f":145.41,"o":-0.6,"t":"162.2","m":"FM","g":"CN96fw","lat":46.93803,"lon":-121.5001,"city":"Crystal Mountain, Washington"},
+{"c":"KG7MOY","f":147.0,"o":0.6,"t":"131.8","m":"FM","g":"CN96an","lat":46.55508,"lon":-121.94138,"city":"Randle, WA"},
+{"c":"KG7VOR","f":443.275,"o":5.0,"t":"88.5","m":"FM","g":"CN96rq","lat":46.69861,"lon":-120.54307,"city":"Selah, WA"},
+{"c":"N7KGS","f":146.72,"o":-0.6,"t":"131.8","m":"FM","g":"CN96rx","lat":46.9963,"lon":-120.5353,"city":"Ellensburg, WA"},
+{"c":"N7YRC","f":53.93,"o":-1.7,"t":"","m":"FM","g":"CN96pq","lat":46.66985,"lon":-120.7123,"city":"Cowiche, WA"},
+{"c":"N7YRC","f":442.725,"o":5.0,"t":"127.3","m":"FM","g":"CN96oo","lat":46.62209,"lon":-120.8012,"city":"Cowiche, WA"},
+{"c":"N7YRC","f":444.75,"o":5.0,"t":"131.8","m":"FM","g":"CN96rp","lat":46.63046,"lon":-120.55135,"city":"Yakima, WA"},
+{"c":"WA7SAR","f":146.86,"o":-0.6,"t":"123.0","m":"FM","g":"CN96jm","lat":46.51373,"lon":-121.20952,"city":"Yakima, WA"},
+{"c":"WA7SAR","f":147.08,"o":0.6,"t":"123.0","m":"FM","g":"CN96gb","lat":46.06318,"lon":-121.4248,"city":"Hood River, WA"},
+{"c":"WA7SAR","f":444.6,"o":5.0,"t":"123.0","m":"FM","g":"CN96sn","lat":46.57585,"lon":-120.44723,"city":"Yakima, WA"},
+{"c":"WB7DOB","f":145.41,"o":-0.6,"t":"162.2","m":"FM","g":"CN96fw","lat":46.93802,"lon":-121.50013,"city":"Crystal Mtn, WA"},
+{"c":"WB7DOB","f":147.14,"o":0.6,"t":"114.8","m":"FM","g":"CN96do","lat":46.60718,"lon":-121.67057,"city":"Packwood, WA"},
+{"c":"WB7WAM","f":145.58,"o":0.0,"t":"103.5","m":"FM","g":"CN96so","lat":46.58702,"lon":-120.43061,"city":"Yakima, WA USA"},
+{"c":"WW7CH","f":146.78,"o":-0.6,"t":"103.5","m":"FM","g":"CN96ds","lat":46.78524,"lon":-121.74205,"city":"Paradise/Mt Rainier, WA"}
+]

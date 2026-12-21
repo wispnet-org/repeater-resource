@@ -1,0 +1,9 @@
+[
+{"c":"K1HF","f":146.775,"o":-0.6,"t":"NAC293/192.8","m":"FM","g":"FN64gr","lat":44.73313,"lon":-67.47749,"city":"Marshfield, ME"},
+{"c":"KC1KPC","f":444.5,"o":5.0,"t":"CC1","m":"DMR","g":"FN64gr","lat":44.71551,"lon":-67.46155,"city":"Machias, Maine"},
+{"c":"KV1B","f":146.895,"o":-0.6,"t":"91.5","m":"YSF/FM","g":"FN64gx","lat":44.95952,"lon":-67.43971,"city":"Cooper, ME"},
+{"c":"N1YPM","f":147.18,"o":0.6,"t":"151.4","m":"FM","g":"FN64ao","lat":44.6073,"lon":-67.92584,"city":"Cherryfield, ME"},
+{"c":"W1LH","f":147.33,"o":0.6,"t":"118.8","m":"FM","g":"FN64gx","lat":44.95952,"lon":-67.43971,"city":"Cooper, ME"},
+{"c":"W1LH","f":444.3,"o":5.0,"t":"100.0","m":"FM","g":"FN64gx","lat":44.95952,"lon":-67.43971,"city":"Cooper, ME"},
+{"c":"W1SCV","f":146.985,"o":-0.6,"t":"C","m":"D-STAR","g":"FN64gx","lat":44.95952,"lon":-67.43971,"city":"Cooper, ME"}
+]

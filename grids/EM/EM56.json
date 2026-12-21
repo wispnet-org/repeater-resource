@@ -1,0 +1,20 @@
+[
+{"c":"K4CAY","f":145.27,"o":-0.6,"t":"100.0","m":"FM","g":"EM56ln","lat":36.55679,"lon":-89.03406,"city":"Cayce, Ky"},
+{"c":"K4CAY","f":443.5,"o":5.0,"t":"CC1","m":"DMR","g":"EM56jn","lat":36.55032,"lon":-89.1835,"city":"Union City, Tennessee"},
+{"c":"K4CAY","f":444.25,"o":5.0,"t":"100.0","m":"FM","g":"EM56jn","lat":36.54986,"lon":-89.18327,"city":"Hickman, Ky"},
+{"c":"K4JTM","f":442.9125,"o":5.0,"t":"CC1","m":"DMR","g":"EM56mj","lat":36.41643,"lon":-88.94063,"city":"Greenfield, Tennessee"},
+{"c":"K4JTM","f":442.95,"o":5.0,"t":"100.0","m":"FM","g":"EM56mk","lat":36.41807,"lon":-88.91927,"city":"UHF Union City, Tn"},
+{"c":"K4JTM","f":443.6,"o":5.0,"t":"100.0","m":"FM","g":"EM56pg","lat":36.2747,"lon":-88.6892,"city":"Dresden, Tn"},
+{"c":"K4MSU","f":146.94,"o":-0.6,"t":"91.5","m":"YSF/FM","g":"EM56uo","lat":36.61348,"lon":-88.32228,"city":"Murray, KY"},
+{"c":"K4MSU","f":443.8,"o":5.0,"t":"91.5","m":"YSF/FM","g":"EM56uo","lat":36.61348,"lon":-88.32228,"city":"Murray, KY"},
+{"c":"KA4BNI","f":145.47,"o":-0.6,"t":"100.0","m":"FM","g":"EM56qh","lat":36.2945,"lon":-88.65222,"city":"Gleason, TN USA"},
+{"c":"KA4BNI","f":442.4,"o":-0.6,"t":"CC1","m":"DMR","g":"EM56ta","lat":36.02059,"lon":-88.3764,"city":"Dresden, Tennessee"},
+{"c":"KA4BNI","f":444.7125,"o":5.0,"t":"CC1","m":"DMR","g":"EM56ni","lat":36.33988,"lon":-88.85986,"city":"Martin, Tennessee"},
+{"c":"KB0UFL","f":146.925,"o":-0.6,"t":"","m":"FM","g":"EM56dn","lat":36.57496,"lon":-89.67809,"city":"New Madrid, MO"},
+{"c":"KB0ZAW","f":147.075,"o":0.6,"t":"100","m":"FM","g":"EM56ev","lat":36.87672,"lon":-89.58786,"city":"Sikeston, MO"},
+{"c":"KE0MQF","f":147.21,"o":0.6,"t":"CC1","m":"DMR","g":"EM56ev","lat":36.87672,"lon":-89.58786,"city":"Sikeston, Missouri"},
+{"c":"KM0HP","f":147.33,"o":0.6,"t":"100","m":"FM","g":"EM56av","lat":36.88589,"lon":-89.92926,"city":"Bloomfield, MO"},
+{"c":"N0DAN","f":443.9,"o":5.0,"t":"100","m":"FM","g":"EM56at","lat":36.79326,"lon":-89.95325,"city":"Dexter, MO"},
+{"c":"N0GK","f":147.0,"o":-0.6,"t":"100","m":"FM","g":"EM56at","lat":36.79326,"lon":-89.95325,"city":"Dexter, MO"},
+{"c":"W4NWT","f":442.5,"o":5.0,"t":"114.8","m":"FM","g":"EM56il","lat":36.49354,"lon":-89.26573,"city":"Reelfoot Lake, Tn"}
+]

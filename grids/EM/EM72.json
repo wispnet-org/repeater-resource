@@ -1,0 +1,20 @@
+[
+{"c":"KA4Y","f":147.06,"o":0.6,"t":"123","m":"FM","g":"EM72go","lat":32.6099,"lon":-85.4808,"city":"Auburn, Alabama"},
+{"c":"KI4BEO","f":146.64,"o":-0.6,"t":"97.4","m":"FM","g":"EM72xh","lat":32.2998,"lon":-84.03016,"city":"Montezuma, GA"},
+{"c":"KN4FE","f":442.4,"o":5.0,"t":"110.9","m":"FM","g":"EM72pv","lat":32.89074,"lon":-84.69065,"city":"Woodbury, GA"},
+{"c":"KN4FE","f":443.375,"o":5.0,"t":"110.9","m":"FM","g":"EM72pv","lat":32.89074,"lon":-84.69065,"city":"Woodbury, GA"},
+{"c":"KN4WJC","f":146.7,"o":-0.6,"t":"CC1","m":"DMR","g":"EM72br","lat":32.71452,"lon":-85.89237,"city":"Dadeville, Alabama"},
+{"c":"KQ4NCQ","f":439.55,"o":-0.6,"t":"CC1","m":"DMR","g":"EM72in","lat":32.55388,"lon":-85.32923,"city":"Opelika, Alabama"},
+{"c":"KT4YP","f":147.39,"o":0.6,"t":"131.8","m":"FM","g":"EM72uv","lat":32.88819,"lon":-84.32658,"city":"Thomaston, GA"},
+{"c":"N4NQV","f":444.775,"o":5.0,"t":"CC1","m":"DMR","g":"EM72go","lat":32.60339,"lon":-85.4868,"city":"Auburn, Alabama"},
+{"c":"W4CVY","f":146.88,"o":-0.6,"t":"123","m":"FM","g":"EM72ll","lat":32.4666,"lon":-85.05601,"city":"Phenix City, Alabama"},
+{"c":"W4CVY CAR SYSTM","f":442.1,"o":5.0,"t":"123.0","m":"FM","g":"EM72ml","lat":32.46769,"lon":-84.96658,"city":"Columbus, GA"},
+{"c":"W4CVY SKYWARN","f":224.66,"o":-1.6,"t":"123.0","m":"FM","g":"EM72ll","lat":32.4667,"lon":-85.05606,"city":"Ladonia, AL"},
+{"c":"W4LEE","f":444.125,"o":5.0,"t":"","m":"FM","g":"EM72go","lat":32.6099,"lon":-85.4808,"city":"Auburn, Alabama"},
+{"c":"WA4KIK","f":146.96,"o":0.6,"t":"179.9","m":"FM","g":"EM72dw","lat":32.94616,"lon":-85.74714,"city":"Alexander City, Alabama"},
+{"c":"WA4TAL","f":145.33,"o":-0.6,"t":"173.3","m":"FM","g":"EM72dw","lat":32.94616,"lon":-85.74714,"city":"Dadeville, Alabama"},
+{"c":"WA4TAL","f":444.525,"o":5.0,"t":"CC1","m":"DMR","g":"EM72dw","lat":32.9456,"lon":-85.748,"city":"Dadeville, Alabama"},
+{"c":"WB4GWA","f":443.8,"o":5.0,"t":"110.9","m":"FM","g":"EM72rx","lat":32.98047,"lon":-84.58198,"city":"Woodbury, Georgia"},
+{"c":"WR4MG","f":444.95,"o":5.0,"t":"107.2","m":"FM","g":"EM72vn","lat":32.55709,"lon":-84.23825,"city":"Butler, GA"},
+{"c":"WX4LEE","f":442.175,"o":5.0,"t":"CC1","m":"DMR","g":"EM72gr","lat":32.73678,"lon":-85.49847,"city":"Gold Hill, Alabama"}
+]

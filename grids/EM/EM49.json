@@ -1,0 +1,11 @@
+[
+{"c":"AA0RC","f":147.255,"o":0.6,"t":"127.3","m":"FM","g":"EM49ae","lat":39.19458,"lon":-91.9408,"city":"Mexico, MO"},
+{"c":"AA0RC","f":443.425,"o":5.0,"t":"CC3","m":"DMR","g":"EM49ae","lat":39.19542,"lon":-91.94104,"city":"Mexico, Missouri"},
+{"c":"AA0RC","f":444.125,"o":5.0,"t":"CC3","m":"DMR","g":"EM49gh","lat":39.31191,"lon":-91.47649,"city":"Vandalia, Missouri"},
+{"c":"AA0RC","f":444.825,"o":5.0,"t":"","m":"FM","g":"EM49be","lat":39.16976,"lon":-91.88295,"city":"Mexico, MO"},
+{"c":"KA0EJQ","f":145.19,"o":-0.6,"t":"","m":"FM","g":"EM49lf","lat":39.23588,"lon":-91.00819,"city":"Eolia, MO"},
+{"c":"KA0EJQ","f":146.7,"o":-0.6,"t":"","m":"FM","g":"EM49dp","lat":39.65365,"lon":-91.73461,"city":"Monroe City, MO"},
+{"c":"KD9KOO","f":443.3,"o":5.0,"t":"CC5","m":"DMR","g":"EM49vo","lat":39.61249,"lon":-90.23349,"city":"Springfield, Illinois"},
+{"c":"W0KEM","f":146.625,"o":-0.6,"t":"103.5","m":"FM","g":"EM49hq","lat":39.70825,"lon":-91.35874,"city":"Hannibal, MO"},
+{"c":"W0KEM","f":146.88,"o":-0.6,"t":"103.5","m":"FM","g":"EM49hq","lat":39.70825,"lon":-91.35874,"city":"Hannibal, MO"}
+]

@@ -1,0 +1,16 @@
+[
+{"c":"K2GB","f":147.45,"o":0.0,"t":"114.8","m":"FM","g":"FM17sc","lat":37.11728,"lon":-76.4952,"city":"Hampton VA"},
+{"c":"K6XH","f":443.0875,"o":5.0,"t":"CC1","m":"DMR","g":"FM17rx","lat":37.99879,"lon":-76.55499,"city":"Callao, Virginia"},
+{"c":"KA4VXR","f":147.225,"o":0.6,"t":"CC1","m":"DMR","g":"FM17sb","lat":37.05374,"lon":-76.44507,"city":"Hampton, Virginia"},
+{"c":"KB4ZIN","f":147.105,"o":0.6,"t":"0.00","m":"FM","g":"FM17pg","lat":37.2732,"lon":-76.735,"city":"Williamsburg, VA USA"},
+{"c":"KG4MRA","f":145.43,"o":-0.6,"t":"74.4","m":"YSF/FM","g":"FM17gn","lat":37.56631,"lon":-77.47611,"city":"Richmond, VA"},
+{"c":"KG4MRA","f":224.42,"o":-1.6,"t":"74.4","m":"FM","g":"FM17gn","lat":37.56631,"lon":-77.47611,"city":"Richmond, VA"},
+{"c":"KN4KV","f":444.6,"o":5.0,"t":"CC1","m":"DMR","g":"FM17td","lat":37.16101,"lon":-76.41332,"city":"Yorktown, Virginia"},
+{"c":"KN4UND","f":442.65,"o":5.0,"t":"74.4","m":"FM","g":"FM17hh","lat":37.30766,"lon":-77.41253,"city":"S. Chesterfield Va"},
+{"c":"N4POW","f":443.35,"o":5.0,"t":"CC1","m":"DMR","g":"FM17an","lat":37.54929,"lon":-77.92739,"city":"Powhatan, Virginia"},
+{"c":"W4HPT","f":443.5,"o":5.0,"t":"CC1","m":"DMR","g":"FM17sc","lat":37.0856,"lon":-76.42698,"city":"Hampton, Virginia"},
+{"c":"W4HZL","f":145.37,"o":-0.6,"t":"100.0","m":"FM","g":"FM17rj","lat":37.41627,"lon":-76.52568,"city":"Gloucester, Virginia"},
+{"c":"W4RAT","f":146.88,"o":-0.6,"t":"74.4","m":"FM","g":"FM17em","lat":37.5176,"lon":-77.601,"city":"Richmond, VA USA"},
+{"c":"WA4FC","f":443.5375,"o":5.0,"t":"CC1","m":"DMR","g":"FM17em","lat":37.51362,"lon":-77.6016,"city":"Richmond, Virginia"},
+{"c":"WA4FC","f":444.6125,"o":0.6,"t":"CC1","m":"DMR","g":"FM17fu","lat":37.8614,"lon":-77.5397,"city":"Beaverdam, Virginia"}
+]

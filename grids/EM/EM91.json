@@ -1,0 +1,12 @@
+[
+{"c":"KD4GGY","f":440.925,"o":0.0,"t":"CC1","m":"DMR","g":"EM91bo","lat":31.60701,"lon":-81.88913,"city":"Jesup, Georgia"},
+{"c":"N4CGH","f":145.08,"o":1.4,"t":"","m":"D-STAR","g":"EM91dc","lat":31.10327,"lon":-81.72637,"city":"Waverly, GA"},
+{"c":"N4CGH","f":442.0125,"o":5.0,"t":"","m":"FM","g":"EM91dc","lat":31.10327,"lon":-81.72637,"city":"Waverly, GA"},
+{"c":"SERA","f":145.12,"o":-0.6,"t":"","m":"FM","g":"EM91dc","lat":31.1,"lon":-81.71,"city":"Waverly-GA, Florida"},
+{"c":"SERA","f":145.22,"o":-0.6,"t":"","m":"FM","g":"EM91es","lat":31.79,"lon":-81.65,"city":"Liberty_GA, Florida"},
+{"c":"SERA","f":146.94,"o":-0.6,"t":"","m":"FM","g":"EM91ir","lat":31.72,"lon":-81.26,"city":"Midwaw-GA, Florida"},
+{"c":"SERA","f":442.0125,"o":-442.0125,"t":"","m":"FM","g":"EM91dc","lat":31.1,"lon":-81.71,"city":"Waverly-GA, Florida"},
+{"c":"SERA","f":443.0625,"o":5.0,"t":"","m":"FM","g":"EM91he","lat":31.19,"lon":-81.38,"city":"St Simons-GA, Florida"},
+{"c":"SERA","f":443.075,"o":5.0,"t":"","m":"FM","g":"EM91es","lat":31.79,"lon":-81.65,"city":"Liberty_GA, Florida"},
+{"c":"WX4BWK","f":145.33,"o":-0.6,"t":"131.8","m":"FM","g":"EM91gc","lat":31.1232,"lon":-81.48193,"city":"Brunswick, GA"}
+]

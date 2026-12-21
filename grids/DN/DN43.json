@@ -1,0 +1,17 @@
+[
+{"c":"146.88","f":146.88,"o":-0.6,"t":"100.0","m":"FM","g":"DN43as","lat":43.77171,"lon":-111.96888,"city":"Menan, Idaho"},
+{"c":"K7BYI","f":145.41,"o":-0.6,"t":"100.0","m":"FM","g":"DN43ct","lat":43.81607,"lon":-111.78497,"city":"Rexburg, ID USA"},
+{"c":"K7BYI","f":448.6,"o":-5.0,"t":"100.00","m":"FM","g":"DN43ct","lat":43.81607,"lon":-111.78497,"city":"Rexburg, ID USA"},
+{"c":"K7EFZ","f":146.64,"o":-0.6,"t":"","m":"FM","g":"DN43bn","lat":43.54233,"lon":-111.88596,"city":"Idaho Falls, Idaho"},
+{"c":"K7ENE","f":146.94,"o":-0.6,"t":"123.0","m":"FM","g":"DN43ip","lat":43.66325,"lon":-111.33273,"city":"Driggs, Idaho"},
+{"c":"K7JAC","f":146.73,"o":-0.6,"t":"123.0","m":"FM","g":"DN43no","lat":43.59618,"lon":-110.87402,"city":"Teton Village, WY"},
+{"c":"KB7ITU","f":447.875,"o":-5.0,"t":"100.0","m":"FM","g":"DN43hq","lat":43.707,"lon":-111.34485,"city":"REXBURG, ID USA"},
+{"c":"KD7LVE","f":146.97,"o":-0.6,"t":"100.0","m":"FM","g":"DN43lb","lat":43.04232,"lon":-111.02773,"city":"Freedom, WY"},
+{"c":"KI5TLZ","f":144.92,"o":0.0,"t":"100.0","m":"FM","g":"DN43ct","lat":43.81477,"lon":-111.77639,"city":"Rexburg, ID"},
+{"c":"KI5TLZ","f":447.5,"o":-5.0,"t":"100.0","m":"FM","g":"DN43ct","lat":43.81477,"lon":-111.77639,"city":"Rexburg, ID"},
+{"c":"N7UNY","f":146.7,"o":-0.6,"t":"100.0","m":"FM","g":"DN43ct","lat":43.80143,"lon":-111.77869,"city":"Rexburg, Idaho"},
+{"c":"W7JFC","f":146.74,"o":-0.6,"t":"","m":"FM","g":"DN43bk","lat":43.43109,"lon":-111.85757,"city":"Idaho Falls, Idaho"},
+{"c":"W7RAC","f":146.91,"o":-0.6,"t":"123.0","m":"FM","g":"DN43ol","lat":43.4616,"lon":-110.76341,"city":"Jackson, Wyoming"},
+{"c":"W7RAC","f":449.8,"o":-5.0,"t":"CC1","m":"DMR","g":"DN43hq","lat":43.70677,"lon":-111.34483,"city":"Driggs, Idaho"},
+{"c":"W7TAR","f":447.7,"o":-5.0,"t":"123.0","m":"FM","g":"DN43ol","lat":43.46323,"lon":-110.76321,"city":"Jackson Hole, WY USA"}
+]

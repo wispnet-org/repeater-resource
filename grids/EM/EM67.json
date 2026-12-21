@@ -1,0 +1,11 @@
+[
+{"c":"K9EPD","f":444.25,"o":5.0,"t":"CC1","m":"DMR","g":"EM67fx","lat":37.98431,"lon":-87.57079,"city":"Evansville, Indiana"},
+{"c":"W4KBL","f":145.23,"o":-0.6,"t":"179.9","m":"FM","g":"EM67bc","lat":37.12348,"lon":-87.9097,"city":"PRINCETON, KY"},
+{"c":"W4KBL","f":444.175,"o":5.0,"t":"123.0","m":"FM","g":"EM67bc","lat":37.12459,"lon":-87.89321,"city":"PRINCETON, KY"},
+{"c":"W4WSM","f":146.625,"o":-0.6,"t":"CC11","m":"DMR","g":"EM67sa","lat":37.04115,"lon":-86.44322,"city":"Bowling Green, Kentucky"},
+{"c":"W4WSM","f":444.5625,"o":5.0,"t":"CC1","m":"DMR","g":"EM67pf","lat":37.22523,"lon":-86.68295,"city":"Bowling Green, Kentucky"},
+{"c":"W9OG","f":146.79,"o":-0.6,"t":"88.5","m":"FM","g":"EM67fw","lat":37.9561,"lon":-87.5267,"city":"Evansville, IN"},
+{"c":"W9OG","f":146.835,"o":-0.6,"t":"","m":"YSF","g":"EM67ex","lat":37.98101,"lon":-87.61597,"city":"Evansville, IN"},
+{"c":"W9OG","f":147.15,"o":0.6,"t":"","m":"YSF","g":"EM67fx","lat":37.97235,"lon":-87.56241,"city":"Evansville, IN"},
+{"c":"WA4GDU","f":444.725,"o":5.0,"t":"82.5","m":"FM","g":"EM67fu","lat":37.8656,"lon":-87.56753,"city":"HENDERSON, KY USA"}
+]

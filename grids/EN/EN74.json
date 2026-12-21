@@ -1,0 +1,21 @@
+[
+{"c":"K8CAD","f":146.98,"o":-0.6,"t":"","m":"FM","g":"EN74hg","lat":44.27301,"lon":-85.40881,"city":"Cadillac, Michigan"},
+{"c":"K8DYS","f":444.85,"o":5.0,"t":"114.8","m":"FM","g":"EN74pa","lat":44.01131,"lon":-84.69281,"city":"Harrison"},
+{"c":"K8WQK","f":442.8,"o":5.0,"t":"110.9","m":"YSF/FM","g":"EN74lv","lat":44.90223,"lon":-85.06088,"city":"Mancelona, Michigan"},
+{"c":"KC8KGZ","f":444.65,"o":5.0,"t":"100.00","m":"FM","g":"EN74vg","lat":44.27641,"lon":-84.23861,"city":"West Branch, MI"},
+{"c":"N8AHZ","f":145.13,"o":-0.6,"t":"107.2","m":"FM","g":"EN74pp","lat":44.66152,"lon":-84.71464,"city":"Grayling, MI"},
+{"c":"N8CN","f":444.4,"o":5.0,"t":"114.8","m":"FM","g":"EN74er","lat":44.7367,"lon":-85.60376,"city":"Traverse City, MI"},
+{"c":"N8DMH","f":147.26,"o":0.0,"t":"114.8","m":"FM","g":"EN74dt","lat":44.82066,"lon":-85.70047,"city":"Traverse City, MI"},
+{"c":"N8DMH","f":442.2875,"o":5.0,"t":"114.8","m":"FM","g":"EN74dt","lat":44.82066,"lon":-85.70047,"city":"Traverse City, MI"},
+{"c":"N8DMH","f":444.35,"o":5.0,"t":"CC1","m":"DMR","g":"EN74es","lat":44.7606,"lon":-85.6428,"city":"Traverse City, Michigan"},
+{"c":"N8QOP","f":145.45,"o":-0.6,"t":"141.3","m":"FM","g":"EN74pl","lat":44.47679,"lon":-84.68003,"city":"Roscommon"},
+{"c":"N8QOP","f":443.1,"o":5.0,"t":"146.3","m":"FM","g":"EN74ql","lat":44.46702,"lon":-84.58737,"city":"Roscommon,MI"},
+{"c":"N9KOP","f":146.7,"o":-0.6,"t":"103.5","m":"FM","g":"EN74wp","lat":44.64358,"lon":-84.13543,"city":"Mio, Michigan"},
+{"c":"W8CT","f":444.825,"o":5.0,"t":"","m":"YSF","g":"EN74hg","lat":44.25195,"lon":-85.40116,"city":"Cadillac, MI"},
+{"c":"W8IRA","f":145.15,"o":-0.6,"t":"114.8","m":"FM","g":"EN74es","lat":44.76065,"lon":-85.6166,"city":"Traverse City, MI"},
+{"c":"W8IRA","f":147.16,"o":0.6,"t":"103.5","m":"FM","g":"EN74hg","lat":44.25195,"lon":-85.40116,"city":"Cadillac, MI"},
+{"c":"W8QPO","f":147.1,"o":0.6,"t":"114.8","m":"YSF/FM","g":"EN74dk","lat":44.42389,"lon":-85.69673,"city":"Sherman, MI"},
+{"c":"W8QPO","f":442.9,"o":5.0,"t":"114.8","m":"YSF/FM","g":"EN74es","lat":44.76065,"lon":-85.6166,"city":"Traverse City, MI"},
+{"c":"W8TCM","f":442.5,"o":5.0,"t":"CC1","m":"DMR","g":"EN74ds","lat":44.7764,"lon":-85.6842,"city":"Traverse City, Michigan"},
+{"c":"W8VPC","f":146.64,"o":-0.6,"t":"100.0","m":"FM","g":"EN74jx","lat":44.96724,"lon":-85.19796,"city":"Bellaire, MI"}
+]

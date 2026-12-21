@@ -1,0 +1,13 @@
+[
+{"c":"VA7LPG","f":444.3,"o":5.0,"t":"141.3","m":"FM","g":"CN79vh","lat":49.3082,"lon":-124.2342,"city":"Nanoose Bay, BC Canada"},
+{"c":"VA7RFR","f":147.08,"o":0.6,"t":"141.3","m":"FM","g":"CN79uh","lat":49.30354,"lon":-124.32496,"city":"Parksville, BC Canada"},
+{"c":"VA7RJE","f":147.465,"o":0.0,"t":"0.00","m":"FM","g":"CN79of","lat":49.22645,"lon":-124.7945,"city":"Port Alberni, BC Canada"},
+{"c":"VE7CIM","f":444.25,"o":5.0,"t":"CC1","m":"DMR","g":"CN79og","lat":49.2769,"lon":-124.79731,"city":"Port Alberni, Canada, British Columbia"},
+{"c":"VE7KU","f":147.24,"o":0.6,"t":"141.3","m":"FM","g":"CN79qg","lat":49.27256,"lon":-124.6279,"city":"Port Alberni, BC Canada"},
+{"c":"VE7NVI","f":146.58,"o":0.0,"t":"0","m":"FM","g":"CN79jx","lat":49.96,"lon":-125.23,"city":"Campbell River-Echolink#223569, BC Canada"},
+{"c":"VE7PQA","f":147.28,"o":0.6,"t":"141.3","m":"FM","g":"CN79uh","lat":49.3179,"lon":-124.3111,"city":"Parksville, BC Canada"},
+{"c":"VE7PZU","f":440.05,"o":5.0,"t":"CC1","m":"DMR","g":"CN79ir","lat":49.7498,"lon":-125.255,"city":"Campbell River, Canada, British Columbia"},
+{"c":"VE7RAP","f":146.91,"o":-0.6,"t":"141.3","m":"FM","g":"CN79mr","lat":49.71149,"lon":-124.97267,"city":"Courtenay, BC Canada"},
+{"c":"VE7RAP","f":442.575,"o":5.0,"t":"CC1","m":"DMR","g":"CN79mq","lat":49.68414,"lon":-124.99045,"city":"Courtenay, Canada, British Columbia"},
+{"c":"VE7RXZ","f":147.22,"o":0.6,"t":"100.0","m":"FM","g":"CN79xf","lat":49.2221,"lon":-124.0039,"city":"Sunshine Coast, BC Canada"}
+]

@@ -1,0 +1,13 @@
+[
+{"c":"VA2RFI","f":146.655,"o":-0.6,"t":"CC7","m":"DMR","g":"FN48jj","lat":48.41273,"lon":-71.23543,"city":"Chicoutimi, Canada, Quebec"},
+{"c":"VA2RPE","f":147.075,"o":-0.6,"t":"CC7","m":"DMR","g":"FN48nh","lat":48.32619,"lon":-70.8974,"city":"Saguenay-Centre, Canada, Quebec"},
+{"c":"VA2RUR","f":442.6,"o":5.0,"t":"CC7","m":"DMR","g":"FN48pn","lat":48.57683,"lon":-70.67289,"city":"La Baie, Canada, Quebec"},
+{"c":"VE2LPO","f":147.36,"o":0.6,"t":"CC12","m":"DMR","g":"FN48em","lat":48.53169,"lon":-71.65152,"city":"Alma, Canada, Quebec"},
+{"c":"VE2RCB","f":147.255,"o":0.6,"t":"CC1","m":"DMR","g":"FN48jk","lat":48.4219,"lon":-71.24691,"city":"Jonquiere, Canada, Quebec"},
+{"c":"VE2RCR","f":146.94,"o":-0.6,"t":"127.3","m":"FM","g":"FN48gm","lat":48.53314,"lon":-71.5,"city":"Saguenay Lac-St-Jean, Qc"},
+{"c":"VE2RKY","f":145.21,"o":-0.6,"t":"100.0","m":"FM","g":"FN48eo","lat":48.593,"lon":-71.59,"city":"Alma, Qc"},
+{"c":"VE2RKY","f":442.25,"o":5.0,"t":"127.3","m":"FM","g":"FN48eo","lat":48.593,"lon":-71.59,"city":"Alma, Qc"},
+{"c":"VE2RRX","f":146.76,"o":-0.6,"t":"CC7","m":"DMR","g":"FN48nh","lat":48.3283,"lon":-70.88308,"city":"La Baie, Canada, Quebec"},
+{"c":"VE2RRY","f":448.125,"o":-5.0,"t":"CC2","m":"DMR","g":"FN48kj","lat":48.38435,"lon":-71.11976,"city":"Chicoutimi, Canada, Quebec"},
+{"c":"VE2XEN","f":448.025,"o":-5.0,"t":"100.0","m":"FM","g":"FN48kj","lat":48.38461,"lon":-71.11727,"city":"Chicoutimi Qc  Canada"}
+]

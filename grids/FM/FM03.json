@@ -1,0 +1,23 @@
+[
+{"c":"K5EK","f":147.225,"o":0.6,"t":"88.5","m":"FM","g":"FM03ww","lat":33.94655,"lon":-78.11804,"city":"St. James, Brunswick county, NC"},
+{"c":"KB4NHB","f":440.725,"o":5.0,"t":"CC2","m":"DMR","g":"FM03xp","lat":33.6545,"lon":-78.0422,"city":"Myrtle Beach, South Carolina"},
+{"c":"KD4GHL","f":444.75,"o":5.0,"t":"118.8","m":"FM","g":"FM03rv","lat":33.89073,"lon":-78.56834,"city":"Calabash, Brunswick county, NC"},
+{"c":"KN4V","f":444.0,"o":5.0,"t":"67","m":"FM","g":"FM03ij","lat":33.387,"lon":-79.28414,"city":"Georgetown, SC"},
+{"c":"KW4BET","f":146.58,"o":0.0,"t":"67.0","m":"FM","g":"FM03qu","lat":33.84201,"lon":-78.64001,"city":"North Myrtle Beach, SC"},
+{"c":"N2CUE","f":440.8,"o":5.0,"t":"CC7","m":"DMR","g":"FM03pu","lat":33.85,"lon":-78.75,"city":"Longs, South Carolina"},
+{"c":"N2MH","f":442.6,"o":5.0,"t":"141.3","m":"FM","g":"FM03ww","lat":33.92419,"lon":-78.14253,"city":"Oak Island, NC"},
+{"c":"N3TX","f":145.5,"o":0.0,"t":"88.5","m":"FM","g":"FM03mo","lat":33.62057,"lon":-78.99415,"city":"Myrtle Beach, SC USA"},
+{"c":"N4GM","f":444.6,"o":5.0,"t":"88.5","m":"FM","g":"FM03wv","lat":33.9163,"lon":-78.1308,"city":"Oak Island, Oak Island Water Tower, Brunswick county, NC"},
+{"c":"N4GM","f":444.75,"o":5.0,"t":"118.8","m":"FM","g":"FM03rv","lat":33.89073,"lon":-78.56834,"city":"Calabash, NC"},
+{"c":"NE4SC","f":444.0875,"o":5.0,"t":"CC1","m":"DMR","g":"FM03os","lat":33.7873,"lon":-78.7614,"city":"North Myrtle Beach, South Carolina"},
+{"c":"NE4SC","f":444.925,"o":5.0,"t":"123.0","m":"FM","g":"FM03kw","lat":33.95048,"lon":-79.10784,"city":"Aynor, SC."},
+{"c":"W2SOC","f":443.0,"o":5.0,"t":"162.2","m":"FM","g":"FM03lt","lat":33.79984,"lon":-79.00158,"city":"Conway SC"},
+{"c":"W2SWR","f":147.44,"o":0.0,"t":"151.4","m":"FM","g":"FM03kw","lat":33.95048,"lon":-79.10784,"city":"Aynor, SC."},
+{"c":"W2SWR","f":223.15,"o":0.0,"t":"100","m":"FM","g":"FM03kw","lat":33.95048,"lon":-79.10784,"city":"Aynor, SC."},
+{"c":"W2SWR","f":432.45,"o":0.0,"t":"100.00","m":"FM","g":"FM03qv","lat":33.88661,"lon":-78.6299,"city":"Little River, SC."},
+{"c":"W4APE","f":145.23,"o":-0.6,"t":"123.0","m":"FM","g":"FM03am","lat":33.53982,"lon":-79.99146,"city":"Greeleyville, SC"},
+{"c":"W4APE","f":444.75,"o":5.0,"t":"123.0","m":"FM","g":"FM03am","lat":33.53653,"lon":-79.98905,"city":"Greeleyville, SC"},
+{"c":"WR4SC","f":146.715,"o":-0.6,"t":"162.2","m":"FM","g":"FM03lu","lat":33.85074,"lon":-79.05006,"city":"Conway, SC"},
+{"c":"WR4SC","f":146.805,"o":-0.6,"t":"85.4","m":"FM","g":"FM03ln","lat":33.55238,"lon":-79.04549,"city":"Murrell\u2019s Inlet, SC"},
+{"c":"WR4SC","f":441.675,"o":5.0,"t":"162.2","m":"FM","g":"FM03lu","lat":33.836,"lon":-79.04781,"city":"Conway, SC"}
+]

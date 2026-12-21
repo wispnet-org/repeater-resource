@@ -1,0 +1,11 @@
+[
+{"c":"K4DJQ","f":443.1125,"o":0.6,"t":"CC1","m":"DMR","g":"FM07sa","lat":37.0361,"lon":-78.4783,"city":"Keysville, Virginia"},
+{"c":"K4DND","f":146.73,"o":-0.6,"t":"151.4","m":"FM","g":"FM07sx","lat":37.98355,"lon":-78.48349,"city":"Charlottesville, VA USA"},
+{"c":"K4JK","f":444.5375,"o":5.0,"t":"CC1","m":"DMR","g":"FM07us","lat":37.76,"lon":-78.26,"city":"Fork Union, Virginia"},
+{"c":"KG4HOT","f":224.6,"o":-1.6,"t":"151.4","m":"FM","g":"FM07rx","lat":37.96168,"lon":-78.50963,"city":"Charlottesville, VA USA"},
+{"c":"KO4BMA","f":223.4,"o":0.0,"t":"131.8","m":"FM","g":"FM07rq","lat":37.67982,"lon":-78.50718,"city":"Poquoson,va"},
+{"c":"N3OG","f":444.025,"o":5.0,"t":"136.5","m":"FM","g":"FM07hi","lat":37.34206,"lon":-79.34059,"city":"Forest, VA"},
+{"c":"W4DHW","f":441.925,"o":5.0,"t":"CC1","m":"DMR","g":"FM07gs","lat":37.78402,"lon":-79.44282,"city":"Lexington, Virginia"},
+{"c":"WA4RTS","f":146.655,"o":-0.6,"t":"CC1","m":"DMR","g":"FM07jn","lat":37.56576,"lon":-79.19038,"city":"Lynchburg, Virginia"},
+{"c":"WA4TFZ","f":146.76,"o":-0.6,"t":"151.4","m":"FM","g":"FM07pw","lat":37.92996,"lon":-78.73913,"city":"Covesville, VA"}
+]

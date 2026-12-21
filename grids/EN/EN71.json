@@ -1,0 +1,21 @@
+[
+{"c":"K8ADM","f":443.375,"o":5.0,"t":"107.2","m":"FM","g":"EN71xv","lat":41.89655,"lon":-84.03476,"city":"Adrian, Michigan"},
+{"c":"K8BSR","f":443.5375,"o":5.0,"t":"67.0","m":"FM","g":"EN71uq","lat":41.67236,"lon":-84.32734,"city":"Fayette, Ohio"},
+{"c":"K8LRC","f":446.4,"o":0.0,"t":"114.8","m":"FM","g":"EN71rq","lat":41.67816,"lon":-84.55782,"city":"Pioneer, OH USA"},
+{"c":"K8VON","f":147.09,"o":0.6,"t":"107.2","m":"FM","g":"EN71th","lat":41.29757,"lon":-84.35781,"city":"Defiance, OH USA"},
+{"c":"K9CWM","f":147.43,"o":0.0,"t":"107.2","m":"FM","g":"EN71mn","lat":41.56604,"lon":-84.9906,"city":"Pleasant Lake, IN USA"},
+{"c":"K9DEW","f":146.985,"o":0.6,"t":"141.3","m":"FM","g":"EN71ce","lat":41.1896,"lon":-85.77844,"city":"Warsaw, IN USA"},
+{"c":"K9MMQ","f":927.025,"o":25.0,"t":"141.3","m":"FM","g":"EN71ha","lat":41.00484,"lon":-85.35353,"city":"Roanoke, IN USA"},
+{"c":"K9SLN","f":444.8,"o":0.0,"t":"0","m":"FM","g":"EN71le","lat":41.16941,"lon":-85.05137,"city":"Fort Wayne, IN USA"},
+{"c":"KA8OFE","f":443.2125,"o":5.0,"t":"107.2","m":"FM","g":"EN71qm","lat":41.5168,"lon":-84.66202,"city":"Blakeslee, Ohio"},
+{"c":"KA8VBR","f":443.2125,"o":5.0,"t":"CC2","m":"DMR","g":"EN71qm","lat":41.51511,"lon":-84.66197,"city":"Bryan, Ohio"},
+{"c":"KC9QDO","f":147.18,"o":0.0,"t":"131.8","m":"FM","g":"EN71mp","lat":41.64,"lon":-84.99,"city":"Angola, IN USA"},
+{"c":"KD8JDR","f":443.6,"o":5.0,"t":"CC12","m":"DMR","g":"EN71xn","lat":41.57193,"lon":-84.00393,"city":"Delta, Ohio"},
+{"c":"KD8UJS","f":446.4,"o":0.0,"t":"100.0","m":"FM","g":"EN71qx","lat":41.96548,"lon":-84.65482,"city":"Jonesville, MI USA"},
+{"c":"KR8MER","f":444.3,"o":5.0,"t":"CC1","m":"DMR","g":"EN71xa","lat":41.0103,"lon":-84.0457,"city":"Columbus Grove, Ohio"},
+{"c":"N8RLD","f":145.41,"o":0.6,"t":"107.2","m":"FM","g":"EN71ul","lat":41.4985,"lon":-84.3144,"city":"Archbold, OH USA"},
+{"c":"N8VPZ","f":442.5125,"o":5.0,"t":"CC1","m":"DMR","g":"EN71aw","lat":41.94008,"lon":-85.94681,"city":"Dowagiac, Michigan"},
+{"c":"N9MTF","f":442.6375,"o":5.0,"t":"CC1","m":"DMR","g":"EN71kc","lat":41.09637,"lon":-85.10992,"city":"Fort Wayne, Indiana"},
+{"c":"N9MTF","f":442.8,"o":5.0,"t":"CC1","m":"DMR","g":"EN71gc","lat":41.10785,"lon":-85.49179,"city":"Columbia CIty, Indiana"},
+{"c":"W8QTE","f":145.37,"o":-0.6,"t":"85.4","m":"FM","g":"EN71xv","lat":41.89565,"lon":-84.02918,"city":"Adrian, Michigan"}
+]

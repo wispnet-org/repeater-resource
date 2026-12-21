@@ -1,0 +1,23 @@
+[
+{"c":"AK2O","f":223.9,"o":0.6,"t":"","m":"FM","g":"DN18ae","lat":48.18128,"lon":-117.98997,"city":"Chewelah, WA"},
+{"c":"K7BNR","f":442.5,"o":5.0,"t":"131.8","m":"FM","g":"DN18pi","lat":48.33434,"lon":-116.68922,"city":"Sandpoint, ID"},
+{"c":"K7JEP","f":145.49,"o":-0.6,"t":"136.5","m":"FM","g":"DN18mb","lat":48.07879,"lon":-116.95354,"city":"Sandpoint, ID"},
+{"c":"K7JEP","f":444.55,"o":5.0,"t":"100.0","m":"FM","g":"DN18mb","lat":48.07879,"lon":-116.95354,"city":"Priest River, ID"},
+{"c":"KB7ARA","f":223.9,"o":0.6,"t":"","m":"FM","g":"DN18ae","lat":48.18128,"lon":-117.98997,"city":"Chewelah, WA"},
+{"c":"KC7TIG","f":147.44,"o":0.0,"t":"100.","m":"FM","g":"DN18ur","lat":48.73125,"lon":-116.30894,"city":"Bonners Ferry, ID USA"},
+{"c":"KF7YWR","f":443.625,"o":5.0,"t":"100.0","m":"FM","g":"DN18qg","lat":48.26902,"lon":-116.64597,"city":"Sandpoint, ID"},
+{"c":"N7KAM","f":145.41,"o":-0.6,"t":"77.0","m":"FM","g":"DN18om","lat":48.51479,"lon":-116.80252,"city":"Bonners Ferry"},
+{"c":"N7WRR","f":147.36,"o":0.6,"t":"","m":"FM","g":"DN18ae","lat":48.18128,"lon":-117.98997,"city":"Chewelah, WA"},
+{"c":"NK7I","f":147.32,"o":0.6,"t":"167.9","m":"FM","g":"DN18to","lat":48.61665,"lon":-116.37463,"city":"Naples - EchoIRLP 352588, ID USA"},
+{"c":"W4LDO","f":146.4,"o":0.0,"t":"100.0","m":"FM","g":"DN18rx","lat":48.9988,"lon":-116.50133,"city":"Bonners Ferry, ID USA"},
+{"c":"W6SPY","f":146.9,"o":0.6,"t":"100","m":"FM","g":"DN18jd","lat":48.13665,"lon":-117.17423,"city":"Diamond Lake, WA"},
+{"c":"W6SPY","f":442.275,"o":5.0,"t":"100.0","m":"FM","g":"DN18jd","lat":48.13665,"lon":-117.17423,"city":"Diamond Lake, WA"},
+{"c":"W6SPY","f":444.575,"o":5.0,"t":"100","m":"FM","g":"DN18jd","lat":48.13665,"lon":-117.17423,"city":"Diamond Lake, WA"},
+{"c":"W7BFI","f":146.96,"o":-0.6,"t":"123.0","m":"FM","g":"DN18uo","lat":48.61036,"lon":-116.25803,"city":"Bonners Ferry, ID"},
+{"c":"W7KMM","f":147.56,"o":0.0,"t":"100.0","m":"FM","g":"DN18mi","lat":48.3686,"lon":-116.92679,"city":"Lewiston, ID USA"},
+{"c":"W7P0C","f":145.63,"o":-0.6,"t":"100.0","m":"FM","g":"DN18hr","lat":48.74555,"lon":-117.36764,"city":"Ione, WA"},
+{"c":"W7P0C","f":146.9,"o":-0.6,"t":"100.0","m":"FM","g":"DN18jd","lat":48.15211,"lon":-117.20043,"city":"Newport, WA"},
+{"c":"W7P0C","f":147.14,"o":0.6,"t":"100.0","m":"FM","g":"DN18hi","lat":48.35306,"lon":-117.36008,"city":"Cusick, WA"},
+{"c":"W7P0C","f":442.275,"o":5.0,"t":"100.0","m":"D-STAR/FM","g":"DN18jd","lat":48.1473,"lon":-117.19975,"city":"Newport, WA"},
+{"c":"W7POC","f":145.47,"o":-0.6,"t":"100.0","m":"FM","g":"DN18kf","lat":48.20912,"lon":-117.0837,"city":"Newport, WA"}
+]

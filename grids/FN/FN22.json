@@ -1,0 +1,11 @@
+[
+{"c":"N2LEN","f":147.15,"o":0.6,"t":"114.8","m":"FM","g":"FN22wi","lat":42.33624,"lon":-74.15299,"city":"East Windham, NY USA"},
+{"c":"N2YOW","f":146.73,"o":-0.6,"t":"100.0","m":"P25","g":"FN22ab","lat":42.06174,"lon":-75.95103,"city":"Binghamton, NY"},
+{"c":"N3LD","f":145.29,"o":-0.6,"t":"131.8","m":"YSF/FM","g":"FN22bb","lat":42.04827,"lon":-75.84961,"city":"Conklin / Vestal, NY"},
+{"c":"W2RME","f":146.685,"o":-0.6,"t":"110.9","m":"FM","g":"FN22gk","lat":42.45334,"lon":-75.46984,"city":"Guilford/Norwich NY"},
+{"c":"W2RME","f":443.6,"o":5.0,"t":"110.9","m":"FM","g":"FN22gk","lat":42.45334,"lon":-75.46984,"city":"Guilford/Norwich NY"},
+{"c":"WA2DTN","f":444.6,"o":5.0,"t":"162.2","m":"FM","g":"FN22ev","lat":42.89865,"lon":-75.64022,"city":"Morrisville, NY"},
+{"c":"WA2GUG","f":146.58,"o":0.0,"t":"136.5","m":"FM","g":"FN22xi","lat":42.34167,"lon":-74.03,"city":"Cairo, NY USA"},
+{"c":"WA2UMX","f":147.375,"o":0.6,"t":"","m":"D-STAR","g":"FN22xp","lat":42.63143,"lon":-74.01146,"city":"Berne, NY"},
+{"c":"WA2UMX-B","f":443.3,"o":5.0,"t":"","m":"D-STAR","g":"FN22xp","lat":42.63143,"lon":-74.01146,"city":"Berne, NY"}
+]

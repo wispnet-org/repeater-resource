@@ -1,0 +1,12 @@
+[
+{"c":"KH6E","f":146.7,"o":-0.6,"t":"100.0","m":"FM","g":"BL02hf","lat":22.2233,"lon":-159.39519,"city":"Kilauea"},
+{"c":"KH6E","f":146.92,"o":-0.6,"t":"100.0","m":"FM","g":"BL02ha","lat":22.01699,"lon":-159.35266,"city":"Wailua, Hawaii"},
+{"c":"KH6E","f":147.1,"o":0.6,"t":"100.0","m":"FM","g":"BL02eb","lat":22.05019,"lon":-159.65828,"city":"Waimea, Hawaii"},
+{"c":"KH6JPL","f":147.12,"o":0.6,"t":"","m":"FM","g":"BL02ha","lat":22.03918,"lon":-159.35518,"city":"Mauna Kapu, Hawaii"},
+{"c":"KH6NS","f":146.74,"o":-0.6,"t":"100.0","m":"FM","g":"BL02hf","lat":22.20863,"lon":-159.40669,"city":"Kilauea, Hawaii"},
+{"c":"KH6S","f":442.25,"o":5.0,"t":"100.0","m":"FM","g":"BL02ha","lat":22.00173,"lon":-159.35769,"city":"Lihue, Kauai, Hawaii"},
+{"c":"KH6S","f":442.5,"o":5.0,"t":"100.0","m":"FM","g":"BL02ib","lat":22.07473,"lon":-159.31916,"city":"Kapaa, Hawaii"},
+{"c":"WH6CZB","f":146.8,"o":-0.6,"t":"159.8","m":"FM","g":"BL02ha","lat":22.03918,"lon":-159.35518,"city":"Mauna Kapu, Hawaii"},
+{"c":"WH6CZB","f":444.1,"o":5.0,"t":"","m":"DMR","g":"BL02ha","lat":22.03918,"lon":-159.35518,"city":"Mauna Kapu, Hawaii"},
+{"c":"WH6TF","f":444.3,"o":5.0,"t":"","m":"DMR","g":"BL02ib","lat":22.07473,"lon":-159.31916,"city":"Kapaa, Hawaii"}
+]

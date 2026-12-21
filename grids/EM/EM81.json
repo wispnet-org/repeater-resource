@@ -1,0 +1,12 @@
+[
+{"c":"KE4RJI","f":444.875,"o":5.0,"t":"CC1","m":"DMR","g":"EM81fk","lat":31.45245,"lon":-83.50454,"city":"Tifton, Georgia"},
+{"c":"KK4GXP","f":440.8,"o":5.0,"t":"CC1","m":"DMR","g":"EM81qf","lat":31.22825,"lon":-82.59219,"city":"Millwood, Georgia"},
+{"c":"KM4EYX","f":145.25,"o":-0.6,"t":"141.3","m":"FM","g":"EM81nm","lat":31.5239,"lon":-82.87249,"city":"Douglas/Georgia/USA"},
+{"c":"N4TCA-R","f":145.27,"o":-0.6,"t":"141.3","m":"FM","g":"EM81rf","lat":31.22321,"lon":-82.57604,"city":"WAYCROSS, GA"},
+{"c":"SERA","f":145.42,"o":-0.6,"t":"","m":"FM","g":"EM81ve","lat":31.18,"lon":-82.24,"city":"Waycross-GA, Florida"},
+{"c":"SERA","f":147.165,"o":-147.165,"t":"141.3","m":"FM","g":"EM81nm","lat":31.52,"lon":-82.87,"city":"Douglas_GA, Florida"},
+{"c":"SERA","f":441.8375,"o":5.0,"t":"","m":"FM","g":"EM81ve","lat":31.18,"lon":-82.24,"city":"Waycross-GA, Florida"},
+{"c":"SERA","f":443.1375,"o":5.0,"t":"","m":"FM","g":"EM81nm","lat":31.52,"lon":-82.87,"city":"Douglas GA, Florida"},
+{"c":"W4JSF","f":147.165,"o":0.6,"t":"141.3","m":"FM","g":"EM81nm","lat":31.5239,"lon":-82.87249,"city":"Douglas/Georgia/USA"},
+{"c":"W4JSF","f":444.4,"o":5.0,"t":"141.3","m":"FM","g":"EM81nm","lat":31.5239,"lon":-82.87249,"city":"Douglas/Georgia/USA"}
+]

@@ -1,0 +1,16 @@
+[
+{"c":"K0MIW","f":444.525,"o":5.0,"t":"CC1","m":"DMR","g":"EN32nb","lat":42.04753,"lon":-92.91149,"city":"Marshalltown, Iowa"},
+{"c":"KD0Q","f":442.45,"o":5.0,"t":"114.8","m":"FM","g":"EN32re","lat":42.1965,"lon":-92.57321,"city":"Traer, Iowa"},
+{"c":"N0CF","f":441.9875,"o":5.0,"t":"CC1","m":"DMR","g":"EN32da","lat":42.0171,"lon":-93.6745,"city":"Cedar Falls, Iowa"},
+{"c":"N0CF","f":927.0875,"o":-25.0,"t":"CC1","m":"DMR","g":"EN32da","lat":42.0171,"lon":-93.6745,"city":"Cedar Falls, Iowa"},
+{"c":"W0ALO","f":444.9,"o":5.0,"t":"CC1","m":"DMR","g":"EN32tl","lat":42.46074,"lon":-92.34618,"city":"Waterloo, Iowa"},
+{"c":"W0GEN","f":443.275,"o":5.0,"t":"CC1","m":"DMR","g":"EN32tl","lat":42.4723,"lon":-92.414,"city":"Waterloo, Iowa"},
+{"c":"W0MG","f":443.725,"o":5.0,"t":"CC1","m":"DMR","g":"EN32sm","lat":42.5269,"lon":-92.4396,"city":"Waterloo, Iowa"},
+{"c":"W0PD","f":442.325,"o":5.0,"t":"136.5","m":"FM","g":"EN32mk","lat":42.43235,"lon":-92.93055,"city":"Wellsburg, Iowa"},
+{"c":"W0RBK","f":443.875,"o":5.0,"t":"CC1","m":"DMR","g":"EN32oi","lat":42.35486,"lon":-92.7801,"city":"Grundy Center, Iowa"},
+{"c":"W0RBK","f":444.875,"o":5.0,"t":"CC1","m":"DMR","g":"EN32qh","lat":42.3255,"lon":-92.6061,"city":"Reinbeck, Iowa"},
+{"c":"W0RBK/R","f":146.655,"o":-0.6,"t":"136.5","m":"FM","g":"EN32oi","lat":42.35485,"lon":-92.77988,"city":"Grundy Center, IA"},
+{"c":"W0YL","f":147.24,"o":0.6,"t":"114.8","m":"FM","g":"EN32fb","lat":42.04607,"lon":-93.57774,"city":"Ames, Nevada"},
+{"c":"W0YR","f":443.975,"o":5.0,"t":"CC1","m":"DMR","g":"EN32eb","lat":42.07892,"lon":-93.65872,"city":"Ames, Iowa"},
+{"c":"WA0TPN","f":146.655,"o":-0.6,"t":"136.5","m":"FM","g":"EN32qh","lat":42.3236,"lon":-92.59936,"city":"Reinbeck, IA"}
+]

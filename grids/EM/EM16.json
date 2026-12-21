@@ -1,0 +1,12 @@
+[
+{"c":"AE5DN","f":442.625,"o":5.0,"t":"CC1","m":"DMR","g":"EM16bj","lat":36.39816,"lon":-97.88044,"city":"Oklahoma City NW, Oklahoma"},
+{"c":"AE5DN","f":444.475,"o":5.0,"t":"CC1","m":"DMR","g":"EM16jc","lat":36.10849,"lon":-97.19637,"city":"Stillwater, Oklahoma"},
+{"c":"K5BOX","f":444.75,"o":5.0,"t":"CC1","m":"DMR","g":"EM16jq","lat":36.69804,"lon":-97.2072,"city":"Ponca City, Oklahoma"},
+{"c":"N5PC","f":146.73,"o":-0.6,"t":"88.5","m":"FM","g":"EM16lp","lat":36.66622,"lon":-97.02685,"city":"Ponca City, Oklahoma"},
+{"c":"W5BE","f":442.675,"o":5.0,"t":"88.5","m":"FM","g":"EM16lr","lat":36.74119,"lon":-97.06063,"city":"Ponca City, Oklahoma"},
+{"c":"W5HZZ","f":146.73,"o":-0.6,"t":"88.5","m":"FM","g":"EM16jq","lat":36.68941,"lon":-97.16828,"city":"Ponca City, Oklahoma"},
+{"c":"W5HZZ","f":146.97,"o":-0.6,"t":"88.5","m":"FM","g":"EM16jq","lat":36.68941,"lon":-97.16828,"city":"Ponca City, Oklahoma"},
+{"c":"W5IAS","f":442.475,"o":5.0,"t":"CC2","m":"DMR","g":"EM16xc","lat":36.11687,"lon":-96.02445,"city":"Bartlesville, Oklahoma"},
+{"c":"W5IAS","f":444.45,"o":5.0,"t":"CC1","m":"DMR","g":"EM16tc","lat":36.12453,"lon":-96.35995,"city":"Bartlesville, Oklahoma"},
+{"c":"WA5ZBW","f":147.375,"o":0.6,"t":"141.3","m":"FM","g":"EM16bj","lat":36.39559,"lon":-97.87839,"city":"Enid, Oklahoma"}
+]

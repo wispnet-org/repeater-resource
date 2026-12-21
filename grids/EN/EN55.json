@@ -1,0 +1,8 @@
+[
+{"c":"AA9JR","f":443.95,"o":5.0,"t":"CC1","m":"DMR","g":"EN55qh","lat":45.323,"lon":-88.623,"city":"Townsend, Wisconsin"},
+{"c":"KB9QJN","f":145.19,"o":-0.6,"t":"CC5","m":"DMR","g":"EN55de","lat":45.17464,"lon":-89.71788,"city":"Merrill, Wisconsin"},
+{"c":"KB9QJN","f":146.64,"o":-0.6,"t":"114.8","m":"FM","g":"EN55de","lat":45.17333,"lon":-89.71583,"city":"Merrill , WI USA"},
+{"c":"N9OVR","f":443.5,"o":5.0,"t":"114.8","m":"FM","g":"EN55de","lat":45.18296,"lon":-89.68622,"city":"Merrill, WI"},
+{"c":"W9RRA","f":147.195,"o":0.6,"t":"114.8","m":"FM","g":"EN55dt","lat":45.82185,"lon":-89.72179,"city":"Minocqua, WI, WI USA"},
+{"c":"W9SM","f":147.135,"o":0.6,"t":"114.8","m":"FM","g":"EN55gb","lat":45.0466,"lon":-89.47369,"city":"Wausau, WI"}
+]

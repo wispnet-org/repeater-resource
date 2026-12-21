@@ -1,0 +1,18 @@
+[
+{"c":"K4AHS","f":440.6125,"o":0.6,"t":"CC1","m":"DMR","g":"EM88ql","lat":38.47841,"lon":-82.63794,"city":"Ashland, Kentucky"},
+{"c":"KB8TGK","f":443.55,"o":5.0,"t":"CC1","m":"DMR","g":"EM88vl","lat":38.49515,"lon":-82.20069,"city":"Huntington, West Virginia"},
+{"c":"KB8TGK","f":443.85,"o":5.0,"t":"162.2","m":"FM","g":"EM88vm","lat":38.50579,"lon":-82.20918,"city":"Huntingtion Wv"},
+{"c":"KD4DZE","f":146.7,"o":-0.6,"t":"107.2","m":"FM","g":"EM88mh","lat":38.33258,"lon":-82.9485,"city":"Grayson, KY"},
+{"c":"KF4BRO","f":145.47,"o":-0.6,"t":"","m":"FM","g":"EM88cp","lat":38.64746,"lon":-83.76448,"city":"Maysville, KY"},
+{"c":"KF4BRO","f":146.955,"o":-0.6,"t":"107.2","m":"FM","g":"EM88dk","lat":38.43638,"lon":-83.68286,"city":"Flemingsburg, KY"},
+{"c":"KG4DVE","f":146.94,"o":-0.6,"t":"107.2","m":"FM","g":"EM88qj","lat":38.38708,"lon":-82.66228,"city":"Ashland, KY"},
+{"c":"KG4DVE","f":147.33,"o":0.6,"t":"107.2","m":"FM","g":"EM88lr","lat":38.72027,"lon":-83.00274,"city":"Ashland, KY"},
+{"c":"KG4DVE","f":444.3125,"o":5.0,"t":"CC7","m":"DMR","g":"EM88qj","lat":38.387,"lon":-82.6621,"city":"Catlettsburg, Kentucky"},
+{"c":"KJ4GRJ","f":440.65,"o":5.0,"t":"CC1","m":"DMR","g":"EM88qb","lat":38.05649,"lon":-82.63745,"city":"Louisa, Kentucky"},
+{"c":"KY4TVS","f":145.41,"o":-0.6,"t":"CC1","m":"DMR","g":"EM88qj","lat":38.3871,"lon":-82.66206,"city":"Ashland, Kentucky"},
+{"c":"N1DJS","f":146.73,"o":-0.6,"t":"162.2","m":"YSF/FM","g":"EM88bu","lat":38.86451,"lon":-83.90409,"city":"Georgetown, OH"},
+{"c":"N8QA","f":145.39,"o":-0.6,"t":"136.5","m":"FM","g":"EM88pt","lat":38.80572,"lon":-82.72873,"city":"South Webster, OH"},
+{"c":"W8SOE","f":146.61,"o":-0.6,"t":"103.5","m":"FM","g":"EM88so","lat":38.6151,"lon":-82.46128,"city":"Willow Wood, OH"},
+{"c":"W8SOE","f":146.715,"o":-0.6,"t":"103.5","m":"FM","g":"EM88rk","lat":38.42342,"lon":-82.53658,"city":"Chesapeake, OH"},
+{"c":"WA4SWF","f":147.39,"o":0.6,"t":"127.3","m":"FM","g":"EM88qc","lat":38.11449,"lon":-82.6031,"city":"Louisa, KY"}
+]

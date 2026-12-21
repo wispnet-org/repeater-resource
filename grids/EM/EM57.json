@@ -1,0 +1,20 @@
+[
+{"c":"AB9S","f":145.31,"o":-0.6,"t":"88.5","m":"FM","g":"EM57ej","lat":37.38637,"lon":-89.65636,"city":"Jackson, MO"},
+{"c":"AB9S","f":224.3,"o":-1.6,"t":"88.5","m":"FM","g":"EM57dj","lat":37.38131,"lon":-89.66776,"city":"Jackson, MO"},
+{"c":"AB9S/R","f":442.75,"o":5.0,"t":"100.0","m":"FM","g":"EM57fh","lat":37.3328,"lon":-89.54947,"city":"Cape Girardeau, MO"},
+{"c":"AD0BY","f":444.3,"o":5.0,"t":"88.5","m":"FM","g":"EM57fh","lat":37.29722,"lon":-89.55901,"city":"Cape Girardeau/MO"},
+{"c":"K4GFX","f":147.285,"o":0.6,"t":"100","m":"FM","g":"EM57xg","lat":37.26235,"lon":-88.07839,"city":"Fredonia, Ky."},
+{"c":"K6ERS","f":444.775,"o":5.0,"t":"CC0","m":"DMR","g":"EM57jr","lat":37.72727,"lon":-89.21675,"city":"Carbondale, Illinois"},
+{"c":"K9GOX","f":146.85,"o":-0.6,"t":"88.5","m":"FM","g":"EM57hn","lat":37.54975,"lon":-89.34734,"city":"Alto Pass, IL"},
+{"c":"K9GOX/R","f":145.31,"o":-0.6,"t":"88.5","m":"FM","g":"EM57jr","lat":37.73171,"lon":-89.21566,"city":"Carbondale, IL"},
+{"c":"KB0ZAW","f":146.97,"o":-0.6,"t":"100","m":"FM","g":"EM57ff","lat":37.21635,"lon":-89.52612,"city":"Scott City, MO"},
+{"c":"W0QMF","f":146.61,"o":-0.6,"t":"","m":"FM","g":"EM57fh","lat":37.30349,"lon":-89.52304,"city":"Cape Girardeau, MO"},
+{"c":"W0QMF","f":146.685,"o":-0.6,"t":"100","m":"FM","g":"EM57fh","lat":37.30349,"lon":-89.52304,"city":"Cape Girardeau, MO"},
+{"c":"W0QMF","f":146.82,"o":-0.6,"t":"100","m":"FM","g":"EM57ah","lat":37.30589,"lon":-89.97038,"city":"Marble Hill, MO"},
+{"c":"W0RMS","f":444.2,"o":5.0,"t":"","m":"FM","g":"EM57fh","lat":37.30349,"lon":-89.52304,"city":"Cape Girardeau, MO"},
+{"c":"WB0TYV","f":146.94,"o":-0.6,"t":"","m":"FM","g":"EM57fh","lat":37.30349,"lon":-89.52304,"city":"Cape Girardeau, MO"},
+{"c":"WB0VTM","f":146.25,"o":-0.6,"t":"88.5","m":"FM","g":"EM57mr","lat":37.72452,"lon":-88.94565,"city":"Marion, IL"},
+{"c":"WB0VTM","f":444.975,"o":5.0,"t":"88.5","m":"FM","g":"EM57ov","lat":37.91234,"lon":-88.78227,"city":"West Frankfort, IL"},
+{"c":"WY9S","f":147.315,"o":0.6,"t":"100","m":"FM","g":"EM57br","lat":37.72751,"lon":-89.86455,"city":"Perryville, MO"},
+{"c":"WY9S","f":444.225,"o":5.0,"t":"","m":"YSF/FM","g":"EM57br","lat":37.72751,"lon":-89.86455,"city":"Perryville, MO"}
+]

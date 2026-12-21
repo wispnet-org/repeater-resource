@@ -1,0 +1,23 @@
+[
+{"c":"AB8DT","f":443.475,"o":5.0,"t":"","m":"YSF","g":"EN73ff","lat":43.22336,"lon":-85.55142,"city":"Cedar Springs, Michigan"},
+{"c":"AF8U","f":146.9,"o":-0.6,"t":"","m":"YSF/FM","g":"EN73bv","lat":43.90112,"lon":-85.85173,"city":"Baldwin, MI"},
+{"c":"KB8IFE","f":145.45,"o":-0.6,"t":"","m":"YSF","g":"EN73cn","lat":43.5503,"lon":-85.772,"city":"White Cloud, MI"},
+{"c":"KB8IFE","f":444.975,"o":5.0,"t":"","m":"YSF/FM","g":"EN73cn","lat":43.5503,"lon":-85.772,"city":"White Cloud, MI"},
+{"c":"KC8MSE","f":442.0125,"o":0.6,"t":"CC1","m":"DMR","g":"EN73al","lat":43.46831,"lon":-85.91797,"city":"Fremont, Michigan"},
+{"c":"KD6RGX","f":145.555,"o":0.0,"t":"250.3","m":"FM","g":"EN73fc","lat":43.12,"lon":-85.56,"city":"Rockford, MI USA"},
+{"c":"KD6RGX","f":146.25,"o":0.0,"t":"156.7","m":"FM","g":"EN73fc","lat":43.12,"lon":-85.56,"city":"Rockford, MI USA"},
+{"c":"KD8LMI","f":146.98,"o":-0.6,"t":"100.0","m":"FM","g":"EN73je","lat":43.17775,"lon":-85.24712,"city":"Manchester, Michigan"},
+{"c":"KD8RXD","f":443.65,"o":5.0,"t":"CC2","m":"DMR","g":"EN73ha","lat":43.01944,"lon":-85.34832,"city":"Lowell, Michigan"},
+{"c":"KE8CPD","f":446.5,"o":-5.0,"t":"94.8","m":"FM","g":"EN73ff","lat":43.21943,"lon":-85.54233,"city":"Cedar Springs, MI"},
+{"c":"KE8MSP","f":448.2255,"o":-300.438,"t":"CC1","m":"DMR","g":"EN73vo","lat":43.61818,"lon":-84.23423,"city":"Midland, Michigan"},
+{"c":"KJ9O","f":145.35,"o":-0.6,"t":"77.0","m":"FM","g":"EN73va","lat":43.00636,"lon":-84.18524,"city":"Owosso, MI"},
+{"c":"N6PLL","f":147.55,"o":0.0,"t":"162.2","m":"FM","g":"EN73fc","lat":43.12,"lon":-85.56,"city":"Rockford, MI USA"},
+{"c":"NW8J","f":146.88,"o":-0.6,"t":"","m":"FM","g":"EN73ff","lat":43.22336,"lon":-85.55142,"city":"Cedar Springs, Michigan"},
+{"c":"W8DAY","f":146.415,"o":0.0,"t":"100.0","m":"FM","g":"EN73fb","lat":43.0586,"lon":-85.555,"city":"Belmont, MI USA"},
+{"c":"W8IRA","f":145.15,"o":-0.6,"t":"103.5","m":"FM","g":"EN73pn","lat":43.57738,"lon":-84.68235,"city":"Mount Pleasant, MI"},
+{"c":"W8IRA","f":145.29,"o":-0.6,"t":"94.8","m":"FM","g":"EN73gq","lat":43.69808,"lon":-85.48366,"city":"Big Rapids, MI"},
+{"c":"W8USA","f":145.23,"o":-0.6,"t":"94.8","m":"YSF/FM","g":"EN73dd","lat":43.16086,"lon":-85.71004,"city":"Sparta, MI"},
+{"c":"WB8VWK","f":146.8,"o":-0.6,"t":"103.5","m":"YSF/FM","g":"EN73lj","lat":43.40809,"lon":-85.03864,"city":"Edmore, MI"},
+{"c":"WM8TG","f":446.5,"o":-5.0,"t":"","m":"YSF","g":"EN73ik","lat":43.4423,"lon":-85.27913,"city":"Lakeview, Michigan"},
+{"c":"WX8GRN","f":145.27,"o":-0.6,"t":"94.8","m":"FM","g":"EN73ha","lat":43.01935,"lon":-85.34837,"city":"Lowell, MI"}
+]

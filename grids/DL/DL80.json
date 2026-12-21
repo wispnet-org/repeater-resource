@@ -1,0 +1,23 @@
+[
+{"c":"KC1CG","f":53.55,"o":-1.0,"t":"91.5","m":"FM","g":"DL80hp","lat":20.661,"lon":-103.35743,"city":"Washington, ME"},
+{"c":"KC1CG","f":145.49,"o":-0.6,"t":"91.5","m":"FM","g":"DL80hp","lat":20.661,"lon":-103.35743,"city":"Washington, ME"},
+{"c":"KC1CG","f":224.28,"o":-1.6,"t":"91.5","m":"FM","g":"DL80hp","lat":20.661,"lon":-103.35743,"city":"Washington, ME"},
+{"c":"KC1FRJ","f":145.35,"o":-0.6,"t":"CC12","m":"DMR","g":"DL80hq","lat":20.6772,"lon":-103.39078,"city":"Lincoln, ME"},
+{"c":"KQ1L","f":147.18,"o":0.6,"t":"131.8","m":"FM","g":"DL80gq","lat":20.68823,"lon":-103.4317,"city":"York, ME"},
+{"c":"N1UGR","f":145.43,"o":-0.6,"t":"CC12","m":"DMR","g":"DL80gu","lat":20.85423,"lon":-103.42665,"city":"Dresden, ME"},
+{"c":"W1PBR","f":147.06,"o":0.6,"t":"91.5","m":"FM","g":"DL80hp","lat":20.661,"lon":-103.35743,"city":"Washington, ME"},
+{"c":"WZ1J","f":444.9,"o":5.0,"t":"91.5","m":"FM","g":"DL80hp","lat":20.661,"lon":-103.35743,"city":"Washington, ME"},
+{"c":"XE1D","f":145.51,"o":0.0,"t":"100","m":"FM","g":"DL80hq","lat":20.67865,"lon":-103.35806,"city":"Guadalajara, Jal Mexico"},
+{"c":"XE1D","f":147.3,"o":0.6,"t":"127.3","m":"FM","g":"DL80iq","lat":20.69833,"lon":-103.285,"city":"Guadalajara, Jal Mexico"},
+{"c":"XE1EL","f":146.64,"o":-0.6,"t":"88.5","m":"FM","g":"DL80uh","lat":20.32,"lon":-102.33,"city":"Atotonilco el alto, Jal., Jal Mexico"},
+{"c":"XE1EL","f":146.97,"o":0.6,"t":"DMR","m":"FM","g":"DL80sn","lat":20.55,"lon":-102.5,"city":"LOS ALTOS DE JALISCO, JAL Mexico"},
+{"c":"XE1EL","f":438.025,"o":-5.0,"t":"100","m":"FM","g":"DL80sn","lat":20.55,"lon":-102.5,"city":"Guadalajara, JAL Mexico"},
+{"c":"XE1EL","f":438.64,"o":0.0,"t":"100","m":"FM","g":"DL80qs","lat":20.75883,"lon":-102.58883,"city":"ATOTONILCO EL ALTO, Jal Mexico"},
+{"c":"XE1FUZ","f":146.4,"o":0.0,"t":"100.0","m":"FM","g":"DL80tq","lat":20.7058,"lon":-102.34813,"city":"Arandas, JAL Mexico"},
+{"c":"XE1GQP","f":147.36,"o":0.0,"t":"100","m":"FM","g":"DL80ji","lat":20.3551,"lon":-103.2344,"city":"ARJAC,Tlaquepaque, JAL Mexico"},
+{"c":"XE1GUU","f":147.21,"o":0.0,"t":"100","m":"FM","g":"DL80ji","lat":20.3547,"lon":-103.235,"city":"ARJAC,Tlaquepaque, JAL Mexico"},
+{"c":"XE1GUU","f":147.36,"o":0.0,"t":"100","m":"FM","g":"DL80jq","lat":20.68861,"lon":-103.23461,"city":"ARJAC,Tlaquepaque, JAL Mexico"},
+{"c":"XE1GXE","f":147.3,"o":-0.6,"t":"CC1","m":"DMR","g":"DL80qw","lat":20.95334,"lon":-102.66612,"city":"Pegueros, Mexico, Jalisco"},
+{"c":"XE1GXW","f":146.76,"o":-0.6,"t":"CC1","m":"DMR","g":"DL80js","lat":20.75572,"lon":-103.24012,"city":"Guadalajara, Mexico, Jalisco"},
+{"c":"XE1SMD","f":147.36,"o":-0.6,"t":"CC1","m":"DMR","g":"DL80ph","lat":20.29698,"lon":-102.7096,"city":"Jamay, Mexico, Jalisco"}
+]

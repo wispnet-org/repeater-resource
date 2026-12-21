@@ -1,0 +1,20 @@
+[
+{"c":"K4DBN","f":145.49,"o":-0.6,"t":"77.0","m":"FM","g":"EM82hj","lat":32.38857,"lon":-83.35707,"city":"Cochran, GA"},
+{"c":"K4DBN","f":147.15,"o":0.6,"t":"123.0","m":"FM","g":"EM82nm","lat":32.54044,"lon":-82.90376,"city":"Dublin, GA"},
+{"c":"K4DBN","f":147.24,"o":0.6,"t":"77.0","m":"FM","g":"EM82jt","lat":32.81126,"lon":-83.17265,"city":"Irwinton, GA"},
+{"c":"KA4UPI","f":443.3,"o":5.0,"t":"88.5","m":"FM","g":"EM82on","lat":32.56824,"lon":-82.77741,"city":"East Dublin, GA"},
+{"c":"KB4MQ","f":145.21,"o":-0.6,"t":"103.5","m":"FM","g":"EM82je","lat":32.19798,"lon":-83.17615,"city":"Eastman, GA"},
+{"c":"KD4IEZ","f":147.33,"o":0.6,"t":"CC1","m":"DMR","g":"EM82mm","lat":32.53107,"lon":-82.93823,"city":"Dublin, Georgia"},
+{"c":"KD4IEZ","f":442.25,"o":5.0,"t":"91.5","m":"FM","g":"EM82mm","lat":32.5311,"lon":-82.93825,"city":"Dublin, GA"},
+{"c":"KD4UTQ","f":146.895,"o":-0.6,"t":"88.5","m":"FM","g":"EM82eu","lat":32.84069,"lon":-83.6324,"city":"Macon, GA"},
+{"c":"KG4BKO","f":444.9875,"o":5.0,"t":"CC1","m":"DMR","g":"EM82tf","lat":32.2114,"lon":-82.3892,"city":"Vidalia, Georgia"},
+{"c":"WA7RZW","f":446.5,"o":0.0,"t":"77","m":"FM","g":"EM82ex","lat":32.9645,"lon":-83.6504,"city":"Gray, GA USA"},
+{"c":"WA9DDK","f":145.14,"o":-0.6,"t":"88.5","m":"FM","g":"EM82fu","lat":32.86964,"lon":-83.56329,"city":"Macon, GA"},
+{"c":"WA9DDK","f":145.24,"o":-0.6,"t":"88.5","m":"FM","g":"EM82fu","lat":32.86964,"lon":-83.56329,"city":"Macon, GA"},
+{"c":"WA9DDK","f":145.43,"o":-0.6,"t":"88.5","m":"FM","g":"EM82fu","lat":32.86964,"lon":-83.56329,"city":"Macon, GA"},
+{"c":"WA9DDK","f":442.375,"o":5.0,"t":"88.5","m":"FM","g":"EM82fu","lat":32.86964,"lon":-83.56329,"city":"Macon, GA"},
+{"c":"WR4MG","f":146.955,"o":-0.6,"t":"107.2","m":"FM","g":"EM82dl","lat":32.4599,"lon":-83.70986,"city":"Perry"},
+{"c":"WR4MG","f":147.3,"o":0.6,"t":"107.2","m":"FM","g":"EM82dp","lat":32.62505,"lon":-83.69032,"city":"Centerville"},
+{"c":"WX4PCH","f":145.29,"o":-0.6,"t":"82.5","m":"FM","g":"EM82cp","lat":32.65376,"lon":-83.75963,"city":"Byron, GA"},
+{"c":"WX4PCH","f":444.3125,"o":5.0,"t":"CC7","m":"DMR","g":"EM82bn","lat":32.57436,"lon":-83.90004,"city":"Powersville, Georgia"}
+]

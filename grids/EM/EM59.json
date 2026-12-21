@@ -1,0 +1,15 @@
+[
+{"c":"K9HGX","f":443.8,"o":5.0,"t":"123.0","m":"FM","g":"EM59mu","lat":39.84542,"lon":-88.95242,"city":"Decatur, IL"},
+{"c":"K9MCE","f":146.865,"o":-0.6,"t":"103.5","m":"FM","g":"EM59bg","lat":39.27977,"lon":-89.88177,"city":"Carlinville, IL"},
+{"c":"K9MCE","f":444.25,"o":5.0,"t":"103.5","m":"FM","g":"EM59cm","lat":39.50089,"lon":-89.76788,"city":"Virden, IL"},
+{"c":"KC9WMV","f":442.8,"o":5.0,"t":"203.5","m":"FM","g":"EM59lw","lat":39.94896,"lon":-89.04007,"city":"Warrensburg, Illinois"},
+{"c":"KD9KOO","f":441.575,"o":5.0,"t":"CC5","m":"DMR","g":"EM59es","lat":39.75989,"lon":-89.6306,"city":"Springfield, Illinois"},
+{"c":"KD9KOO","f":442.125,"o":0.6,"t":"CC5","m":"DMR","g":"EM59cl","lat":39.47663,"lon":-89.7711,"city":"Springfield, Illinois"},
+{"c":"KD9KOO","f":443.6,"o":5.0,"t":"CC5","m":"DMR","g":"EM59dt","lat":39.7952,"lon":-89.71447,"city":"Springfield, Illinois"},
+{"c":"KD9KOO","f":444.975,"o":5.0,"t":"CC5","m":"DMR","g":"EM59cl","lat":39.47673,"lon":-89.77105,"city":"Springfield, Illinois"},
+{"c":"N9BIG","f":441.5,"o":5.0,"t":"CC1","m":"DMR","g":"EM59cl","lat":39.47658,"lon":-89.77105,"city":"Springfield, Illinois"},
+{"c":"N9BIG","f":444.4,"o":5.0,"t":"CC7","m":"DMR","g":"EM59rc","lat":39.11624,"lon":-88.5551,"city":"Springfield, Illinois"},
+{"c":"W9DUA","f":443.70625,"o":5.0,"t":"CC5","m":"DMR","g":"EM59et","lat":39.80998,"lon":-89.65394,"city":"Springfield, Illinois"},
+{"c":"W9MBD","f":444.925,"o":5.0,"t":"103.5","m":"FM","g":"EM59tl","lat":39.49221,"lon":-88.36986,"city":"Mattoon, IL"},
+{"c":"WX9DX","f":444.5,"o":5.0,"t":"CC1","m":"DMR","g":"EM59dw","lat":39.91873,"lon":-89.74373,"city":"Cantrall, Illinois"}
+]

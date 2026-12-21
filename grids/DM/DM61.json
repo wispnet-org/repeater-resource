@@ -1,0 +1,23 @@
+[
+{"c":"AE5RJ","f":443.45,"o":5.0,"t":"127.3","m":"FM","g":"DM61ru","lat":31.85278,"lon":-106.53527,"city":"El Paso, TX USA"},
+{"c":"KB6JYF","f":443.85,"o":5.0,"t":"100.0","m":"FM","g":"DM61st","lat":31.81193,"lon":-106.48945,"city":"El Paso, Texas"},
+{"c":"KG5YEL","f":444.875,"o":0.0,"t":"107.2","m":"FM","g":"DM61ss","lat":31.75916,"lon":-106.4875,"city":"El Paso, TX USA"},
+{"c":"N5FAZ","f":442.1,"o":5.0,"t":"123.0","m":"FM","g":"DM61ts","lat":31.78649,"lon":-106.38262,"city":"El Paso, Texas"},
+{"c":"N5FAZ","f":442.125,"o":5.0,"t":"103.5","m":"FM","g":"DM61ts","lat":31.7863,"lon":-106.3827,"city":"El Paso, TX USA"},
+{"c":"N5RWZ","f":442.225,"o":5000.0,"t":"CC1","m":"DMR","g":"DM61ss","lat":31.77542,"lon":-106.46463,"city":"El Paso, Texas"},
+{"c":"N5RWZ","f":442.325,"o":5.0,"t":"CC1","m":"DMR","g":"DM61ts","lat":31.76754,"lon":-106.3347,"city":"El Paso, Texas"},
+{"c":"N6TOC","f":146.94,"o":-0.6,"t":"123.0","m":"FM","g":"DM61us","lat":31.78259,"lon":-106.30828,"city":"El Paso,Texas"},
+{"c":"NM5ML","f":147.14,"o":0.6,"t":"67.0","m":"FM","g":"DM61tv","lat":31.89882,"lon":-106.4087,"city":"El Paso, TX"},
+{"c":"NM5ML","f":147.2,"o":0.6,"t":"67.0","m":"FM","g":"DM61su","lat":31.86411,"lon":-106.49107,"city":"El Paso, TX"},
+{"c":"NM5ML","f":442.25,"o":5.0,"t":"100.0","m":"FM","g":"DM61tv","lat":31.89882,"lon":-106.4087,"city":"El Paso, TX"},
+{"c":"W4RAM","f":432.5,"o":5.0,"t":"CC7","m":"DMR","g":"DM61ts","lat":31.76536,"lon":-106.35329,"city":"El Paso, Texas"},
+{"c":"W7FED","f":145.37,"o":-0.6,"t":"162.2","m":"FM","g":"DM61uq","lat":31.70739,"lon":-106.28375,"city":"El Paso, TX"},
+{"c":"W7FED","f":146.96,"o":-0.6,"t":"162.2","m":"FM","g":"DM61tt","lat":31.79559,"lon":-106.37042,"city":"EL PASO, TEXAS"},
+{"c":"W7FED","f":442.675,"o":5.0,"t":"156.7","m":"FM","g":"DM61st","lat":31.81193,"lon":-106.48945,"city":"EL PASO, TEXAS"},
+{"c":"W7FED","f":445.875,"o":0.0,"t":"88.5","m":"FM","g":"DM61tt","lat":31.79559,"lon":-106.37042,"city":"EL PASO, TEXAS"},
+{"c":"W7FED/L","f":445.85,"o":0.0,"t":"114.8","m":"FM","g":"DM61rw","lat":31.94726,"lon":-106.5009,"city":"El Paso, Texas"},
+{"c":"WB5LJO","f":441.025,"o":5.0,"t":"CC1","m":"DMR","g":"DM61su","lat":31.86997,"lon":-106.42308,"city":"El Paso, Texas"},
+{"c":"WX5ELP","f":145.41,"o":-0.6,"t":"88.5","m":"FM","g":"DM61ts","lat":31.78649,"lon":-106.38262,"city":"El Paso, Texas"},
+{"c":"XE1UD","f":146.94,"o":-0.6,"t":"123","m":"FM","g":"DM61rq","lat":31.67054,"lon":-106.5174,"city":"Ciudad Juarez, Chihuahua"},
+{"c":"XE2JVD","f":146.99,"o":-0.6,"t":"192.8","m":"FM","g":"DM61rq","lat":31.67054,"lon":-106.5174,"city":"Juarez MX"}
+]

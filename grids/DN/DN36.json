@@ -1,0 +1,12 @@
+[
+{"c":"KC7MRQ","f":146.7,"o":-0.6,"t":"162.2","m":"FM","g":"DN36wg","lat":46.2538,"lon":-112.14065,"city":"Boulder, MT"},
+{"c":"N6IB","f":440.05,"o":5.0,"t":"CC1","m":"DMR","g":"DN36ra","lat":46.01315,"lon":-112.53651,"city":"Butte, Montana"},
+{"c":"NW7RG","f":146.7,"o":0.6,"t":"162.2","m":"FM","g":"DN36wg","lat":46.2538,"lon":-112.1408,"city":"Boulder, MT USA"},
+{"c":"NW7RG","f":444.85,"o":5.0,"t":"CC1","m":"DMR","g":"DN36wg","lat":46.2537,"lon":-112.1404,"city":"Boulder, Montana"},
+{"c":"W7MRI","f":147.22,"o":0.6,"t":"100.0","m":"FM","g":"DN36xr","lat":46.74217,"lon":-112.02162,"city":"Helena, MT"},
+{"c":"W7MRI","f":446.525,"o":0.0,"t":"131.8","m":"FM","g":"DN36xr","lat":46.74217,"lon":-112.02162,"city":"Helena, MT"},
+{"c":"WR7HLN","f":147.1,"o":0.6,"t":"CC1","m":"DMR","g":"DN36uo","lat":46.59463,"lon":-112.29878,"city":"Helena, Montana"},
+{"c":"WR7HLN","f":444.1,"o":5.0,"t":"CC2","m":"DMR","g":"DN36xk","lat":46.42221,"lon":-112.008,"city":"Jefferson City, Montana"},
+{"c":"WR7HLN","f":448.9,"o":-5.0,"t":"CC1","m":"DMR","g":"DN36au","lat":46.85598,"lon":-113.92265,"city":"Missoula, Montana"},
+{"c":"WR7HLN","f":449.2,"o":-5.0,"t":"CC1","m":"DMR","g":"DN36wh","lat":46.33098,"lon":-112.10561,"city":"Boulder-Boulder Hill, Montana"}
+]

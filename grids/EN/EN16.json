@@ -1,0 +1,12 @@
+[
+{"c":"K0EED","f":145.49,"o":0.6,"t":"82.5","m":"FM","g":"EN16nu","lat":46.85016,"lon":-96.8592,"city":"Fargo PiRLP EchoIRLP (284694), ND USA"},
+{"c":"K0QIK","f":147.285,"o":0.6,"t":"0.0","m":"FM","g":"EN16xh","lat":46.31,"lon":-96.08,"city":"Fergus Falls, MN"},
+{"c":"K0QIK","f":444.2,"o":5.0,"t":"151.4","m":"FM","g":"EN16xh","lat":46.29601,"lon":-96.03777,"city":"Fergus Falls, MN"},
+{"c":"K0QIK","f":444.975,"o":5.0,"t":"123.0","m":"FM","g":"EN16xh","lat":46.31,"lon":-96.07,"city":"Fergus Falls, MN"},
+{"c":"K0RQ","f":443.4,"o":5.0,"t":"CC1","m":"DMR","g":"EN16ou","lat":46.8672,"lon":-96.8228,"city":"Fargo, North Dakota"},
+{"c":"KD0IOE","f":444.625,"o":5.0,"t":"CC1","m":"DMR","g":"EN16nu","lat":46.8527,"lon":-96.8792,"city":"West Fargo, North Dakota"},
+{"c":"N0RJO","f":146.82,"o":-0.6,"t":"123.0","m":"FM","g":"EN16xh","lat":46.31,"lon":-96.04,"city":"Fergus Falls, MN"},
+{"c":"W0ILO","f":145.35,"o":-0.6,"t":"123.0","m":"FM","g":"EN16ou","lat":46.87,"lon":-96.76,"city":"Moorhead, MN"},
+{"c":"W0ILO","f":444.875,"o":5.0,"t":"123.0","m":"FM","g":"EN16ou","lat":46.87,"lon":-96.76,"city":"Moorhead, MN"},
+{"c":"W0JPJ","f":442.5,"o":5.0,"t":"DCS065","m":"FM","g":"EN16ov","lat":46.88,"lon":-96.76,"city":"Moorhead, MN"}
+]

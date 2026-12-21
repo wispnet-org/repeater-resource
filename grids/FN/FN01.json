@@ -1,0 +1,17 @@
+[
+{"c":"AB3AA","f":145.27,"o":-0.6,"t":"186.2","m":"FM","g":"FN01ju","lat":41.85703,"lon":-79.18293,"city":"Warren, PA"},
+{"c":"AC3DB","f":443.7,"o":5.0,"t":"CC8","m":"DMR","g":"FN01ba","lat":41.00636,"lon":-79.89652,"city":"Evans City, Pennsylvania"},
+{"c":"AJ3T","f":443.825,"o":5.0,"t":"186.2","m":"FM","g":"FN01fr","lat":41.7212,"lon":-79.5376,"city":"Grand valley, PA"},
+{"c":"K3EMM","f":442.925,"o":5.0,"t":"186.2","m":"FM","g":"FN01ku","lat":41.84469,"lon":-79.14749,"city":"Warren PA"},
+{"c":"KB3UNV","f":443.5,"o":5.0,"t":"CC1","m":"DMR","g":"FN01ev","lat":41.9116,"lon":-79.6419,"city":"Corry, Pennsylvania"},
+{"c":"KC3FHN","f":146.985,"o":-0.6,"t":"186.2","m":"FM","g":"FN01cw","lat":41.9488,"lon":-79.78159,"city":"Union City, PA"},
+{"c":"KC3LMP","f":146.475,"o":0.6,"t":"186.2","m":"FM","g":"FN01gp","lat":41.65194,"lon":-79.48209,"city":"Tidioute, PA"},
+{"c":"N3JGT","f":147.105,"o":0.6,"t":"173.8","m":"FM","g":"FN01mh","lat":41.31749,"lon":-78.99519,"city":"Sigel PA"},
+{"c":"N3KZ","f":442.7,"o":5.0,"t":"186.2","m":"FM","g":"FN01lr","lat":41.71264,"lon":-79.02303,"city":"Sheffield PA"},
+{"c":"N3WPL","f":147.57,"o":0.0,"t":"100.","m":"FM","g":"FN01ku","lat":41.84421,"lon":-79.1351,"city":"Warren [ILS], PA USA"},
+{"c":"W3CPA","f":444.625,"o":5.0,"t":"CC1","m":"DMR","g":"FN01rb","lat":41.07411,"lon":-78.54989,"city":"Rockton, Pennsylvania"},
+{"c":"W3GFD","f":145.11,"o":-0.6,"t":"186.2","m":"FM","g":"FN01hw","lat":41.95777,"lon":-79.36772,"city":"Sugar Grove, PA"},
+{"c":"W3GFD","f":147.015,"o":0.6,"t":"186.2","m":"FM","g":"FN01ir","lat":41.7373,"lon":-79.26215,"city":"Youngsville PA"},
+{"c":"W3KKC","f":145.15,"o":-0.6,"t":"CC1","m":"DMR","g":"FN01ku","lat":41.84395,"lon":-79.14504,"city":"Warren, Pennsylvania"},
+{"c":"W3KKC","f":442.775,"o":5.0,"t":"186.2","m":"FM","g":"FN01mr","lat":41.73341,"lon":-78.93285,"city":"Ludlow PA"}
+]

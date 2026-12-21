@@ -1,0 +1,23 @@
+[
+{"c":"K4BCH","f":147.255,"o":0.6,"t":"131.8","m":"FM","g":"EN50ll","lat":40.47953,"lon":-89.05331,"city":"Chocowinity, WLGT-FM tower, Beaufort county, NC"},
+{"c":"K9ZM","f":147.345,"o":0.6,"t":"103.5","m":"FM","g":"EN50hd","lat":40.14814,"lon":-89.36366,"city":"Lincoln, Illinois"},
+{"c":"KB9YVN","f":442.2,"o":5.0,"t":"CC12","m":"DMR","g":"EN50hp","lat":40.65914,"lon":-89.40541,"city":"Washington / Morton, Illinois"},
+{"c":"KC9WMV","f":442.8,"o":5.0,"t":"203.5","m":"FM","g":"EN50ia","lat":40.04157,"lon":-89.25243,"city":"Lincoln, Illinois"},
+{"c":"KD9LSD","f":145.39,"o":-0.6,"t":"94.8","m":"FM","g":"EN50ia","lat":40.01088,"lon":-89.28231,"city":"Lincoln, Illinois"},
+{"c":"KD9LSD","f":223.9,"o":0.6,"t":"94.8","m":"FM","g":"EN50ia","lat":40.01088,"lon":-89.28231,"city":"Mt. Pulaski, Illinois"},
+{"c":"KD9LSD","f":443.825,"o":5.0,"t":"94.8","m":"FM","g":"EN50ia","lat":40.01088,"lon":-89.28231,"city":"Mt. Pulaski, Illinois"},
+{"c":"KE9HB-CONG","f":443.325,"o":5.0,"t":"107.2","m":"FM","g":"EN50jp","lat":40.64459,"lon":-89.17943,"city":"IL"},
+{"c":"KT9Y","f":442.1,"o":5.0,"t":"CC12","m":"DMR","g":"EN50aq","lat":40.69008,"lon":-89.94447,"city":"Trivoli, Illinois"},
+{"c":"N9AVG","f":446.775,"o":0.0,"t":"131.8","m":"FM","g":"EN50uc","lat":40.09354,"lon":-88.27671,"city":"Champaign, IL USA"},
+{"c":"W9AML/R","f":146.94,"o":-0.6,"t":"103.5","m":"FM","g":"EN50ll","lat":40.47627,"lon":-89.03379,"city":"Bloomington, IL"},
+{"c":"W9IPA","f":443.76875,"o":5.0,"t":"CC1","m":"DMR","g":"EN50vc","lat":40.11512,"lon":-88.22293,"city":"Champaign, Illinois"},
+{"c":"W9JWC","f":444.475,"o":5.0,"t":"103.5","m":"FM","g":"EN50eq","lat":40.69686,"lon":-89.61666,"city":"Peoria"},
+{"c":"W9ODO","f":444.825,"o":5.0,"t":"157.6","m":"FM","g":"EN50cj","lat":40.40591,"lon":-89.81255,"city":"Manito, IL"},
+{"c":"W9ODO","f":444.925,"o":5.0,"t":"156.7","m":"FM","g":"EN50eq","lat":40.69678,"lon":-89.58973,"city":"Peoria, IL"},
+{"c":"W9TAZ","f":146.67,"o":-0.6,"t":"103.5","m":"YSF/FM","g":"EN50fo","lat":40.59254,"lon":-89.53455,"city":"Groveland, IL"},
+{"c":"W9TAZ","f":444.55,"o":5.0,"t":"103.5","m":"YSF/FM","g":"EN50fo","lat":40.59254,"lon":-89.53455,"city":"Groveland, IL"},
+{"c":"WB9UUS/R","f":147.015,"o":0.6,"t":"103.5","m":"FM","g":"EN50mk","lat":40.45316,"lon":-88.96268,"city":"Normal, IL"},
+{"c":"WB9UUS/R","f":442.7,"o":5.0,"t":"107.2","m":"FM","g":"EN50mm","lat":40.5003,"lon":-88.9322,"city":"Bloomington, IL"},
+{"c":"WX9PIA","f":147.33,"o":0.6,"t":"103.5","m":"FM","g":"EN50fr","lat":40.72723,"lon":-89.55674,"city":"Peoria, Illinois"},
+{"c":"WX9PIA","f":442.5,"o":5.0,"t":"CC12","m":"DMR","g":"EN50eq","lat":40.69365,"lon":-89.58899,"city":"Peoria, Illinois"}
+]

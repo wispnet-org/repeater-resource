@@ -1,0 +1,17 @@
+[
+{"c":"KA5HET","f":146.685,"o":-0.6,"t":"88.5","m":"FM","g":"EM25gg","lat":35.27923,"lon":-95.47521,"city":"Eufaula, Oklahoma"},
+{"c":"KB5QAI","f":443.975,"o":5.0,"t":"100.0","m":"YSF/FM","g":"EM25fl","lat":35.47318,"lon":-95.52297,"city":"Checotah, OK"},
+{"c":"KD5FMU","f":147.2,"o":0.6,"t":"88.5","m":"FM","g":"EM25ak","lat":35.44254,"lon":-95.98776,"city":"Henryetta"},
+{"c":"KD5FMU","f":443.5,"o":5.0,"t":"100.0","m":"FM","g":"EM25ap","lat":35.62622,"lon":-95.97096,"city":"Okmulgee, Oklahoma"},
+{"c":"KD5FMU","f":444.175,"o":5.0,"t":"88.5","m":"FM","g":"EM25ao","lat":35.62172,"lon":-95.97458,"city":"Okmulgee, Oklahoma"},
+{"c":"KI5DWB","f":442.025,"o":5.0,"t":"CC1","m":"DMR","g":"EM25sx","lat":35.98119,"lon":-94.49161,"city":"Summers, Arkansas"},
+{"c":"NA0D BRENTWOOD","f":444.0,"o":5.0,"t":"110.9","m":"FM","g":"EM25wu","lat":35.85438,"lon":-94.12811,"city":"West Fork"},
+{"c":"NA0D HUB","f":444.0,"o":5.0,"t":"110.9","m":"FM","g":"EM25ur","lat":35.72486,"lon":-94.29115,"city":"West Fork"},
+{"c":"NA0D TEST","f":444.0,"o":5.0,"t":"110.9","m":"FM","g":"EM25ur","lat":35.72486,"lon":-94.29115,"city":"West Fork"},
+{"c":"NA0D_HUB","f":444.0,"o":5.0,"t":"110.9","m":"FM","g":"EM25wu","lat":35.85438,"lon":-94.12811,"city":"West Fork"},
+{"c":"W4NFD","f":223.48,"o":0.0,"t":"131.8","m":"FM","g":"EM25ih","lat":35.32077,"lon":-95.31427,"city":"Porum, Ok"},
+{"c":"W5ANR","f":146.64,"o":-0.6,"t":"88.5","m":"FM","g":"EM25pb","lat":35.07096,"lon":-94.68138,"city":"Poteau, Oklahoma"},
+{"c":"W5ANR","f":444.3,"o":5.0,"t":"100.0","m":"FM","g":"EM25sr","lat":35.73618,"lon":-94.43932,"city":"Fort Smith, AR"},
+{"c":"W5RAB","f":443.65,"o":5.0,"t":"CC1","m":"DMR","g":"EM25cv","lat":35.90427,"lon":-95.81551,"city":"Leonard, Oklahoma"},
+{"c":"WA5VMS","f":442.125,"o":5.0,"t":"CC1","m":"DMR","g":"EM25ju","lat":35.84972,"lon":-95.17442,"city":"Fort Gibson, Oklahoma"}
+]

@@ -1,0 +1,13 @@
+[
+{"c":"RCG-VHF","f":147.0,"o":0.6,"t":"123","m":"FM","g":"DL74qb","lat":24.05587,"lon":-104.59613,"city":"Durango, Dgo. Mex."},
+{"c":"XE2LOD","f":147.63,"o":-0.6,"t":"110.9","m":"FM","g":"DL74qa","lat":24.01809,"lon":-104.66176,"city":"Durango, DGO Mexico"},
+{"c":"XE2MBE","f":147.0,"o":0.6,"t":"123","m":"FM","g":"DL74qb","lat":24.048,"lon":-104.65539,"city":"Durango, DGO Mexico"},
+{"c":"XE2MFT","f":144.61,"o":0.6,"t":"CC1","m":"DMR","g":"DL74qa","lat":24.0369,"lon":-104.6385,"city":"Durango, Mexico, Durango"},
+{"c":"XE2MFT","f":146.61,"o":-0.6,"t":"110.9","m":"FM","g":"DL74qa","lat":24.03694,"lon":-104.63859,"city":"Durango, DGO Mexico"},
+{"c":"XE2MVZ","f":147.0,"o":0.6,"t":"71.9","m":"FM","g":"DL74qb","lat":24.06219,"lon":-104.58658,"city":"Durango, DGO Mexico"},
+{"c":"XE2MVZ","f":147.21,"o":0.6,"t":"110.9","m":"FM","g":"DL74qb","lat":24.06219,"lon":-104.5865,"city":"Durango, Durango. Mexico"},
+{"c":"XE2RCG","f":438.1,"o":-5.0,"t":"CC1","m":"DMR","g":"DL74pa","lat":24.0212,"lon":-104.6832,"city":"Durango, Mexico, Durango"},
+{"c":"XE2RZ","f":145.45,"o":-0.6,"t":"123","m":"FM","g":"DL74qb","lat":24.0469,"lon":-104.6536,"city":"Durango"},
+{"c":"XE2RZ","f":146.52,"o":0.0,"t":"123","m":"FM","g":"DL74qb","lat":24.04752,"lon":-104.65491,"city":"Durango, DGO Mexico"},
+{"c":"XELRS","f":146.88,"o":-0.6,"t":"88.5","m":"FM","g":"DL74pa","lat":24.02581,"lon":-104.67802,"city":"Durango, DGO Mexico"}
+]

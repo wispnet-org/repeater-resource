@@ -1,0 +1,17 @@
+[
+{"c":"K5LSU","f":442.8,"o":5.0,"t":"107.2","m":"FM","g":"EM40jj","lat":30.41244,"lon":-91.17899,"city":"Baton Rouge, Louisiana"},
+{"c":"KD5KNZ","f":442.5,"o":5.0,"t":"156.7","m":"FM","g":"EM40vm","lat":30.50203,"lon":-90.20104,"city":"Covington, LA"},
+{"c":"KD5KNZ","f":444.275,"o":5.0,"t":"114.8","m":"FM","g":"EM40vm","lat":30.50203,"lon":-90.20104,"city":"Covington, LA"},
+{"c":"KD5KNZ","f":444.875,"o":5.0,"t":"CC5","m":"DMR","g":"EM40vm","lat":30.51,"lon":-90.16999,"city":"Covington, Louisiana"},
+{"c":"N5UXT","f":444.225,"o":5.0,"t":"CC5","m":"DMR","g":"EM40xa","lat":30.0156,"lon":-90.0748,"city":"New Orleans, Louisiana"},
+{"c":"W5RAR","f":442.075,"o":5.0,"t":"CC1","m":"DMR","g":"EM40nc","lat":30.10166,"lon":-90.90662,"city":"Convent, Louisiana"},
+{"c":"W5RAR","f":442.675,"o":5.0,"t":"CC1","m":"DMR","g":"EM40sb","lat":30.07205,"lon":-90.49957,"city":"LaPlace, Louisiana"},
+{"c":"W5RAR","f":443.1,"o":5.0,"t":"CC1","m":"DMR","g":"EM40kk","lat":30.4505,"lon":-91.1311,"city":"Baton Rouge, Louisiana"},
+{"c":"WA5ARC","f":145.43,"o":-0.6,"t":"107.2","m":"FM","g":"EM40xt","lat":30.81784,"lon":-90.03257,"city":"SHERIDAN LOUISIANA"},
+{"c":"WB5LHS","f":444.625,"o":5.0,"t":"156.7","m":"FM","g":"EM40kk","lat":30.44,"lon":-91.1089,"city":"Baton Rouge, LA USA"},
+{"c":"WB5LIV","f":147.765,"o":0.6,"t":"107.2","m":"FM","g":"EM40pm","lat":30.50463,"lon":-90.74748,"city":"Livingston"},
+{"c":"WB5LIV","f":442.35,"o":5.0,"t":"CC1","m":"DMR","g":"EM40pk","lat":30.45816,"lon":-90.73795,"city":"Livingston, Louisiana"},
+{"c":"WB5NET","f":145.13,"o":-0.6,"t":"107.2","m":"FM","g":"EM40sl","lat":30.46439,"lon":-90.46801,"city":"Ponchatoula, Louisiana"},
+{"c":"WB5NET","f":147.0,"o":0.6,"t":"107.2","m":"FM","g":"EM40sn","lat":30.57884,"lon":-90.48518,"city":"Tickfaw, LA"},
+{"c":"WB5NET","f":444.25,"o":5.0,"t":"107.2","m":"YSF/FM","g":"EM40sl","lat":30.46636,"lon":-90.46527,"city":"Ponchatoula, Louisiana"}
+]

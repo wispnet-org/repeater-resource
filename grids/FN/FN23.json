@@ -1,0 +1,22 @@
+[
+{"c":"K1DCC","f":442.25,"o":5.0,"t":"CC1","m":"DMR","g":"FN23fd","lat":43.14556,"lon":-75.54805,"city":"Verona, New York"},
+{"c":"K2DLL","f":147.03,"o":0.6,"t":"91.5","m":"FM","g":"FN23wg","lat":43.27645,"lon":-74.0918,"city":"Edinburg, NY"},
+{"c":"K2DLL","f":147.24,"o":0.6,"t":"91.5","m":"FM","g":"FN23xc","lat":43.1132,"lon":-74.04517,"city":"Providence, NY"},
+{"c":"KA1MZY","f":147.515,"o":0.0,"t":"123","m":"FM","g":"FN23la","lat":43.0041,"lon":-75.00153,"city":"Mohawk, NY USA"},
+{"c":"KA2FWN","f":444.8,"o":5.0,"t":"CC1","m":"DMR","g":"FN23eb","lat":43.04263,"lon":-75.65469,"city":"Oneida, New York"},
+{"c":"KA2QJO","f":443.05,"o":5.0,"t":"151.4","m":"FM","g":"FN23bx","lat":43.96947,"lon":-75.88268,"city":"Watertown, NY"},
+{"c":"KA2QJO","f":444.05,"o":5.0,"t":"88.5","m":"FM","g":"FN23bx","lat":43.9697,"lon":-75.88284,"city":"Watertown, NY"},
+{"c":"KB3EFS","f":444.75,"o":5.0,"t":"67.0","m":"FM","g":"FN23na","lat":43.0385,"lon":-74.85559,"city":"Little Falls NY"},
+{"c":"KD2BAD","f":443.85,"o":5.0,"t":"162.2","m":"FM","g":"FN23tw","lat":43.94908,"lon":-74.41143,"city":"Long Lake, NY"},
+{"c":"KG2BP","f":442.05,"o":5.0,"t":"88.5","m":"FM","g":"FN23bx","lat":43.96131,"lon":-75.8919,"city":"City of Watertown, NY"},
+{"c":"N2MNT","f":147.075,"o":0.6,"t":"71.9","m":"FM","g":"FN23tu","lat":43.87256,"lon":-74.40099,"city":"Long Lake, NY"},
+{"c":"N2MNT","f":442.75,"o":5.0,"t":"103.5","m":"FM","g":"FN23tu","lat":43.87256,"lon":-74.40099,"city":"Long Lake, NY"},
+{"c":"N2USB","f":441.26,"o":0.6,"t":"CC1","m":"DMR","g":"FN23ja","lat":43.0379,"lon":-75.1954,"city":"New Hartford, New York"},
+{"c":"N2USB","f":446.375,"o":-5.0,"t":"CC2","m":"DMR","g":"FN23ib","lat":43.07365,"lon":-75.28793,"city":"new hartford, New York"},
+{"c":"W2CJS","f":146.64,"o":-0.6,"t":"162.2","m":"FM","g":"FN23tw","lat":43.94908,"lon":-74.41143,"city":"Long Lake, NY"},
+{"c":"W2CJS","f":146.865,"o":-0.6,"t":"162.2","m":"FM","g":"FN23nw","lat":43.93756,"lon":-74.85268,"city":"Brandreth, NY"},
+{"c":"W2WLR","f":147.255,"o":0.6,"t":"151.4","m":"FM","g":"FN23du","lat":43.86254,"lon":-75.72734,"city":"Copenhagen, New York"},
+{"c":"WA2DAD","f":449.775,"o":-5.0,"t":"162.2","m":"FM","g":"FN23bf","lat":43.24045,"lon":-75.88394,"city":"Cleveland, NY"},
+{"c":"WA2QNN","f":147.165,"o":0.6,"t":"","m":"FM","g":"FN23tm","lat":43.52434,"lon":-74.36071,"city":"Speculator, NY"},
+{"c":"WB2OOY","f":146.7,"o":-0.6,"t":"151.4","m":"FM","g":"FN23cx","lat":43.96125,"lon":-75.80736,"city":"Rutland Center, New York"}
+]

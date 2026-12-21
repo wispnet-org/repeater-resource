@@ -1,0 +1,20 @@
+[
+{"c":"AB5BC","f":444.33,"o":5.0,"t":"100.0","m":"FM","g":"EM45tj","lat":35.40809,"lon":-90.35419,"city":"Turrell, AR"},
+{"c":"K5NEA","f":442.2125,"o":5.0,"t":"CC1","m":"DMR","g":"EM45pt","lat":35.8241,"lon":-90.74766,"city":"Jonesboro, Arkansas"},
+{"c":"K5NES","f":147.225,"o":0.6,"t":"107.2","m":"FM","g":"EM45dr","lat":35.73778,"lon":-91.68056,"city":"Desha, AR USA"},
+{"c":"K5TW","f":444.525,"o":5.0,"t":"94.8","m":"FM","g":"EM45qp","lat":35.6504,"lon":-90.65504,"city":"Harrisburg, AR"},
+{"c":"N5ALN","f":444.625,"o":5.0,"t":"CC1","m":"DMR","g":"EM45vf","lat":35.21548,"lon":-90.19793,"city":"Marion, Arkansas"},
+{"c":"N5MSC","f":443.45,"o":5.0,"t":"100","m":"FM","g":"EM45ob","lat":35.04698,"lon":-90.76827,"city":"Forrest City, AR"},
+{"c":"N5QI","f":444.0,"o":5.0,"t":"CC1","m":"DMR","g":"EM45cf","lat":35.2216,"lon":-91.79496,"city":"Searcy, Arkansas"},
+{"c":"NI5A","f":444.6,"o":5.0,"t":"CC1","m":"DMR","g":"EM45ov","lat":35.90328,"lon":-90.77072,"city":"Harrisburg, Arkansas"},
+{"c":"W1KLM","f":443.825,"o":5.0,"t":"CC1","m":"DMR","g":"EM45qx","lat":35.99576,"lon":-90.64669,"city":"Paragould, Arkansas"},
+{"c":"W1ZM","f":444.875,"o":5.0,"t":"CC1","m":"DMR","g":"EM45dg","lat":35.26893,"lon":-91.69434,"city":"Searcy, Arkansas"},
+{"c":"W5DI","f":147.315,"o":0.6,"t":"114.8","m":"FM","g":"EM45fi","lat":35.36258,"lon":-91.50763,"city":"Russell, Arkansas"},
+{"c":"WA4ADT","f":52.57,"o":0.0,"t":"107.2","m":"FM","g":"EM45xb","lat":35.05933,"lon":-90.03208,"city":"Memphis, TN"},
+{"c":"WA4ADT","f":146.73,"o":-0.6,"t":"107.2","m":"FM","g":"EM45xb","lat":35.05933,"lon":-90.03208,"city":"Memphis, TN"},
+{"c":"WA4ADT","f":223.42,"o":0.0,"t":"107.2","m":"FM","g":"EM45xb","lat":35.0592,"lon":-90.0319,"city":"Memphis,TN"},
+{"c":"WA4ADT","f":442.6,"o":5.0,"t":"107.2","m":"FM","g":"EM45xb","lat":35.05933,"lon":-90.03208,"city":"Memphis, TN"},
+{"c":"WA4ADT","f":446.1,"o":0.0,"t":"107.2","m":"FM","g":"EM45xb","lat":35.05933,"lon":-90.03208,"city":"Memphis, TN"},
+{"c":"WB4KOG","f":145.45,"o":-0.6,"t":"107.2","m":"FM","g":"EM45xd","lat":35.14417,"lon":-90.05098,"city":"Memphis, TN"},
+{"c":"WB4KOG","f":444.775,"o":5.0,"t":"107.2","m":"FM","g":"EM45xd","lat":35.1529,"lon":-90.04983,"city":"Memphis, TN"}
+]

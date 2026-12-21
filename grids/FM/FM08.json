@@ -1,0 +1,21 @@
+[
+{"c":"AB8E","f":146.865,"o":-0.6,"t":"CC1","m":"DMR","g":"FM08bw","lat":38.92593,"lon":-79.84666,"city":"Elkins, West Virginia"},
+{"c":"AB8E","f":444.9875,"o":5.0,"t":"CC1","m":"DMR","g":"FM08av","lat":38.87701,"lon":-79.9276,"city":"Elkins, West Virginia"},
+{"c":"K4DND","f":445.95,"o":0.0,"t":"0","m":"FM","g":"FM08te","lat":38.16772,"lon":-78.34458,"city":"Barboursville, VA USA"},
+{"c":"KC8MTV","f":446.0,"o":0.0,"t":"DCS023","m":"FM","g":"FM08la","lat":38.0278,"lon":-79.02608,"city":"STUARTS DRAFT, VA USA"},
+{"c":"KD8AZC","f":53.21,"o":-1.0,"t":"103.5","m":"FM","g":"FM08nx","lat":38.9828,"lon":-78.908,"city":"Moorefield"},
+{"c":"KD8AZC","f":444.6375,"o":5.0,"t":"CC1","m":"DMR","g":"FM08nx","lat":38.9828,"lon":-78.908,"city":"Moorefield"},
+{"c":"KD8AZC","f":447.325,"o":-5.0,"t":"103.5","m":"FM","g":"FM08nx","lat":38.9828,"lon":-78.908,"city":"Moorefield"},
+{"c":"KK4PH","f":446.02,"o":0.0,"t":"131.8","m":"FM","g":"FM08ml","lat":38.49257,"lon":-78.94467,"city":"Harrisonburg, VA USA"},
+{"c":"N3XA","f":444.525,"o":5.0,"t":"CC1","m":"DMR","g":"FM08kd","lat":38.1496,"lon":-79.0972,"city":"Staunton, Virginia"},
+{"c":"N8RAT","f":223.52,"o":0.0,"t":"100.0","m":"FM","g":"FM08xw","lat":38.95594,"lon":-78.02482,"city":"WV/VA"},
+{"c":"N8RAT","f":223.56,"o":0.0,"t":"123.0","m":"FM","g":"FM08xw","lat":38.95594,"lon":-78.02482,"city":"WV/VA"},
+{"c":"W4CUL","f":147.12,"o":0.6,"t":"146.2","m":"P25","g":"FM08we","lat":38.18722,"lon":-78.1575,"city":"Orange, VA"},
+{"c":"W4CUL","f":224.18,"o":0.6,"t":"146.2","m":"FM","g":"FM08we","lat":38.18722,"lon":-78.1575,"city":"Orange, VA"},
+{"c":"W4CUL","f":443.8,"o":5.0,"t":"146.2","m":"YSF/FM","g":"FM08we","lat":38.18722,"lon":-78.1575,"city":"Orange, VA"},
+{"c":"W4KEL","f":443.925,"o":0.0,"t":"100","m":"FM","g":"FM08rd","lat":38.15424,"lon":-78.55898,"city":"Charlottesville, VA, VA USA"},
+{"c":"WA4TFZ","f":146.895,"o":-0.6,"t":"151.4","m":"FM","g":"FM08oc","lat":38.08909,"lon":-78.77718,"city":"Crozet, VA"},
+{"c":"WA4TFZ","f":146.925,"o":-0.6,"t":"151.4","m":"FM","g":"FM08sa","lat":38.0221,"lon":-78.44333,"city":"Charlottesville, VA"},
+{"c":"WA4TFZ","f":444.25,"o":5.0,"t":"151.4","m":"FM","g":"FM08sa","lat":38.0221,"lon":-78.44333,"city":"Charlottesville, VA"},
+{"c":"WSCR594","f":462.625,"o":5.0,"t":"107.2","m":"FM","g":"FM08nx","lat":38.9828,"lon":-78.908,"city":"Moorefield"}
+]

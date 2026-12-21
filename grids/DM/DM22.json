@@ -1,0 +1,22 @@
+[
+{"c":"K6CLX","f":449.7,"o":-5.0,"t":"162.2","m":"FM","g":"DM22gq","lat":32.67895,"lon":-115.49888,"city":"Calexico (El Centro), California"},
+{"c":"K6CLX-R","f":147.0,"o":0.6,"t":"162.2","m":"FM","g":"DM22fq","lat":32.6685,"lon":-115.50149,"city":"Calexico, CA"},
+{"c":"KA7QQV","f":446.5,"o":0.0,"t":"107.2","m":"FM","g":"DM22sv","lat":32.88233,"lon":-114.49994,"city":"RV AZ"},
+{"c":"KC6QLS","f":449.4625,"o":-5.0,"t":"CC1","m":"DMR","g":"DM22qq","lat":32.67296,"lon":-114.59922,"city":"Yuma, Arizona"},
+{"c":"KG7ARQ","f":440.95,"o":5.0,"t":"CC0","m":"DMR","g":"DM22tq","lat":32.67284,"lon":-114.33791,"city":"Yuma, Arizona"},
+{"c":"KJ6IZQ","f":448.0,"o":-5.0,"t":"100.0","m":"FM","g":"DM22qr","lat":32.74339,"lon":-114.62312,"city":"Yuma, AZ"},
+{"c":"KJ7EHM","f":438.025,"o":0.0,"t":"74.4","m":"FM","g":"DM22pk","lat":32.4576,"lon":-114.73333,"city":"San Luis R.C., Sonora, Mexico"},
+{"c":"KJ7OMO","f":431.0,"o":0.0,"t":"107.2","m":"FM","g":"DM22qp","lat":32.65191,"lon":-114.6037,"city":"Yuma, AZ"},
+{"c":"KJ7OMO","f":444.9,"o":5.0,"t":"110.9","m":"FM","g":"DM22qq","lat":32.6686,"lon":-114.5991,"city":"Yuma, AZ"},
+{"c":"KN6M","f":449.3,"o":-5.0,"t":"123.0","m":"FM","g":"DM22fr","lat":32.73064,"lon":-115.55305,"city":"Heber (El Centro), California"},
+{"c":"N2IX","f":445.76,"o":-5.0,"t":"162.2","m":"FM","g":"DM22gq","lat":32.67895,"lon":-115.49888,"city":"Calexico, California"},
+{"c":"N2IX/R","f":446.5,"o":-5.0,"t":"162.2","m":"FM","g":"DM22gq","lat":32.69359,"lon":-115.47273,"city":"N2IX Radio Shack"},
+{"c":"W7JLW","f":446.875,"o":0.0,"t":"100.0","m":"FM","g":"DM22sq","lat":32.68064,"lon":-114.42364,"city":"Yuma, AZ USA"},
+{"c":"XE2CPT","f":146.85,"o":-0.6,"t":"100.0","m":"FM","g":"DM22go","lat":32.62294,"lon":-115.46401,"city":"Mexicali"},
+{"c":"XE2CPT-R","f":146.85,"o":-0.6,"t":"100.0","m":"FM","g":"DM22go","lat":32.623,"lon":-115.46433,"city":"Mexicali, Baja California"},
+{"c":"XE2EOS","f":438.25,"o":-5.0,"t":"100.0","m":"FM","g":"DM22gp","lat":32.63728,"lon":-115.44958,"city":"CREBC, Mexicali, BC Mexico"},
+{"c":"XE2JMA","f":439.55,"o":-5.0,"t":"CC10","m":"DMR","g":"DM22go","lat":32.62294,"lon":-115.46391,"city":"Mexicali"},
+{"c":"XE2JMA-R","f":439.55,"o":-5.0,"t":"100.0","m":"DMR/FM","g":"DM22go","lat":32.623,"lon":-115.46433,"city":"Mexicali, Baja California"},
+{"c":"XE2MSR","f":438.4,"o":-5.0,"t":"100.0","m":"FM","g":"DM22go","lat":32.60292,"lon":-115.45519,"city":"Mexicali"},
+{"c":"XE2RDX","f":438.025,"o":-5.0,"t":"CC1","m":"DMR","g":"DM22pk","lat":32.4576,"lon":-114.7356,"city":"San Luis Rio Colorado, Mexico, Sonora"}
+]

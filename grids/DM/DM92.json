@@ -1,0 +1,10 @@
+[
+{"c":"K5WHG","f":444.35,"o":5.0,"t":"123.0","m":"FM","g":"DM92ba","lat":32.0275,"lon":-101.89528,"city":"Mineral Wells/Texas/US"},
+{"c":"W5AW","f":146.82,"o":-0.6,"t":"100.0","m":"FM","g":"DM92gg","lat":32.2523,"lon":-101.47934,"city":"Big Spring, TX"},
+{"c":"W5AW","f":147.24,"o":0.6,"t":"","m":"D-STAR","g":"DM92gg","lat":32.2523,"lon":-101.47934,"city":"Big Spring, TX"},
+{"c":"W5LND","f":147.04,"o":0.6,"t":"88.5","m":"FM","g":"DM92gg","lat":32.2523,"lon":-101.47934,"city":"Big Spring, TX"},
+{"c":"W5LND","f":442.1,"o":5.0,"t":"162.2","m":"FM","g":"DM92gg","lat":32.2523,"lon":-101.47934,"city":"Big Spring, TX"},
+{"c":"W5LND","f":443.225,"o":5.0,"t":"CC1","m":"DMR","g":"DM92gg","lat":32.2686,"lon":-101.4256,"city":"Big Spring, Texas"},
+{"c":"WT5PN","f":147.18,"o":0.6,"t":"88.5","m":"FM","g":"DM92mr","lat":32.71808,"lon":-100.91823,"city":"Snyder, TX"},
+{"c":"WT5PN","f":443.15,"o":5.0,"t":"162.2","m":"FM","g":"DM92gg","lat":32.2504,"lon":-101.47874,"city":"Big Spring, TX"}
+]

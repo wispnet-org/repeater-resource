@@ -1,0 +1,18 @@
+[
+{"c":"K4EGC","f":440.6,"o":5.0,"t":"107.2","m":"YSF/FM","g":"EM65wj","lat":35.41561,"lon":-86.11526,"city":"Belmont, TN"},
+{"c":"K4EGC","f":443.95,"o":5.0,"t":"107.2","m":"FM","g":"EM65wj","lat":35.41561,"lon":-86.11526,"city":"Belmont, TN"},
+{"c":"KF4TNP","f":442.1,"o":5.0,"t":"107.2","m":"FM","g":"EM65xi","lat":35.34457,"lon":-86.02726,"city":"Estill Springs, TN"},
+{"c":"KF4TNP","f":444.075,"o":5.0,"t":"127.3","m":"FM","g":"EM65xi","lat":35.34457,"lon":-86.02726,"city":"Estill Springs, TN"},
+{"c":"KG4LUY","f":146.655,"o":-0.6,"t":"100.0","m":"FM","g":"EM65hf","lat":35.2423,"lon":-87.33474,"city":"Lawrenceburg, TN"},
+{"c":"KO4BMD","f":445.95,"o":0.0,"t":"100.0","m":"FM","g":"EM65sa","lat":35.0342,"lon":-86.45798,"city":"Flintville, TN"},
+{"c":"KU4B","f":145.17,"o":0.6,"t":"114.8","m":"YSF/FM","g":"EM65ts","lat":35.7731,"lon":-86.402,"city":"Murfreesboro, TN"},
+{"c":"N2SKY","f":446.175,"o":0.0,"t":"103.5","m":"FM","g":"EM65ou","lat":35.8515,"lon":-86.82757,"city":"Franklin, TN"},
+{"c":"N4ULM","f":442.325,"o":5.0,"t":"CC1","m":"DMR","g":"EM65kw","lat":35.93047,"lon":-87.10638,"city":"Fairview, Tennessee"},
+{"c":"W4DMM","f":442.175,"o":-0.6,"t":"CC1","m":"DMR","g":"EM65ts","lat":35.76662,"lon":-86.39279,"city":"Dalton, Georgia"},
+{"c":"W4DMM","f":444.3,"o":5.0,"t":"CC1","m":"DMR","g":"EM65ts","lat":35.76662,"lon":-86.39278,"city":"Murfreesboro, Tennessee"},
+{"c":"W4GGM","f":147.12,"o":0.6,"t":"127.3","m":"YSF/FM","g":"EM65ln","lat":35.5488,"lon":-87.06483,"city":"Columbia"},
+{"c":"W4UOT","f":146.82,"o":-0.6,"t":"114.8","m":"FM","g":"EM65wc","lat":35.09969,"lon":-86.11693,"city":"Winchester, TN"},
+{"c":"WC4EOC","f":443.6,"o":-0.6,"t":"CC1","m":"DMR","g":"EM65nv","lat":35.89901,"lon":-86.88699,"city":"Franklin, Tennessee"},
+{"c":"WC4EOC","f":448.6,"o":5.0,"t":"CC1","m":"DMR","g":"EM65pw","lat":35.92229,"lon":-86.71276,"city":"Franklin, Tennessee"},
+{"c":"WM4Q","f":145.29,"o":-0.6,"t":"114.8","m":"YSF/FM","g":"EM65iw","lat":35.9534,"lon":-87.32696,"city":"Bon Aqua, TN"}
+]

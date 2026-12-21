@@ -1,0 +1,15 @@
+[
+{"c":"K0RPT","f":145.145,"o":-0.6,"t":"100.0","m":"FM","g":"EN10ou","lat":40.85066,"lon":-96.7555,"city":"Lincoln, NE USA"},
+{"c":"K0RPT","f":444.3,"o":5.0,"t":"CC1","m":"DMR","g":"EN10pt","lat":40.80686,"lon":-96.68167,"city":"Lincoln, Nebraska"},
+{"c":"KC0MLT","f":145.34,"o":-0.6,"t":"100.0","m":"FM","g":"EN10pg","lat":40.27056,"lon":-96.72354,"city":"Beatrice, Nebraska"},
+{"c":"KC0MLT","f":443.175,"o":5.0,"t":"173.8","m":"FM","g":"EN10pg","lat":40.27055,"lon":-96.72355,"city":"Beatrice, NE"},
+{"c":"KC0SWG","f":145.22,"o":-0.6,"t":"131.8","m":"FM","g":"EN10pg","lat":40.27123,"lon":-96.72863,"city":"Beatrice, NE"},
+{"c":"KC0SWG","f":443.075,"o":5.0,"t":"173.8","m":"FM","g":"EN10pg","lat":40.27135,"lon":-96.72865,"city":"Beatrice, Nebraska"},
+{"c":"KG0S","f":442.3,"o":5.0,"t":"146.2","m":"FM","g":"EN10pt","lat":40.81416,"lon":-96.70222,"city":"Lincoln, NE USA"},
+{"c":"KG0S","f":444.725,"o":5.0,"t":"123.0","m":"FM","g":"EN10eu","lat":40.8429,"lon":-97.5883,"city":"York, NE USA"},
+{"c":"N0PD","f":442.2,"o":5.0,"t":"0.00","m":"FM","g":"EN10qs","lat":40.756,"lon":-96.644,"city":"Lincoln, NE USA"},
+{"c":"W0APQ","f":146.48,"o":0.0,"t":"88.5","m":"FM","g":"EN10qt","lat":40.81096,"lon":-96.64865,"city":"Lincoln, NE USA"},
+{"c":"W0US","f":147.27,"o":0.6,"t":"","m":"FM","g":"EN10fw","lat":40.94389,"lon":-97.50098,"city":"York"},
+{"c":"W9ESR","f":146.91,"o":-0.6,"t":"88.5","m":"FM","g":"EN10rs","lat":40.7574,"lon":-96.5566,"city":"Nebraska"},
+{"c":"W9ESR","f":443.25,"o":5.0,"t":"127.3","m":"FM","g":"EN10rs","lat":40.7574,"lon":-96.5566,"city":"Walton, Nebraska"}
+]

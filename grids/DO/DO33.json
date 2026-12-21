@@ -1,0 +1,22 @@
+[
+{"c":"SARA","f":444.95,"o":5.0,"t":"114.8","m":"FM","g":"DO33im","lat":53.51335,"lon":-113.28523,"city":"Province-wide, AB Canada"},
+{"c":"VA6AFP","f":444.375,"o":5.0,"t":"CC1","m":"DMR","g":"DO33en","lat":53.55166,"lon":-113.5892,"city":"Edmonton, Canada, Alberta"},
+{"c":"VA6KGA","f":440.825,"o":5.0,"t":"CC1","m":"DMR","g":"DO33em","lat":53.50194,"lon":-113.6164,"city":"Edmonton, Canada, Alberta"},
+{"c":"VA6MEX","f":145.15,"o":0.0,"t":"100.0","m":"FM","g":"DO33fm","lat":53.5111,"lon":-113.5156,"city":"EDMONTON, ED Canada"},
+{"c":"VE6AFP","f":147.21,"o":0.6,"t":"CC1","m":"DMR","g":"DO33en","lat":53.55167,"lon":-113.58917,"city":"Edmonton, Canada, Alberta"},
+{"c":"VE6AFP","f":444.375,"o":5.0,"t":"CC1","m":"DMR","g":"DO33en","lat":53.55167,"lon":-113.58917,"city":"Edmonton, Canada, Alberta"},
+{"c":"VE6ALY","f":442.95,"o":5.0,"t":"100","m":"FM","g":"DO33bm","lat":53.53979,"lon":-113.89602,"city":"Spruce Grove, AB, Canada"},
+{"c":"VE6BC","f":446.1,"o":0.0,"t":"67","m":"FM","g":"DO33gn","lat":53.54359,"lon":-113.47128,"city":"Edmonton, AB"},
+{"c":"VE6EMS","f":442.25,"o":5.0,"t":"CC1","m":"DMR","g":"DO33hm","lat":53.52645,"lon":-113.34615,"city":"Edmonton, Canada, Alberta"},
+{"c":"VE6HM","f":147.06,"o":-0.6,"t":"100.0","m":"FM","g":"DO33hm","lat":53.5264,"lon":-113.3457,"city":"Edmonton - EchoIRLP #51068, AB Canada"},
+{"c":"VE6IDK","f":145.11,"o":-0.6,"t":"100.0","m":"FM","g":"DO33bm","lat":53.53,"lon":-113.9,"city":"Spruce Grove, AB Canada"},
+{"c":"VE6IDK","f":443.5,"o":5.0,"t":"100.0","m":"FM","g":"DO33bm","lat":53.53,"lon":-113.9,"city":"Spruce Grove, AB Canada"},
+{"c":"VE6LAW","f":146.94,"o":-0.6,"t":"100.0","m":"FM","g":"DO33dp","lat":53.64444,"lon":-113.67333,"city":"St. Albert, AB Canada"},
+{"c":"VE6MO","f":146.58,"o":0.0,"t":"100.0","m":"FM","g":"DO33na","lat":53.01137,"lon":-112.84368,"city":"CAMROSE ECHO/PIRLP #8137, AB Canada"},
+{"c":"VE6MO","f":446.0,"o":0.0,"t":"114.8","m":"FM","g":"DO33na","lat":53.01137,"lon":-112.84368,"city":"CAMROSE - ECHO/PiRLP # 4499, AB Canada"},
+{"c":"VE6NHB","f":145.41,"o":-0.6,"t":"114.8","m":"FM","g":"DO33im","lat":53.51335,"lon":-113.28523,"city":"Sherwood Park, Canada"},
+{"c":"VE6TOP","f":444.7,"o":5.0,"t":"123.0","m":"FM","g":"DO33gn","lat":53.5462,"lon":-113.49124,"city":"Edmonton, Canada"},
+{"c":"VE6VPR","f":440.8,"o":5.0,"t":"CC1","m":"DMR","g":"DO33im","lat":53.52651,"lon":-113.30215,"city":"Edmonton, Canada, Alberta"},
+{"c":"VE6XVK","f":446.475,"o":0.0,"t":"100.0","m":"FM","g":"DO33el","lat":53.4903,"lon":-113.6417,"city":"Edmonton - EchoIRLP #51788, AB Canada"},
+{"c":"W6UPL","f":224.18,"o":-1.6,"t":"156.7","m":"FM","g":"DO33gm","lat":53.53522,"lon":-113.47738,"city":"Edmonton Alberta Canada"}
+]

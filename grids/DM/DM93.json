@@ -1,0 +1,12 @@
+[
+{"c":"K5PAQ","f":442.5,"o":5.0,"t":"123.0","m":"FM","g":"DM93bn","lat":33.5603,"lon":-101.9075,"city":"Lubbock Texas"},
+{"c":"KC5CZX","f":441.4,"o":5.0,"t":"123.0","m":"FM","g":"DM93am","lat":33.50558,"lon":-101.99887,"city":"Lubbock Texas"},
+{"c":"KC5CZX","f":441.7,"o":50.0,"t":"123.0","m":"FM","g":"DM93ao","lat":33.59042,"lon":-101.92595,"city":"Lubbock, TX USA"},
+{"c":"KC5CZX","f":444.175,"o":5.0,"t":"123.0","m":"FM","g":"DM93bn","lat":33.56023,"lon":-101.90739,"city":"Lubbock TX"},
+{"c":"N5ZTL","f":444.3,"o":5.0,"t":"CC1","m":"DMR","g":"DM93bn","lat":33.57786,"lon":-101.85517,"city":"Lubbock, Texas"},
+{"c":"WA5TBB","f":443.8,"o":5.0,"t":"146.2","m":"FM","g":"DM93bo","lat":33.58468,"lon":-101.84886,"city":"Lubbock, TX"},
+{"c":"WA5TBB","f":444.8,"o":5.0,"t":"CC1","m":"DMR","g":"DM93bo","lat":33.5849,"lon":-101.8488,"city":"Lubbock, Texas"},
+{"c":"WB5BRY","f":444.0,"o":5.0,"t":"CC1","m":"DMR","g":"DM93bm","lat":33.5,"lon":-101.9,"city":"Lubbock, Texas"},
+{"c":"WT5PN","f":443.225,"o":5.0,"t":"162.2","m":"FM","g":"DM93he","lat":33.19093,"lon":-101.38066,"city":"Post, TX"},
+{"c":"WT5PN","f":443.9,"o":5.0,"t":"162.2","m":"FM","g":"DM93bo","lat":33.58557,"lon":-101.84702,"city":"Lubbock, TX"}
+]

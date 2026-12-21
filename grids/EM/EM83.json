@@ -1,0 +1,15 @@
+[
+{"c":"AI1U","f":442.7,"o":5.0,"t":"CC1","m":"DMR","g":"EM83aw","lat":33.9562,"lon":-83.9879,"city":"Lawrenceville, Georgia"},
+{"c":"K4EGA","f":444.425,"o":5.0,"t":"CC1","m":"DMR","g":"EM83hh","lat":33.313,"lon":-83.39299,"city":"Eatonton, Georgia"},
+{"c":"K9PAL","f":443.1,"o":5.0,"t":"107.2","m":"FM","g":"EM83vm","lat":33.52363,"lon":-82.17247,"city":"GROVETOWN, GA"},
+{"c":"KD4QHB","f":145.33,"o":-0.6,"t":"123.0","m":"FM","g":"EM83hx","lat":33.99817,"lon":-83.37696,"city":"Athens, GA"},
+{"c":"KO4JVZ","f":147.42,"o":0.0,"t":"100","m":"FM","g":"EM83wf","lat":33.24728,"lon":-82.15283,"city":"Hephzibah, Georgia USA"},
+{"c":"N4LRP","f":444.9625,"o":5.0,"t":"CC8","m":"DMR","g":"EM83ib","lat":33.0737,"lon":-83.2513,"city":"Milledgeville, Georgia"},
+{"c":"W0GZR","f":146.4,"o":0.0,"t":"118.8","m":"FM","g":"EM83hw","lat":33.94603,"lon":-83.41605,"city":"Athens, GA USA"},
+{"c":"W4EEE","f":147.0,"o":-0.6,"t":"CC0","m":"DMR","g":"EM83ev","lat":33.9108,"lon":-83.5967,"city":"Statham, Georgia"},
+{"c":"W4JEW","f":440.925,"o":5.0,"t":"CC1","m":"DMR","g":"EM83aa","lat":33.0,"lon":-84.0,"city":"Atlanta, Georgia"},
+{"c":"W9KLS/R TESTING","f":447.125,"o":-5.0,"t":"103.5","m":"FM","g":"EM83el","lat":33.49694,"lon":-83.65917,"city":"Newborn, GA- Rpt Test Serv"},
+{"c":"WA4ASI","f":146.925,"o":-0.6,"t":"CC2","m":"DMR","g":"EM83bn","lat":33.54663,"lon":-83.91265,"city":"Covington, Georgia"},
+{"c":"WA4ASI","f":444.8,"o":5.0,"t":"CC2","m":"DMR","g":"EM83bn","lat":33.54661,"lon":-83.91237,"city":"Covington, Georgia"},
+{"c":"WX4BCA","f":443.325,"o":5.0,"t":"CC1","m":"DMR","g":"EM83ah","lat":33.29999,"lon":-83.98,"city":"McDonough, Georgia"}
+]

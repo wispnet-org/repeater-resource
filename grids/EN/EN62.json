@@ -1,0 +1,21 @@
+[
+{"c":"K8BRK","f":444.3,"o":5.0,"t":"94.8","m":"FM","g":"EN62wh","lat":42.31253,"lon":-86.11308,"city":"Bangor, MI"},
+{"c":"K8DAA","f":443.825,"o":5.0,"t":"94.80","m":"FM","g":"EN62ws","lat":42.77518,"lon":-86.11348,"city":"Holland, MI USA"},
+{"c":"K8DAA","f":443.8875,"o":5.0,"t":"CC1","m":"DMR","g":"EN62ws","lat":42.775,"lon":-86.11387,"city":"Holland, Michigan"},
+{"c":"K9MAR-R","f":442.05,"o":5.0,"t":"127.3","m":"FM","g":"EN62ax","lat":42.9827,"lon":-87.93658,"city":"AllStar/DMR"},
+{"c":"K9NB","f":224.22,"o":-1.6,"t":"110.8","m":"FM","g":"EN62aa","lat":42.00392,"lon":-87.97035,"city":"Bloomingdale ILL"},
+{"c":"K9RZL","f":146.43,"o":0.0,"t":"151.4","m":"FM","g":"EN62bn","lat":42.55283,"lon":-87.87539,"city":"Pleasant Prairie, Wisconsin"},
+{"c":"KB9JRC","f":440.45,"o":0.0,"t":"100.0","m":"FM","g":"EN62da","lat":42.01997,"lon":-87.73587,"city":"Skokie, IL"},
+{"c":"KB9QNF","f":146.55,"o":0.0,"t":"100.0","m":"FM","g":"EN62bx","lat":42.98067,"lon":-87.89283,"city":"Lakeland, FL USA"},
+{"c":"KR9RK","f":147.27,"o":0.6,"t":"127.3","m":"FM","g":"EN62cq","lat":42.68547,"lon":-87.81647,"city":"Kenosha, Wisconsin"},
+{"c":"KR9RK","f":440.00625,"o":0.0,"t":"CC9","m":"FM","g":"EN62cq","lat":42.68547,"lon":-87.81647,"city":"Kenosha, Wisconsin"},
+{"c":"KR9RK","f":442.0,"o":5.0,"t":"79.7","m":"FM","g":"EN62cq","lat":42.68547,"lon":-87.81647,"city":"Kenosha, Wisconsin"},
+{"c":"N8XPQ","f":444.8,"o":5.0,"t":"","m":"YSF","g":"EN62ws","lat":42.7876,"lon":-86.10909,"city":"Holland, MI"},
+{"c":"NS9RC","f":147.345,"o":0.6,"t":"107.2","m":"FM","g":"EN62cc","lat":42.10978,"lon":-87.81596,"city":"Northbrook, IL"},
+{"c":"NS9RC","f":224.32,"o":-1.6,"t":"110.9","m":"FM","g":"EN62bd","lat":42.14893,"lon":-87.85994,"city":"Deerfield, IL"},
+{"c":"W8IRA","f":147.16,"o":0.6,"t":"118.8","m":"FM","g":"EN62ws","lat":42.77121,"lon":-86.09436,"city":"Holland, MI"},
+{"c":"W8IRA","f":444.7,"o":5.0,"t":"97.4","m":"FM","g":"EN62vb","lat":42.07236,"lon":-86.1965,"city":"Sister Lakes, MI"},
+{"c":"W9GIL","f":440.025,"o":5.0,"t":"CC1","m":"DMR","g":"EN62ac","lat":42.09468,"lon":-87.9711,"city":"Arlington Heights, Illinois"},
+{"c":"W9GIL","f":441.675,"o":5.0,"t":"114.8","m":"FM","g":"EN62ac","lat":42.09245,"lon":-87.97532,"city":"Arlington Heights"},
+{"c":"WT9B","f":444.3,"o":5.0,"t":"123.0","m":"FM","g":"EN62ab","lat":42.08321,"lon":-87.98018,"city":"Arlington Heights, IL"}
+]

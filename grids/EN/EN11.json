@@ -1,0 +1,14 @@
+[
+{"c":"K0BOY","f":442.8,"o":5.0,"t":"","m":"DMR","g":"EN11hk","lat":41.4293,"lon":-97.35815,"city":"Columbus, NE"},
+{"c":"K0RPT","f":442.05,"o":0.0,"t":"100.0","m":"FM","g":"EN11ie","lat":41.19946,"lon":-97.29615,"city":"Rising City, NE USA"},
+{"c":"K0RPT","f":443.9,"o":5.0,"t":"","m":"FM","g":"EN11ol","lat":41.46271,"lon":-96.78,"city":"North Bend, NE"},
+{"c":"KC0FAN","f":446.875,"o":0.0,"t":".0","m":"FM","g":"EN11xe","lat":41.19599,"lon":-96.04067,"city":"Ralston, NE USA"},
+{"c":"KD0EFC","f":146.67,"o":-0.6,"t":"100.0","m":"FM","g":"EN11sk","lat":41.43384,"lon":-96.49605,"city":"Fremont, NE"},
+{"c":"KE0APG","f":444.075,"o":5.0,"t":"131.8","m":"FM","g":"EN11ex","lat":41.9606,"lon":-97.59078,"city":"Battle Creek, Nebraska"},
+{"c":"KF6SWL","f":443.725,"o":5.0,"t":"100.00","m":"FM","g":"EN11sb","lat":41.04546,"lon":-96.46346,"city":"Ashland-WIN System Affiliate, NE USA"},
+{"c":"KG0ED","f":147.015,"o":0.6,"t":"","m":"FM","g":"EN11kg","lat":41.25274,"lon":-97.13007,"city":"David City, NE"},
+{"c":"N0RHM","f":146.775,"o":-0.6,"t":"131.8","m":"FM","g":"EN11ii","lat":41.35826,"lon":-97.31964,"city":"Columbus, NE"},
+{"c":"WA0COL","f":146.64,"o":-0.6,"t":"","m":"FM","g":"EN11hk","lat":41.4293,"lon":-97.35815,"city":"Columbus, NE"},
+{"c":"WA0COL","f":146.955,"o":-0.6,"t":"","m":"D-STAR","g":"EN11ii","lat":41.33764,"lon":-97.30591,"city":"Columbus, NE"},
+{"c":"WA0COL","f":442.175,"o":5.0,"t":"","m":"D-STAR","g":"EN11ii","lat":41.33764,"lon":-97.30591,"city":"Columbus, NE"}
+]

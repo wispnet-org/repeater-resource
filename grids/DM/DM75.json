@@ -1,0 +1,17 @@
+[
+{"c":"K5FIQ","f":147.06,"o":0.6,"t":"67.0","m":"FM","g":"DM75ec","lat":35.10397,"lon":-105.62082,"city":"Clines Corners, NM"},
+{"c":"K9GAJ","f":449.275,"o":-5.0,"t":"146.20","m":"FM","g":"DM75ap","lat":35.65098,"lon":-105.99198,"city":"Santa Fe, NM USA"},
+{"c":"KE5ZBG","f":146.74,"o":-0.6,"t":"CC13","m":"DMR","g":"DM75aq","lat":35.69,"lon":-105.942,"city":"Santa Fe, New Mexico"},
+{"c":"KF5JJK","f":443.9625,"o":5.0,"t":"CC14","m":"DMR","g":"DM75gp","lat":35.6377,"lon":-105.42958,"city":"Abilene, Texas"},
+{"c":"KG5MMT","f":443.6625,"o":5.0,"t":"CC14","m":"DMR","g":"DM75gp","lat":35.6534,"lon":-105.46064,"city":"Abilene, Texas"},
+{"c":"NM5ML","f":147.2,"o":0.6,"t":"67.0","m":"FM","g":"DM75nx","lat":35.98446,"lon":-104.90162,"city":"Wagon Mound, NM"},
+{"c":"NM5ML","f":147.26,"o":0.6,"t":"67.0","m":"FM","g":"DM75fs","lat":35.7667,"lon":-105.5539,"city":"Pecos, NM"},
+{"c":"NM5ML","f":147.36,"o":0.6,"t":"100.0","m":"FM","g":"DM75vf","lat":35.23283,"lon":-104.22386,"city":"Tucumcari, NM"},
+{"c":"W5SF","f":146.82,"o":-0.6,"t":"162.2","m":"FM","g":"DM75cs","lat":35.78483,"lon":-105.782,"city":"Santa Fe, NM"},
+{"c":"W5SF","f":147.2,"o":0.6,"t":"162.2","m":"FM","g":"DM75ap","lat":35.65906,"lon":-105.94554,"city":"Santa Fe, NM"},
+{"c":"W5SF","f":147.3,"o":0.6,"t":"162.2","m":"FM","g":"DM75fs","lat":35.76712,"lon":-105.5537,"city":"Santa Fe, NM"},
+{"c":"W5SF","f":442.825,"o":5.0,"t":"162.2","m":"FM","g":"DM75cs","lat":35.78578,"lon":-105.78214,"city":"Santa Fe, NM"},
+{"c":"W5SF","f":449.45,"o":-5.0,"t":"","m":"D-STAR","g":"DM75ap","lat":35.65903,"lon":-105.99485,"city":"Santa Fe, NM"},
+{"c":"WR7HLN","f":443.15,"o":5.0,"t":"CC1","m":"DMR","g":"DM75aq","lat":35.67871,"lon":-105.99165,"city":"Santa Fe, New Mexico"},
+{"c":"WR7HLN","f":927.55,"o":-25.0,"t":"CC1","m":"DMR","g":"DM75cs","lat":35.78513,"lon":-105.78217,"city":"Albuquerque, New Mexico"}
+]

@@ -1,0 +1,18 @@
+[
+{"c":"VA7CNN","f":147.36,"o":0.6,"t":"88.5","m":"FM","g":"DN09iv","lat":49.87651,"lon":-119.3074,"city":"Kelowna, B.C., Canada"},
+{"c":"VA7FLH","f":147.48,"o":0.0,"t":"123.0","m":"FM","g":"DN09eu","lat":49.85637,"lon":-119.61844,"city":"West Kelowna bc, BC Canada"},
+{"c":"VA7JPL","f":447.3,"o":-5.0,"t":"88.5","m":"FM","g":"DN09er","lat":49.71219,"lon":-119.60839,"city":"Kelowna, B.C., Canada"},
+{"c":"VA7NBC","f":147.1,"o":0.6,"t":"88.5","m":"FM","g":"DN09gt","lat":49.79681,"lon":-119.47737,"city":"Kelowna, B.C., Canada"},
+{"c":"VA7NBC","f":444.8,"o":5.0,"t":"CC1","m":"DMR","g":"DN09gt","lat":49.79671,"lon":-119.4774,"city":"Kelowna, Canada, British Columbia"},
+{"c":"VA7WS","f":446.3,"o":0.0,"t":"100.0","m":"FM","g":"DN09gv","lat":49.89789,"lon":-119.42346,"city":"Kelowna, BC Canada"},
+{"c":"VE7ATT","f":442.6,"o":5.0,"t":"CC1","m":"DMR","g":"DN09gu","lat":49.87329,"lon":-119.4932,"city":"Kelowna, Canada, British Columbia"},
+{"c":"VE7EQN","f":444.175,"o":5.0,"t":"CC1","m":"DMR","g":"DN09hv","lat":49.903,"lon":-119.3809,"city":"Kelowna, Canada, British Columbia"},
+{"c":"VE7JXC","f":147.48,"o":0.0,"t":"88.5","m":"FM","g":"DN09eu","lat":49.86737,"lon":-119.61844,"city":"West Kelowna, BC Canada"},
+{"c":"VE7KTV","f":147.3,"o":0.6,"t":"88.5","m":"FM","g":"DN09fx","lat":49.96708,"lon":-119.53079,"city":"Kelowna, B.C., Canada"},
+{"c":"VE7OGO","f":146.62,"o":-0.6,"t":"0","m":"FM","g":"DN09gu","lat":49.873,"lon":-119.453,"city":"Kelowna, BC Canada"},
+{"c":"VE7PEN","f":146.58,"o":0.0,"t":"123","m":"FM","g":"DN09ek","lat":49.44597,"lon":-119.61581,"city":"Penticton, BC Canada"},
+{"c":"VE7ROW","f":147.0,"o":0.6,"t":"88.5","m":"FM","g":"DN09fr","lat":49.71217,"lon":-119.53079,"city":"Kelowna"},
+{"c":"VE7RPC","f":147.12,"o":0.6,"t":"123","m":"FM","g":"DN09fm","lat":49.50535,"lon":-119.54635,"city":"Penticton, BC Canada"},
+{"c":"VE7SMT","f":146.74,"o":-0.6,"t":"123.0","m":"FM","g":"DN09tu","lat":49.87486,"lon":-118.368,"city":"Edgewood, Canada"},
+{"c":"VE7SMT","f":449.25,"o":-5.0,"t":"110.9","m":"FM","g":"DN09tu","lat":49.87486,"lon":-118.368,"city":"Edgewood, Canada"}
+]

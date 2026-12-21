@@ -1,0 +1,21 @@
+[
+{"c":"K0WPD","f":443.35,"o":5.0,"t":"CC3","m":"DMR","g":"EN24hx","lat":44.96153,"lon":-95.37071,"city":"Clara City, Minnesota"},
+{"c":"K2KLN","f":443.65,"o":5.0,"t":"114.8","m":"P25/FM","g":"EN24xd","lat":44.13,"lon":-94.03,"city":"Mankato, MN"},
+{"c":"KB0CGJ","f":146.865,"o":-0.6,"t":"141.3","m":"FM","g":"EN24ij","lat":44.4,"lon":-95.26,"city":"Wabasso, MN"},
+{"c":"KB0CGJ","f":444.025,"o":5.0,"t":"141.3","m":"FM","g":"EN24ij","lat":44.40109,"lon":-95.2506,"city":"Wabasso, MN"},
+{"c":"KB0CGJ","f":444.525,"o":5.0,"t":"CC1","m":"DMR","g":"EN24ij","lat":44.40061,"lon":-95.25837,"city":"Wabasso, Minnesota"},
+{"c":"KB0WJP","f":147.375,"o":0.6,"t":"146.2","m":"FM","g":"EN24tv","lat":44.9,"lon":-94.39,"city":"Hutchinson, MN"},
+{"c":"KB0WJP","f":443.4,"o":5.0,"t":"146.2","m":"FM","g":"EN24vx","lat":44.99,"lon":-94.2,"city":"Silver Lake, MN"},
+{"c":"KC0QNA","f":146.805,"o":-0.6,"t":"141.3","m":"P25/FM","g":"EN24vn","lat":44.55,"lon":-94.23,"city":"Gaylord, MN"},
+{"c":"KC0QNA","f":443.075,"o":5.0,"t":"","m":"P25/D-STAR","g":"EN24xo","lat":44.61,"lon":-94.08,"city":"Arlington, MN"},
+{"c":"KD0IAI","f":444.025,"o":5.0,"t":"","m":"D-STAR","g":"EN24jh","lat":44.31,"lon":-95.22,"city":"Wanda, MN"},
+{"c":"KD0TGF","f":442.375,"o":5.0,"t":"CC2","m":"DMR","g":"EN24wh","lat":44.3,"lon":-94.1,"city":"Oshawa, MN"},
+{"c":"N0NKI","f":443.7,"o":5.0,"t":"CC1","m":"DMR","g":"EN24ck","lat":44.44788,"lon":-95.77766,"city":"Marshall, Minnesota"},
+{"c":"NC1D","f":439.9,"o":-5.0,"t":"CC1","m":"DMR","g":"EN24sh","lat":44.3144,"lon":-94.4593,"city":"New Ulm, Minnesota"},
+{"c":"NY0I","f":147.225,"o":0.6,"t":"141.3","m":"FM","g":"EN24ft","lat":44.81,"lon":-95.55,"city":"Granite Falls, MN"},
+{"c":"W0BMJ","f":147.195,"o":0.6,"t":"0.0","m":"FM","g":"EN24ck","lat":44.44,"lon":-95.76,"city":"Marshall, MN"},
+{"c":"W0DRK","f":147.15,"o":0.6,"t":"141.3","m":"FM","g":"EN24ee","lat":44.17,"lon":-95.62,"city":"Tracy, MN"},
+{"c":"W0WX","f":146.955,"o":-0.6,"t":"141.3","m":"FM","g":"EN24ck","lat":44.45,"lon":-95.78,"city":"Marshall, MN"},
+{"c":"W0WX","f":443.7,"o":5.0,"t":"CC1","m":"DMR","g":"EN24ck","lat":44.45,"lon":-95.78,"city":"Marshall, MN"},
+{"c":"WA0CQG","f":442.15,"o":5.0,"t":"CC1","m":"DMR","g":"EN24bf","lat":44.231,"lon":-95.8764,"city":"Bloomington, Minnesota"}
+]

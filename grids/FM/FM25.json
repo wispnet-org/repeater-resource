@@ -1,0 +1,15 @@
+[
+{"c":"K4OBX","f":145.15,"o":-0.6,"t":"131.8","m":"FM","g":"FM25fg","lat":35.26768,"lon":-75.54237,"city":"Buxton, Dare county, NC"},
+{"c":"K4OBX","f":145.29,"o":-0.6,"t":"131.8","m":"FM","g":"FM25ft","lat":35.81855,"lon":-75.56331,"city":"Bodie Island, Dare county, NC"},
+{"c":"K4OBX","f":146.625,"o":-0.6,"t":"CC1","m":"DMR","g":"FM25fg","lat":35.26258,"lon":-75.57751,"city":"Buxton, North Carolina"},
+{"c":"K4OBX","f":146.715,"o":-0.6,"t":"131.8","m":"FM","g":"FM25am","lat":35.50962,"lon":-75.99602,"city":"Engelhard, Hyde county, NC"},
+{"c":"K4OBX","f":442.425,"o":0.5,"t":"100.0","m":"FM","g":"FM25fg","lat":35.26772,"lon":-75.54277,"city":"Buxton, NC USA"},
+{"c":"K4OBX","f":444.0625,"o":5.0,"t":"","m":"DMR","g":"FM25fg","lat":35.26768,"lon":-75.54237,"city":"Buxton, Dare county, NC"},
+{"c":"K4OBX","f":444.125,"o":5.0,"t":"100.0","m":"FM","g":"FM25fu","lat":35.83656,"lon":-75.5708,"city":"Bodie Island, NC"},
+{"c":"K4OBX","f":444.225,"o":5.0,"t":"131.8","m":"FM","g":"FM25ac","lat":35.1146,"lon":-75.98091,"city":"Ocracoke, Hyde county, NC"},
+{"c":"K4OBX","f":444.325,"o":5.0,"t":"131.8","m":"FM","g":"FM25gn","lat":35.56684,"lon":-75.46839,"city":"Waves, Dare county, NC"},
+{"c":"K4OBX","f":444.925,"o":5.0,"t":"131.8","m":"FM","g":"FM25fg","lat":35.26768,"lon":-75.54237,"city":"Buxton, NC"},
+{"c":"K4OBX","f":444.9875,"o":5.0,"t":"","m":"DMR","g":"FM25fu","lat":35.85438,"lon":-75.568,"city":"Nags Head, Bodie Island, Dare county, NC"},
+{"c":"K4OBX/L","f":444.925,"o":5.0,"t":"131.8","m":"FM","g":"FM25ef","lat":35.24701,"lon":-75.61306,"city":"Buxton, NC"},
+{"c":"WB4YNF","f":442.4625,"o":5.0,"t":"","m":"DMR","g":"FM25am","lat":35.50962,"lon":-75.99602,"city":"Engelhard, Hyde county, NC"}
+]

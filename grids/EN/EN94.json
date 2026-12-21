@@ -1,0 +1,12 @@
+[
+{"c":"VA3BMR","f":442.3875,"o":5.0,"t":"CC1","m":"DMR","g":"EN94vl","lat":44.4921,"lon":-80.23727,"city":"Collingwood, Canada, Ontario"},
+{"c":"VA3NEG","f":444.5,"o":5.0,"t":"156.7","m":"FM","g":"EN94qh","lat":44.31903,"lon":-80.64795,"city":"Markdale ON"},
+{"c":"VA3ROG","f":145.37,"o":-0.6,"t":"156.7","m":"FM","g":"EN94um","lat":44.50188,"lon":-80.32628,"city":"Collingwood, ON Canada"},
+{"c":"VA3ROG","f":146.79,"o":-0.6,"t":"CC293","m":"DMR","g":"EN94oi","lat":44.3661,"lon":-80.7621,"city":"Collingwood, Canada, Ontario"},
+{"c":"VE3MBR","f":147.105,"o":0.6,"t":"156.7","m":"FM","g":"EN94nn","lat":44.56994,"lon":-80.90925,"city":"Owen Sound ON"},
+{"c":"VE3MBR","f":444.425,"o":5.0,"t":"156.7","m":"FM","g":"EN94nn","lat":44.56994,"lon":-80.90925,"city":"Owen Sound ON"},
+{"c":"VE3UHF","f":444.95,"o":5.0,"t":"156.7","m":"FM","g":"EN94ld","lat":44.14727,"lon":-81.01442,"city":"Hanover, ON"},
+{"c":"VE3WBH","f":147.18,"o":0.6,"t":"156.7","m":"FM","g":"EN94xs","lat":44.77091,"lon":-80.02428,"city":"Lafontaine Ontario"},
+{"c":"VE3XF","f":442.0,"o":5.0,"t":"CC1","m":"DMR","g":"EN94wj","lat":44.41,"lon":-80.096,"city":"Stayner, Canada, Ontario"},
+{"c":"VE3ZAP","f":146.685,"o":-0.6,"t":"88.5","m":"FM","g":"EN94vc","lat":44.08515,"lon":-80.21923,"city":"Shelburne, Canada"}
+]

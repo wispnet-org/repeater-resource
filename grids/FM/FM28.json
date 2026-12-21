@@ -1,0 +1,10 @@
+[
+{"c":"K3ORB","f":443.45,"o":0.0,"t":"151.4","m":"FM","g":"FM28lk","lat":38.42,"lon":-75.0561,"city":"Ocean City, MD USA"},
+{"c":"KI2Y","f":449.175,"o":-5.0,"t":"110.9","m":"FM","g":"FM28nx","lat":38.98508,"lon":-74.91658,"city":"Cape May, N.J."},
+{"c":"N3KNT","f":442.05,"o":0.6,"t":"CC1","m":"DMR","g":"FM28cq","lat":38.69403,"lon":-75.78532,"city":"Federalsburg, Maryland"},
+{"c":"N3YMS","f":441.8875,"o":0.6,"t":"CC2","m":"DMR","g":"FM28dg","lat":38.26294,"lon":-75.66823,"city":"Princess Anne, Maryland"},
+{"c":"N3YMS","f":443.1,"o":5.0,"t":"CC1","m":"DMR","g":"FM28jn","lat":38.54928,"lon":-75.24574,"city":"Dagsboro, Delaware"},
+{"c":"N9KET","f":145.17,"o":-0.6,"t":"77.0","m":"FM","g":"FM28ll","lat":38.45951,"lon":-75.0521,"city":"Fenwick Island, DE"},
+{"c":"WA3DSP","f":146.565,"o":0.0,"t":"88.5","m":"FM","g":"FM28mx","lat":38.97977,"lon":-74.9546,"city":"Cape May, NJ"},
+{"c":"WS3EOC","f":443.4,"o":5.0,"t":"156.7","m":"FM","g":"FM28kr","lat":38.72014,"lon":-75.0966,"city":"Rehoboth Beach, Delaware"}
+]

@@ -1,0 +1,19 @@
+[
+{"c":"K5RKJ","f":147.26,"o":0.6,"t":"141.3","m":"FM","g":"EM21ph","lat":31.31962,"lon":-94.71416,"city":"Lufkin, TX"},
+{"c":"KA5AEP","f":147.04,"o":0.6,"t":"110.9","m":"FM","g":"EM21kt","lat":31.79601,"lon":-95.15022,"city":"Rusk, TX"},
+{"c":"KE5CJE","f":440.725,"o":5.0,"t":"CC1","m":"DMR","g":"EM21pi","lat":31.33824,"lon":-94.7291,"city":"Lufkin, Texas"},
+{"c":"KR5Q","f":442.375,"o":5.0,"t":"136.5","m":"FM","g":"EM21es","lat":31.76211,"lon":-95.63079,"city":"Palestine, TX"},
+{"c":"N5ZUA","f":444.225,"o":5.0,"t":"123.0","m":"FM","g":"EM21gh","lat":31.30019,"lon":-95.4587,"city":"Crockett, TX"},
+{"c":"W5DLC","f":147.08,"o":0.6,"t":"103.5","m":"FM","g":"EM21es","lat":31.76211,"lon":-95.63079,"city":"Palestine, TX"},
+{"c":"W5DLC","f":147.14,"o":0.6,"t":"103.5","m":"FM","g":"EM21es","lat":31.76211,"lon":-95.63079,"city":"Palestine, TX"},
+{"c":"W5IRP","f":145.41,"o":-0.6,"t":"141.3","m":"FM","g":"EM21vt","lat":31.79443,"lon":-94.18098,"city":"Center, TX"},
+{"c":"W5IRP","f":146.94,"o":-0.6,"t":"141.3","m":"FM","g":"EM21oh","lat":31.32851,"lon":-94.75385,"city":"Lufkin, TX"},
+{"c":"W5IRP","f":146.98,"o":-0.6,"t":"141.3","m":"FM","g":"EM21lp","lat":31.65046,"lon":-95.07272,"city":"Alto, TX"},
+{"c":"W5IRP","f":147.36,"o":0.6,"t":"107.2","m":"FM","g":"EM21oh","lat":31.32851,"lon":-94.75385,"city":"Lufkin, TX"},
+{"c":"W5JVL","f":146.8,"o":-0.6,"t":"136.5","m":"FM","g":"EM21ix","lat":31.96378,"lon":-95.27051,"city":"Jacksonville, FL"},
+{"c":"W5NAC","f":146.84,"o":-0.6,"t":"141.3","m":"FM","g":"EM21qo","lat":31.60373,"lon":-94.65597,"city":"Nacogdoches, TX"},
+{"c":"W5NAC","f":147.32,"o":0.6,"t":"141.3","m":"FM","g":"EM21qo","lat":31.60373,"lon":-94.65597,"city":"Nacogdoches, TX"},
+{"c":"W5NAC","f":444.05,"o":5.0,"t":"141.3","m":"FM","g":"EM21qo","lat":31.60373,"lon":-94.65597,"city":"Nacogdoches, TX"},
+{"c":"WA5EC","f":146.7,"o":-0.6,"t":"123.0","m":"FM","g":"EM21gh","lat":31.31802,"lon":-95.4573,"city":"Crockett, TX"},
+{"c":"WB4WXD","f":444.6,"o":5.0,"t":"CC1","m":"DMR","g":"EM21es","lat":31.76212,"lon":-95.63079,"city":"Palestine, Texas,"}
+]

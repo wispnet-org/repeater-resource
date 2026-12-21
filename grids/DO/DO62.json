@@ -1,0 +1,11 @@
+[
+{"c":"MACHINE NETWORK","f":441.625,"o":5.0,"t":"114.8","m":"FM","g":"DO62qc","lat":52.08734,"lon":-106.5983,"city":"Saskatoon, Saskatchewan"},
+{"c":"VA5DMR","f":449.75,"o":-5.0,"t":"CC1","m":"DMR","g":"DO62pd","lat":52.1579,"lon":-106.6701,"city":"Saskatoon, Canada, Saskatchewan"},
+{"c":"VE5CC","f":449.975,"o":-5.0,"t":"DCS023","m":"FM","g":"DO62te","lat":52.1911,"lon":-106.3894,"city":"Saskatoon, SK Canada"},
+{"c":"VE5DR","f":145.29,"o":0.0,"t":"100","m":"FM","g":"DO62rb","lat":52.04344,"lon":-106.54269,"city":"Saskatoon"},
+{"c":"VE5DR","f":147.61,"o":0.0,"t":"100","m":"FM","g":"DO62qc","lat":52.09061,"lon":-106.59431,"city":"Saskatoon, Saskatchewan"},
+{"c":"VE5FUN","f":2.0,"o":0.0,"t":"0600","m":"FM","g":"DO62qa","lat":52.02292,"lon":-106.65012,"city":"Rag chewing and storytelling"},
+{"c":"VE5FUN","f":147.61,"o":-0.6,"t":"114.8","m":"FM","g":"DO62qa","lat":52.02292,"lon":-106.65012,"city":"Saskatoon"},
+{"c":"VE5MBX","f":449.5,"o":-5.0,"t":"DCS023","m":"FM","g":"DO62ph","lat":52.2925,"lon":-106.66767,"city":"Martensville, SK Canada"},
+{"c":"VE5SKN","f":146.97,"o":0.6,"t":"100","m":"FM","g":"DO62pd","lat":52.1332,"lon":-106.67,"city":"Saskatoon, SK Canada"}
+]

@@ -1,0 +1,20 @@
+[
+{"c":"AA5PD","f":442.9,"o":5.0,"t":"100.0","m":"FM","g":"EM15lh","lat":35.29312,"lon":-97.05609,"city":"Allstar Hot Spot Radio"},
+{"c":"K5THS","f":443.375,"o":5.0,"t":"CC1","m":"DMR","g":"EM15mg","lat":35.2592,"lon":-96.9455,"city":"Tecumseh, Oklahoma"},
+{"c":"KB5KWV","f":443.175,"o":5.0,"t":"CC1","m":"DMR","g":"EM15jj","lat":35.38796,"lon":-97.21476,"city":"Oklahoma City, Oklahoma"},
+{"c":"KK5FM","f":442.775,"o":5.0,"t":"CC1","m":"DMR","g":"EM15gm","lat":35.50775,"lon":-97.47501,"city":"Oklahoma City, Oklahoma"},
+{"c":"KM5CL","f":442.825,"o":5.0,"t":"CC1","m":"DMR","g":"EM15pc","lat":35.11818,"lon":-96.74748,"city":"Maud, Oklahoma"},
+{"c":"KP4DJT","f":424.25,"o":5.0,"t":"CC7","m":"DMR","g":"EM15fo","lat":35.61164,"lon":-97.5251,"city":"Edmond, Oklahoma"},
+{"c":"KP4DJT","f":443.025,"o":5.0,"t":"CC7","m":"DMR","g":"EM15fo","lat":35.6116,"lon":-97.5249,"city":"Edmond, Oklahoma"},
+{"c":"N5ABN","f":444.45,"o":5.0,"t":"91.5","m":"FM","g":"EM15mq","lat":35.70301,"lon":-96.95733,"city":"Chandler, OK"},
+{"c":"N5KNU","f":442.5,"o":5.0,"t":"CC1","m":"DMR","g":"EM15gn","lat":35.57149,"lon":-97.48588,"city":"Oklahoma City, Oklahoma"},
+{"c":"N5MS","f":443.825,"o":5.0,"t":"CC1","m":"DMR","g":"EM15gf","lat":35.20927,"lon":-97.44735,"city":"Norman, Oklahoma"},
+{"c":"N5ZQ","f":424.5,"o":5.0,"t":"CC1","m":"DMR","g":"EM15hs","lat":35.77877,"lon":-97.39926,"city":"Guthrie, Oklahoma"},
+{"c":"W5DEL","f":146.7,"o":-0.6,"t":"103.5","m":"FM","g":"EM15gk","lat":35.44665,"lon":-97.44954,"city":"Oklahoma City, OK USA"},
+{"c":"W5DEL","f":443.3,"o":5.0,"t":"103.5","m":"FM","g":"EM15gk","lat":35.44665,"lon":-97.44955,"city":"Oklahoma City, Ok"},
+{"c":"W5GDL","f":443.225,"o":5.0,"t":"CC1","m":"DMR","g":"EM15fl","lat":35.47237,"lon":-97.51602,"city":"Oklahoma City, Oklahoma"},
+{"c":"W5IAS","f":444.85,"o":5.0,"t":"CC1","m":"DMR","g":"EM15wu","lat":35.85069,"lon":-96.12797,"city":"Bartlesville, Oklahoma"},
+{"c":"W5MWC","f":444.0,"o":5.0,"t":"151.4","m":"FM","g":"EM15hk","lat":35.44993,"lon":-97.3358,"city":"Midwest City, OK"},
+{"c":"W5RLW","f":442.325,"o":5.0,"t":"CC1","m":"DMR","g":"EM15gr","lat":35.72722,"lon":-97.48102,"city":"Edmond, Oklahoma"},
+{"c":"WD5ETD","f":444.375,"o":5.0,"t":"CC1","m":"DMR","g":"EM15rt","lat":35.79583,"lon":-96.56633,"city":"Bartlesville, Oklahoma"}
+]

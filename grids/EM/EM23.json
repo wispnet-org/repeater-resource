@@ -1,0 +1,13 @@
+[
+{"c":"K1LDS","f":147.3,"o":0.6,"t":"110.9","m":"FM","g":"EM23aa","lat":33.0,"lon":-96.0,"city":"Denton, TX USA"},
+{"c":"KA5AHS","f":440.525,"o":5.0,"t":"CC9","m":"DMR","g":"EM23wc","lat":33.11374,"lon":-94.16435,"city":"Atlanta, Texas"},
+{"c":"KC5HWB","f":440.5875,"o":5.0,"t":"CC9","m":"DMR","g":"EM23fp","lat":33.66094,"lon":-95.55551,"city":"Paris, Texas"},
+{"c":"N5TXC","f":448.825,"o":5.0,"t":"151.4","m":"FM","g":"EM23ed","lat":33.13845,"lon":-95.60107,"city":"Sulphur Springs, TX"},
+{"c":"W5AMC","f":444.525,"o":5.0,"t":"103.5","m":"FM","g":"EM23af","lat":33.23882,"lon":-95.92433,"city":"Commerce, TX"},
+{"c":"WA5VHU","f":444.5,"o":5.0,"t":"114.8","m":"FM","g":"EM23en","lat":33.57391,"lon":-95.6004,"city":"Paris, TX"},
+{"c":"WB5RDD","f":146.76,"o":-0.6,"t":"203.5","m":"YSF/FM","g":"EM23fp","lat":33.6618,"lon":-95.55551,"city":"Paris, Texas"},
+{"c":"WB5RDD","f":444.5,"o":5.0,"t":"114.8","m":"YSF/FM","g":"EM23fp","lat":33.6618,"lon":-95.55551,"city":"Paris, Texas"},
+{"c":"WB9CSP","f":441.55,"o":5.0,"t":"159.8","m":"FM","g":"EM23fq","lat":33.68404,"lon":-95.50096,"city":"Paris,TX"},
+{"c":"WX5CSS","f":440.15,"o":5.0,"t":"CC5","m":"DMR","g":"EM23we","lat":33.19451,"lon":-94.13893,"city":"Atlanta, Texas"},
+{"c":"WX5FL","f":145.41,"o":-0.6,"t":"100.0","m":"FM","g":"EM23wf","lat":33.23022,"lon":-94.14365,"city":"Queen City, Texas"}
+]

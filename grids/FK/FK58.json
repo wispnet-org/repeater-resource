@@ -1,0 +1,19 @@
+[
+{"c":"HI7REFEM","f":145.3,"o":-0.6,"t":"100.0","m":"FM","g":"FK58po","lat":18.6221,"lon":-68.71767,"city":"Higuey"},
+{"c":"HI7REFEM","f":446.375,"o":-5.0,"t":"100.0","m":"FM","g":"FK58mk","lat":18.43731,"lon":-68.96434,"city":"La Romana"},
+{"c":"HI7REFEM","f":446.45,"o":-5.0,"t":"100.0","m":"FM","g":"FK58il","lat":18.47828,"lon":-69.29118,"city":"San Pedro de Macoris"},
+{"c":"HI7REFEM","f":446.475,"o":-5.0,"t":"100.0","m":"FM","g":"FK58so","lat":18.5978,"lon":-68.47098,"city":"Veron"},
+{"c":"HI7REFEM","f":447.5,"o":-5.0,"t":"100.0","m":"FM","g":"FK58mx","lat":18.9823,"lon":-68.9173,"city":"Miches"},
+{"c":"HI7REFEM","f":448.95,"o":-5.0,"t":"100.0","m":"FM","g":"FK58kv","lat":18.90794,"lon":-69.13978,"city":"El Seibo"},
+{"c":"HI8H","f":145.0,"o":0.0,"t":"100.0","m":"FM","g":"FK58ak","lat":18.45647,"lon":-69.92562,"city":"Republica Dominicana"},
+{"c":"HI8H","f":147.1,"o":0.6,"t":"100.0","m":"FM","g":"FK58ls","lat":18.76194,"lon":-69.03409,"city":"El Seybo"},
+{"c":"HI8H","f":147.25,"o":0.6,"t":"100.0","m":"FM","g":"FK58mk","lat":18.43885,"lon":-68.97942,"city":"La Romana"},
+{"c":"HI8H","f":147.275,"o":0.6,"t":"100.0","m":"FM","g":"FK58pr","lat":18.7256,"lon":-68.69418,"city":"Higuey"},
+{"c":"HI8H","f":147.325,"o":0.6,"t":"100.0","m":"FM","g":"FK58hs","lat":18.78894,"lon":-69.38096,"city":"Hato Mayor"},
+{"c":"HI8K","f":29.65,"o":-0.1,"t":"77.0","m":"FM","g":"FK58al","lat":18.48153,"lon":-69.95356,"city":"Santo Domingo"},
+{"c":"HI8K","f":224.84,"o":-1.6,"t":"77.0","m":"FM","g":"FK58al","lat":18.4815,"lon":-69.95401,"city":"Santo Domingo"},
+{"c":"HI8RCD","f":447.0,"o":-5.0,"t":"CC2","m":"DMR","g":"FK58al","lat":18.46092,"lon":-69.9322,"city":"Santo Domingo, Dominican Republic, Distrito Nacional"},
+{"c":"HI8SDR","f":447.375,"o":-5.0,"t":"100.0","m":"FM","g":"FK58ak","lat":18.45229,"lon":-69.95165,"city":"Santo Domingo"},
+{"c":"HI8VP","f":447.05,"o":-5.0,"t":"CC3","m":"DMR","g":"FK58al","lat":18.47907,"lon":-69.96104,"city":"Pena Alta, Dominican Republic, Hato Major"},
+{"c":"KP4AP","f":440.5,"o":0.0,"t":"146.2","m":"FM","g":"FK58am","lat":18.5081,"lon":-69.9556,"city":"Sto.Dgo., DN Dominican Republic"}
+]

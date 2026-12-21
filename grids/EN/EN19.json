@@ -1,0 +1,18 @@
+[
+{"c":"VA4STC","f":147.09,"o":0.6,"t":"127.3","m":"FM","g":"EN19iv","lat":49.87928,"lon":-97.28226,"city":"Winnipeg, Manitoba"},
+{"c":"VE4AVS","f":146.43,"o":0.0,"t":"127.3","m":"FM","g":"EN19kv","lat":49.89508,"lon":-97.13845,"city":"Winnipeg, MB Canada"},
+{"c":"VE4CDN","f":145.27,"o":-0.6,"t":"127.3","m":"FM","g":"EN19hi","lat":49.3421,"lon":-97.37415,"city":"VE4CDN - Morris, Manitoba"},
+{"c":"VE4CNR","f":146.76,"o":0.6,"t":"0.00","m":"FM","g":"EN19lv","lat":49.88656,"lon":-97.05171,"city":"Winnipeg, MB Canada"},
+{"c":"VE4DHR","f":442.0,"o":5.0,"t":"CC1","m":"DMR","g":"EN19kv","lat":49.8885,"lon":-97.1569,"city":"Winnipeg, Canada, Manitoba"},
+{"c":"VE4DMR","f":443.675,"o":5.0,"t":"CC4","m":"DMR","g":"EN19kv","lat":49.8789,"lon":-97.15056,"city":"Winnipeg, Canada, Manitoba"},
+{"c":"VE4DRK","f":146.475,"o":0.0,"t":"127.3","m":"FM","g":"EN19lu","lat":49.8368,"lon":-97.07814,"city":"Winnipeg, MB Canada"},
+{"c":"VE4TMP","f":147.09,"o":0.6,"t":"127.3","m":"FM","g":"EN19lu","lat":49.84226,"lon":-97.07658,"city":"Winnipeg, MB"},
+{"c":"VE4UHF","f":444.65,"o":5.0,"t":"CC4","m":"DMR","g":"EN19pn","lat":49.58289,"lon":-96.69704,"city":"Steinbach, Canada, Manitoba"},
+{"c":"VE4UMR","f":147.27,"o":0.6,"t":"127.3","m":"FM","g":"EN19kt","lat":49.80833,"lon":-97.13454,"city":"Winnipeg, Manitoba"},
+{"c":"VE4VJ","f":443.5,"o":5.0,"t":"127.3","m":"FM","g":"EN19kv","lat":49.89599,"lon":-97.13795,"city":"Winnipeg, Manitoba"},
+{"c":"VE4VR","f":444.425,"o":5.0,"t":"127.3","m":"FM","g":"EN19kv","lat":49.89508,"lon":-97.13845,"city":"Winnipeg, Manitoba"},
+{"c":"VE4WDZ","f":446.9,"o":5.0,"t":"127.3","m":"FM","g":"EN19jv","lat":49.88446,"lon":-97.19913,"city":"Winnipeg"},
+{"c":"VE4WPG","f":147.39,"o":0.6,"t":"127.3","m":"FM","g":"EN19kv","lat":49.896,"lon":-97.13788,"city":"Winnipeg, Manitoba"},
+{"c":"VE4WRS","f":145.45,"o":-0.6,"t":"127.3","m":"FM","g":"EN19ku","lat":49.86462,"lon":-97.13442,"city":"Winnipeg, Manitoba"},
+{"c":"VE4WSC","f":147.57,"o":0.0,"t":"127.3","m":"FM","g":"EN19ku","lat":49.86356,"lon":-97.11144,"city":"Winnipeg, MB Canada"}
+]

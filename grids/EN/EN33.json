@@ -1,0 +1,21 @@
+[
+{"c":"KA0PQW","f":224.64,"o":-1.6,"t":"110.9","m":"FM","g":"EN33iu","lat":43.87,"lon":-93.3,"city":"Ellendale, MN"},
+{"c":"KA0PQW","f":442.925,"o":5.0,"t":"114.8","m":"FM","g":"EN33iu","lat":43.87,"lon":-93.3,"city":"Ellendale, MN"},
+{"c":"KD0TGF","f":147.075,"o":0.6,"t":"100.0","m":"FM","g":"EN33hx","lat":43.97,"lon":-93.37,"city":"Ellendale, MN"},
+{"c":"KD0TGF","f":442.075,"o":5.0,"t":"CC1","m":"DMR","g":"EN33hx","lat":43.9724,"lon":-93.36482,"city":"Ellendale, Minnesota"},
+{"c":"KD0TGF","f":442.09375,"o":5.0,"t":"CC2","m":"DMR","g":"EN33gt","lat":43.80429,"lon":-93.48378,"city":"Hartland, Minnesota"},
+{"c":"KD0TGF","f":442.33125,"o":5.0,"t":"CC2","m":"DMR","g":"EN33nr","lat":43.73,"lon":-92.91,"city":"Brownsdale, MN"},
+{"c":"KD0TGF","f":443.23125,"o":5.0,"t":"CC2","m":"DMR","g":"EN33lu","lat":43.86,"lon":-93.05,"city":"Blooming Prairie, MN"},
+{"c":"KD0TGF","f":443.6,"o":5.0,"t":"CC2","m":"DMR","g":"EN33gt","lat":43.8,"lon":-93.48,"city":"Hartland, MN"},
+{"c":"KK6RQ","f":147.3,"o":-3.0,"t":"CC1","m":"DMR","g":"EN33hd","lat":43.136,"lon":-93.385,"city":"Clear Lake, Iowa"},
+{"c":"N0RPJ","f":145.33,"o":-0.6,"t":"100.0","m":"FM","g":"EN33hw","lat":43.92,"lon":-93.41,"city":"New Richland, MN"},
+{"c":"NX0P","f":146.685,"o":-0.6,"t":"0.0","m":"FM","g":"EN33jm","lat":43.54,"lon":-93.24,"city":"Glenville, MN"},
+{"c":"NX0P/R","f":146.685,"o":-0.6,"t":"100.0","m":"FM","g":"EN33jn","lat":43.54402,"lon":-93.23812,"city":"JR HOME"},
+{"c":"W0AZR","f":145.47,"o":-0.6,"t":"100.0","m":"FM","g":"EN33mq","lat":43.67,"lon":-92.97,"city":"Austin, MN"},
+{"c":"W0AZR","f":146.73,"o":-0.6,"t":"100.0","m":"FM","g":"EN33pp","lat":43.66,"lon":-92.69,"city":"Austin, MN"},
+{"c":"W0AZR","f":443.5,"o":5.0,"t":"0.0","m":"FM","g":"EN33mq","lat":43.67,"lon":-92.97,"city":"Austin, MN"},
+{"c":"W0VGW","f":444.25,"o":5.0,"t":"0","m":"YSF/FM","g":"EN33su","lat":43.85,"lon":-92.49,"city":"Stewartville, MN"},
+{"c":"W0VGW","f":444.525,"o":5.0,"t":"136.5","m":"FM","g":"EN33tt","lat":43.79873,"lon":-92.36386,"city":"Spring Valley, MN"},
+{"c":"WA0RAX","f":146.88,"o":-0.6,"t":"100.0","m":"FM","g":"EN33jm","lat":43.54,"lon":-93.24,"city":"Glenville, MN"},
+{"c":"WA0RAX","f":443.525,"o":5.0,"t":"100.0","m":"FM","g":"EN33is","lat":43.76,"lon":-93.33,"city":"Albert Lea, MN"}
+]

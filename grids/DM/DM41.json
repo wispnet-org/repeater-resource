@@ -1,0 +1,20 @@
+[
+{"c":"AA7RP","f":449.225,"o":-5.0,"t":"CC1","m":"DMR","g":"DM41nq","lat":31.6889,"lon":-110.8848,"city":"Green Valley, Arizona"},
+{"c":"AA7US","f":433.5,"o":0.0,"t":"100","m":"FM","g":"DM41uw","lat":31.9402,"lon":-110.2914,"city":"Benson, AZ USA"},
+{"c":"AB7CQ","f":146.54,"o":0.0,"t":"114.8","m":"FM","g":"DM41xr","lat":31.72889,"lon":-110.04666,"city":"Tombstone, AZ USA"},
+{"c":"K7GPS","f":446.875,"o":0.0,"t":"100.0","m":"FM","g":"DM41mx","lat":31.98,"lon":-110.97,"city":"Sahuarita, AZ USA"},
+{"c":"K7LTN","f":442.45,"o":5.0,"t":"100","m":"FM","g":"DM41vn","lat":31.55051,"lon":-110.24937,"city":"Sierra Vista, AZ USA"},
+{"c":"KL3JC","f":446.875,"o":0.0,"t":"100.0","m":"FM","g":"DM41tn","lat":31.55938,"lon":-110.33774,"city":"Fort Huachuca, AZ USA"},
+{"c":"N6RDS","f":446.3,"o":-5.0,"t":"123.0","m":"FM","g":"DM41vv","lat":31.89438,"lon":-110.20911,"city":"Saint David, Arizona"},
+{"c":"N6RDS","f":446.325,"o":0.0,"t":"123.0","m":"FM","g":"DM41vv","lat":31.89438,"lon":-110.20911,"city":"Saint David, AZ"},
+{"c":"N6RDS","f":448.95,"o":-5.0,"t":"123.0","m":"FM","g":"DM41vv","lat":31.89438,"lon":-110.20911,"city":"Saint David, Arizona"},
+{"c":"N7GV","f":145.29,"o":-0.6,"t":"107.2","m":"FM","g":"DM41mq","lat":31.70497,"lon":-110.92491,"city":"Green Valley, AZ"},
+{"c":"N7GV","f":449.375,"o":-5.0,"t":"CC1","m":"DMR","g":"DM41lu","lat":31.84845,"lon":-111.02659,"city":"Green Valley, Arizona"},
+{"c":"N7MDT","f":147.57,"o":0.0,"t":"127.3","m":"FM","g":"DM41lk","lat":31.44147,"lon":-111.00428,"city":"Nogales, Arizona"},
+{"c":"NH6FU","f":442.125,"o":-5.0,"t":"141.3","m":"FM","g":"DM41rp","lat":31.65773,"lon":-110.51068,"city":"Cowpaddy,AZ"},
+{"c":"NH6FU","f":442.5,"o":5.0,"t":"91.5","m":"FM","g":"DM41rp","lat":31.65773,"lon":-110.51068,"city":"Cowpaddy,AZ"},
+{"c":"WB7BR","f":145.17,"o":-0.6,"t":"118.8","m":"FM","g":"DM41ul","lat":31.4935,"lon":-110.25195,"city":"Sierra Vista, AZ USA"},
+{"c":"WE7GV","f":145.27,"o":-0.6,"t":"0.00","m":"FM","g":"DM41mv","lat":31.8805,"lon":-110.9967,"city":"Green Valley, AZ USA"},
+{"c":"XE2SJN","f":147.18,"o":0.6,"t":"162.2","m":"FM","g":"DM41mh","lat":31.29199,"lon":-110.99651,"city":"Nogales,Sonora Mexico"},
+{"c":"XE2VAS","f":147.18,"o":0.6,"t":"162.2","m":"FM","g":"DM41mh","lat":31.29203,"lon":-110.99655,"city":"Nogales, Sonora, MX."}
+]

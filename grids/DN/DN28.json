@@ -1,0 +1,20 @@
+[
+{"c":"AA7FR","f":432.43,"o":0.0,"t":"141.3","m":"FM","g":"DN28ue","lat":48.19797,"lon":-114.33209,"city":"Kalispell, MT USA"},
+{"c":"K6KUS","f":146.9,"o":-0.6,"t":"100.0","m":"FM","g":"DN28vi","lat":48.33934,"lon":-114.23349,"city":"Columbia Falls, MT USA"},
+{"c":"K7LYY","f":146.76,"o":-0.6,"t":"CC1","m":"DMR","g":"DN28uf","lat":48.21883,"lon":-114.32941,"city":"Columbia Falls, Montana"},
+{"c":"K7LYY","f":446.4,"o":0.0,"t":"100","m":"FM","g":"DN28uf","lat":48.2188,"lon":-114.3292,"city":"Kalispell, MT USA"},
+{"c":"KB7SQE","f":146.29,"o":0.0,"t":"100.0","m":"FM","g":"DN28fj","lat":48.39242,"lon":-115.55416,"city":"Libby Mt"},
+{"c":"KC7CUE","f":146.58,"o":0.0,"t":"100.0","m":"FM","g":"DN28lu","lat":48.87282,"lon":-115.0399,"city":"Eureka (PiRLP), MT USA"},
+{"c":"KD0CST","f":146.4,"o":0.0,"t":"118.8","m":"FM","g":"DN28sf","lat":48.20975,"lon":-114.45203,"city":"Kalispell, MT USA"},
+{"c":"N7AGM","f":444.35,"o":-5.0,"t":"100.0","m":"FM","g":"DN28fj","lat":48.3925,"lon":-115.55472,"city":"Libby, MT USA"},
+{"c":"N7LT","f":446.8,"o":0.0,"t":"100","m":"FM","g":"DN28vc","lat":48.11423,"lon":-114.2435,"city":"Somers, MT USA"},
+{"c":"N7NAB","f":146.45,"o":0.0,"t":"118.8","m":"FM","g":"DN28lp","lat":48.66267,"lon":-115.06003,"city":"Trego, MT USA"},
+{"c":"NE7AL","f":444.15,"o":5.0,"t":"CC1","m":"DMR","g":"DN28wb","lat":48.06793,"lon":-114.09667,"city":"Bigfork, Montana"},
+{"c":"NE7AL","f":444.325,"o":5.0,"t":"CC1","m":"DMR","g":"DN28xd","lat":48.14304,"lon":-114.06934,"city":"Bigfork, Montana"},
+{"c":"NE7AL","f":444.625,"o":5.0,"t":"114.8","m":"FM","g":"DN28xd","lat":48.1435,"lon":-114.06942,"city":"Bigfork, Montana"},
+{"c":"NE7AL","f":444.925,"o":5.0,"t":"123.0","m":"FM","g":"DN28xd","lat":48.1435,"lon":-114.06942,"city":"Bigfork, Montana"},
+{"c":"W7JFO","f":444.725,"o":5.0,"t":"CC6","m":"DMR","g":"DN28ku","lat":48.86453,"lon":-115.12516,"city":"Rexford, Montana"},
+{"c":"W7UFX","f":433.25,"o":0.0,"t":"123.0","m":"FM","g":"DN28xd","lat":48.12984,"lon":-114.01832,"city":"Bigfork, MT"},
+{"c":"W7YP","f":447.5,"o":-5.0,"t":"CC1","m":"DMR","g":"DN28wk","lat":48.443,"lon":-114.106,"city":"Columbia Falls, Montana"},
+{"c":"WR7DW","f":147.32,"o":0.0,"t":"100.0","m":"FM","g":"DN28lv","lat":48.88,"lon":-115.0535,"city":"Eureka-Rexford, MT USA"}
+]

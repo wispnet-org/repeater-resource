@@ -1,0 +1,21 @@
+[
+{"c":"AA5AF","f":443.3,"o":0.0,"t":"210.7","m":"FM","g":"EL19an","lat":29.56192,"lon":-97.95927,"city":"Seguin, Texas"},
+{"c":"K5SOI","f":442.05,"o":5.0,"t":"103.5","m":"FM","g":"EL19li","lat":29.34524,"lon":-97.07165,"city":"Sweet Home, TX Lavaca County"},
+{"c":"KE5LOT","f":147.05,"o":0.6,"t":"114.8","m":"FM","g":"EL19bx","lat":29.97397,"lon":-97.87994,"city":"Kyle, TX"},
+{"c":"N5CRP","f":442.25,"o":5.0,"t":"107.2","m":"FM","g":"EL19rb","lat":29.04703,"lon":-96.51472,"city":"CRHRC Corpus Christi, TX"},
+{"c":"N5FRT","f":147.38,"o":0.6,"t":"114.8","m":"FM","g":"EL19nv","lat":29.88173,"lon":-96.8819,"city":"La Grange, TX"},
+{"c":"N5FRT","f":441.55,"o":5.0,"t":"CC9","m":"DMR","g":"EL19nv","lat":29.88262,"lon":-96.88019,"city":"La Grange, TX"},
+{"c":"N5FRT","f":442.3,"o":5.0,"t":"114.8","m":"FM","g":"EL19nv","lat":29.88262,"lon":-96.88019,"city":"La Grange, TX"},
+{"c":"N5FRT FARTS","f":442.3,"o":5.0,"t":"114.8","m":"FM","g":"EL19mu","lat":29.84412,"lon":-96.92543,"city":"La Grange, Texas"},
+{"c":"N5TZV","f":147.24,"o":0.6,"t":"103.5","m":"FM","g":"EL19tc","lat":29.10591,"lon":-96.3971,"city":"Louise, TX"},
+{"c":"N5TZV","f":442.275,"o":0.6,"t":"CC7","m":"DMR","g":"EL19tc","lat":29.11137,"lon":-96.4033,"city":"Louise, Texas"},
+{"c":"N5ZUA","f":146.8,"o":-0.6,"t":"100.0","m":"FM","g":"EL19nv","lat":29.87778,"lon":-96.87676,"city":"La Grange, TX"},
+{"c":"N5ZUA","f":444.725,"o":5.0,"t":"141.3","m":"FM","g":"EL19nv","lat":29.87778,"lon":-96.87676,"city":"La Grange, TX"},
+{"c":"N5ZUA","f":444.95,"o":5.0,"t":"141.3","m":"FM","g":"EL19tu","lat":29.86472,"lon":-96.34434,"city":"Cat Spring, TX"},
+{"c":"W5LCR","f":145.43,"o":-0.6,"t":"127.3","m":"FM","g":"EL19wh","lat":29.31164,"lon":-96.10274,"city":"Wharton, TX"},
+{"c":"W5LCR","f":147.29,"o":0.6,"t":"127.3","m":"FM","g":"EL19tc","lat":29.11033,"lon":-96.404,"city":"Louise, TX"},
+{"c":"W5LCR","f":444.925,"o":5.0,"t":"127.3","m":"FM","g":"EL19tc","lat":29.11033,"lon":-96.404,"city":"Louise, TX"},
+{"c":"W5LOS","f":146.555,"o":0.0,"t":"136.5","m":"FM","g":"EL19eq","lat":29.6805,"lon":-97.6475,"city":"Luling, TX USA"},
+{"c":"W5LOS","f":440.725,"o":5.0,"t":"CC1","m":"DMR","g":"EL19eq","lat":29.6776,"lon":-97.6398,"city":"Luling, Texas"},
+{"c":"WR5AAA","f":146.88,"o":-0.6,"t":"203.5","m":"FM","g":"EL19tu","lat":29.86472,"lon":-96.34434,"city":"Cat Spring, TX"}
+]

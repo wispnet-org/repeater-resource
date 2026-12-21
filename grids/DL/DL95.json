@@ -1,0 +1,12 @@
+[
+{"c":"KQ1L","f":145.24,"o":-0.6,"t":"CC12","m":"DMR","g":"DL95ut","lat":25.79179,"lon":-100.25722,"city":"Sidney, ME"},
+{"c":"W1DLO","f":147.36,"o":0.6,"t":"77.0","m":"FM","g":"DL95tq","lat":25.70027,"lon":-100.37624,"city":"Levant, ME"},
+{"c":"W1EMA","f":147.165,"o":0.6,"t":"136.5","m":"FM","g":"DL95vr","lat":25.71006,"lon":-100.19961,"city":"Belfast, ME"},
+{"c":"W1LH","f":145.17,"o":-0.6,"t":"","m":"FM","g":"DL95vr","lat":25.73481,"lon":-100.22673,"city":"Calais, ME"},
+{"c":"W1LH","f":147.045,"o":0.6,"t":"CC1","m":"DMR","g":"DL95vr","lat":25.73481,"lon":-100.22673,"city":"Calais, ME"},
+{"c":"WA1REQ","f":147.42,"o":0.0,"t":"100.0","m":"FM","g":"DL95vr","lat":25.71104,"lon":-100.20332,"city":"Newport, ME"},
+{"c":"XE2KSL","f":147.36,"o":0.6,"t":"123","m":"FM","g":"DL95tp","lat":25.6655,"lon":-100.33957,"city":"Monterrey, NL Mexico"},
+{"c":"XE2N","f":147.51,"o":0.0,"t":"146.2","m":"FM","g":"DL95up","lat":25.64705,"lon":-100.28547,"city":"Monterrey, NL Mexico"},
+{"c":"XE2NL","f":147.51,"o":0.0,"t":"146.2","m":"FM","g":"DL95us","lat":25.77873,"lon":-100.26161,"city":"Monterrey, NL Mexico"},
+{"c":"XE2NL","f":438.225,"o":-5.0,"t":"CC1","m":"DMR","g":"DL95ur","lat":25.72142,"lon":-100.3149,"city":"Monterrey, Mexico, Nuevo Leon"}
+]

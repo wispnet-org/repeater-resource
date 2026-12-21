@@ -1,0 +1,17 @@
+[
+{"c":"AB5OR","f":444.25,"o":5.0,"t":"CC1","m":"DMR","g":"EM55vb","lat":35.07,"lon":-88.24,"city":"Counce, Tennessee"},
+{"c":"K4JTM","f":442.225,"o":5.0,"t":"100.0","m":"FM","g":"EM55ns","lat":35.76323,"lon":-88.84163,"city":"Jackson, Tn"},
+{"c":"KA4BNI","f":443.7125,"o":5.0,"t":"CC1","m":"DMR","g":"EM55op","lat":35.65763,"lon":-88.76181,"city":"Jackson, Tennessee"},
+{"c":"KA7UEC","f":443.625,"o":5.0,"t":"107.2","m":"FM","g":"EM55eb","lat":35.06276,"lon":-89.65995,"city":"Collierville, TN"},
+{"c":"KG5A","f":441.8875,"o":5.0,"t":"CC1","m":"DMR","g":"EM55hf","lat":35.24324,"lon":-89.34738,"city":"Bartlett, Tennessee"},
+{"c":"KG5A","f":441.9375,"o":5.0,"t":"CC1","m":"DMR","g":"EM55hf","lat":35.229,"lon":-89.375,"city":"Moscow, Tennessee"},
+{"c":"KG5A","f":444.175,"o":5.0,"t":"CC1","m":"DMR","g":"EM55dw","lat":35.94384,"lon":-89.7204,"city":"Blytheville, Arkansas"},
+{"c":"KO4MMQ","f":443.1,"o":5.0,"t":"107.2","m":"FM","g":"EM55db","lat":35.0523,"lon":-89.66745,"city":"Collierville"},
+{"c":"KO4MMQ","f":444.625,"o":0.0,"t":"107.2","m":"FM","g":"EM55db","lat":35.05224,"lon":-89.66742,"city":"Collierville, TN"},
+{"c":"NQ4U","f":145.44,"o":-0.6,"t":"CC1","m":"DMR","g":"EM55ot","lat":35.79957,"lon":-88.77124,"city":"Oakfield, Tennessee"},
+{"c":"NQ4U","f":442.8125,"o":5.0,"t":"CC1","m":"DMR","g":"EM55ot","lat":35.79959,"lon":-88.7712,"city":"Medina, Tennessee"},
+{"c":"W4EM","f":448.25,"o":5.0,"t":"CC4","m":"DMR","g":"EM55cd","lat":35.15353,"lon":-89.82019,"city":"Bartlett, Tennessee"},
+{"c":"W4LET","f":443.0125,"o":5.0,"t":"CC1","m":"DMR","g":"EM55cd","lat":35.14532,"lon":-89.81317,"city":"Memphis, Tennessee"},
+{"c":"W5CJ","f":146.625,"o":0.0,"t":"107.2","m":"FM","g":"EM55cc","lat":35.08472,"lon":-89.80836,"city":"Germantown, TN"},
+{"c":"WX4EMT","f":443.4,"o":5.0,"t":"CC1","m":"DMR","g":"EM55hf","lat":35.24411,"lon":-89.34743,"city":"Somerville, Tennessee"}
+]

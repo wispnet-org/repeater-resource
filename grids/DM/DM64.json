@@ -1,0 +1,12 @@
+[
+{"c":"AB1Q","f":442.625,"o":5.0,"t":"100.0","m":"FM","g":"DM64pv","lat":34.90878,"lon":-106.69329,"city":"Isleta Pueblo, NM USA 87022"},
+{"c":"K5FIQ","f":146.96,"o":-0.6,"t":"100.0","m":"FM","g":"DM64tq","lat":34.69011,"lon":-106.40807,"city":"Belen, NM"},
+{"c":"K5FSB","f":442.6,"o":5.0,"t":"100.0","m":"FM","g":"DM64ts","lat":34.75258,"lon":-106.39768,"city":"New Mexico"},
+{"c":"KB5VPZ","f":447.275,"o":-5.0,"t":"71.9","m":"FM","g":"DM64xu","lat":34.86471,"lon":-106.0494,"city":"McIntosh, New Mexico"},
+{"c":"KC5ORO","f":442.125,"o":5.0,"t":"100.0","m":"FM","g":"DM64nb","lat":34.06611,"lon":-106.90737,"city":"Socorro, NM"},
+{"c":"NM5ML","f":147.04,"o":0.6,"t":"100.0","m":"FM","g":"DM64bg","lat":34.283,"lon":-107.913,"city":"Datil, NM"},
+{"c":"NM5ML","f":147.24,"o":0.6,"t":"100.0","m":"FM","g":"DM64mb","lat":34.07241,"lon":-106.95943,"city":"Socorro, NM"},
+{"c":"W5AQA","f":444.5,"o":5.0,"t":"","m":"D-STAR","g":"DM64mb","lat":34.07147,"lon":-106.96349,"city":"Socorro, NM"},
+{"c":"W5URD","f":444.525,"o":5.0,"t":"","m":"D-STAR","g":"DM64tq","lat":34.70124,"lon":-106.40203,"city":"Belen, NM"},
+{"c":"WR7HLN","f":443.25,"o":5.0,"t":"CC1","m":"DMR","g":"DM64tq","lat":34.68887,"lon":-106.40942,"city":"Mountainair, New Mexico"}
+]

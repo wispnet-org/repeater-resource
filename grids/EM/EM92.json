@@ -1,0 +1,19 @@
+[
+{"c":"K4VYX","f":442.8125,"o":5.0,"t":"CC3","m":"DMR","g":"EM92kb","lat":32.08093,"lon":-81.09118,"city":"Savannah, Georgia"},
+{"c":"N1RCW","f":445.925,"o":-5.0,"t":"100.0","m":"FM","g":"EM92mg","lat":32.25597,"lon":-80.95804,"city":"Bluffton, SC"},
+{"c":"N4MSE","f":442.575,"o":5.0,"t":"CC1","m":"DMR","g":"EM92pe","lat":32.20338,"lon":-80.7355,"city":"Hilton Head Island, South Carolina"},
+{"c":"W4BFT","f":145.13,"o":-0.6,"t":"88.5","m":"FM","g":"EM92pk","lat":32.43158,"lon":-80.66983,"city":"Beaufort, SC"},
+{"c":"W4BFT","f":441.9875,"o":5.0,"t":"","m":"DMR","g":"EM92pk","lat":32.43158,"lon":-80.66983,"city":"Beaufort, SC"},
+{"c":"W4BFT","f":443.85,"o":5.0,"t":"123.0","m":"FM","g":"EM92pk","lat":32.43158,"lon":-80.66983,"city":"Beaufort, SC"},
+{"c":"W4HHI","f":442.675,"o":5.0,"t":"100.0","m":"FM","g":"EM92pf","lat":32.21232,"lon":-80.69688,"city":"Hilton Head Island, SC"},
+{"c":"W4LHS","f":146.97,"o":-0.6,"t":"123.0","m":"FM","g":"EM92kb","lat":32.0592,"lon":-81.16384,"city":"Savannah, Georgia"},
+{"c":"W4LHS","f":147.21,"o":0.6,"t":"210.7","m":"FM","g":"EM92kc","lat":32.08917,"lon":-81.09861,"city":"Savannah, Georgia"},
+{"c":"W4LHS","f":147.33,"o":0.6,"t":"203.5","m":"FM","g":"EM92lb","lat":32.04694,"lon":-81.07806,"city":"Savannah, Georgia"},
+{"c":"W4LHS","f":442.7,"o":5.0,"t":"123.0","m":"FM","g":"EM92ib","lat":32.05889,"lon":-81.29833,"city":"Savannah, Georgia"},
+{"c":"W5BFT","f":146.655,"o":-0.6,"t":"","m":"FM","g":"EM92pj","lat":32.40178,"lon":-80.686,"city":"Beaufort, SC"},
+{"c":"WA4SJS","f":146.91,"o":-0.6,"t":"156.7","m":"FM","g":"EM92pv","lat":32.90214,"lon":-80.66727,"city":"Walterboro, SC"},
+{"c":"WR4SC","f":146.715,"o":-0.6,"t":"123.0","m":"FM","g":"EM92pr","lat":32.70931,"lon":-80.67467,"city":"Whitehall, SC"},
+{"c":"WR4SC","f":147.105,"o":0.6,"t":"123.0","m":"FM","g":"EM92xt","lat":32.80113,"lon":-80.02853,"city":"Charleston, SC"},
+{"c":"WR4SC","f":441.575,"o":5.0,"t":"123.0","m":"FM","g":"EM92xt","lat":32.80113,"lon":-80.02853,"city":"Charleston, SC"},
+{"c":"WR4SC","f":441.675,"o":5.0,"t":"123.0","m":"FM","g":"EM92pr","lat":32.70989,"lon":-80.68222,"city":"White Hall, SC"}
+]

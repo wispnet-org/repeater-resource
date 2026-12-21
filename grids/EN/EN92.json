@@ -1,0 +1,19 @@
+[
+{"c":"VA3BMI","f":442.1375,"o":5.0,"t":"CC0","m":"DMR","g":"EN92ah","lat":42.30742,"lon":-81.92322,"city":"Raglan, Canada, Ontario"},
+{"c":"VA3JCD","f":442.145,"o":5.0,"t":"CC1","m":"DMR","g":"EN92rt","lat":42.8027,"lon":-80.512,"city":"Brantford, Canada, Ontario"},
+{"c":"VE3FLK","f":445.575,"o":0.0,"t":"114.8","m":"FM","g":"EN92jx","lat":42.9805,"lon":-81.19102,"city":"London On Canada"},
+{"c":"VE3FLK","f":446.575,"o":0.0,"t":"114.8","m":"FM","g":"EN92jx","lat":42.98009,"lon":-81.1948,"city":"London Canada"},
+{"c":"VE3FLK","f":448.9,"o":0.0,"t":"114.8","m":"FM","g":"EN92jx","lat":42.97956,"lon":-81.19467,"city":"London On Canada"},
+{"c":"VE3FLK","f":449.9,"o":0.0,"t":"114.8","m":"FM","g":"EN92jx","lat":42.98009,"lon":-81.1948,"city":"London Canada"},
+{"c":"VE3GYQ","f":145.35,"o":-0.6,"t":"114.8","m":"FM","g":"EN92jx","lat":42.98522,"lon":-81.24294,"city":"London ON"},
+{"c":"VE3HNR","f":147.075,"o":0.6,"t":"131.8","m":"FM","g":"EN92uv","lat":42.88933,"lon":-80.26367,"city":"Simcoe (Norfolk County), ON Canada"},
+{"c":"VE3MGQ","f":446.4,"o":0.0,"t":"0","m":"FM","g":"EN92iw","lat":42.9563,"lon":-81.2632,"city":"London ON Echolink 3483, ON Canada"},
+{"c":"VE3MMX","f":443.6625,"o":5.0,"t":"CC1","m":"DMR","g":"EN92hr","lat":42.73899,"lon":-81.348,"city":"Shedden, Canada, Ontario"},
+{"c":"VE3PPO","f":444.575,"o":5.0,"t":"CC1","m":"DMR","g":"EN92pu","lat":42.8596,"lon":-80.72617,"city":"Tillsonburg, Canada, Ontario"},
+{"c":"VE3RGM","f":444.6125,"o":5.0,"t":"CC7","m":"DMR","g":"EN92jx","lat":42.98451,"lon":-81.19533,"city":"London, Canada, Ontario"},
+{"c":"VE3STR","f":443.825,"o":5.0,"t":"CC1","m":"DMR","g":"EN92ks","lat":42.7664,"lon":-81.1652,"city":"St Thomas, Canada, Ontario"},
+{"c":"VE3SUE","f":444.4,"o":5.0,"t":"114.8","m":"FM","g":"EN92jx","lat":42.98419,"lon":-81.24422,"city":"London ON"},
+{"c":"VE3TTT","f":147.18,"o":0.6,"t":"114.8","m":"FM","g":"EN92jx","lat":42.98421,"lon":-81.24424,"city":"London, ON Canada"},
+{"c":"VE3TTT","f":434.45,"o":5.0,"t":"CC1","m":"DMR","g":"EN92jx","lat":42.9841,"lon":-81.2443,"city":"London, Canada, Ontario"},
+{"c":"VE3XXL","f":145.23,"o":-0.6,"t":"131.8","m":"FM","g":"EN92ns","lat":42.76252,"lon":-80.84341,"city":"Richmond, S-W Ontario.Canada"}
+]

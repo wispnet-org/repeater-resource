@@ -1,0 +1,22 @@
+[
+{"c":"K6FHL","f":146.7,"o":-0.6,"t":"110.9","m":"FM","g":"CN90ja","lat":40.006,"lon":-121.24913,"city":"Belden, California"},
+{"c":"K6LNK","f":440.75,"o":5.0,"t":"156.7","m":"FM","g":"CN90cw","lat":40.9271,"lon":-121.82693,"city":"Burney, CA"},
+{"c":"K6LRC","f":444.975,"o":5.0,"t":"91.5","m":"FM","g":"CN90qj","lat":40.41628,"lon":-120.65301,"city":"Susanville, California"},
+{"c":"K6PDS","f":146.76,"o":-0.6,"t":"107.2","m":"FM","g":"CN90bl","lat":40.49238,"lon":-121.88916,"city":"Shingletown, California"},
+{"c":"K6PLU","f":145.37,"o":-0.6,"t":"123.0","m":"FM","g":"CN90jh","lat":40.30627,"lon":-121.23191,"city":"Chester, California"},
+{"c":"K6SIS","f":146.82,"o":-0.6,"t":"100.0","m":"FM","g":"CN90ic","lat":40.09278,"lon":-121.29317,"city":"Shasta City, CA"},
+{"c":"KE6CHO","f":444.65,"o":5.0,"t":"94.8","m":"FM","g":"CN90bv","lat":40.90599,"lon":-121.83361,"city":"Burney, CA"},
+{"c":"KE6NDG","f":444.575,"o":5.0,"t":"CC1","m":"DMR","g":"CN90qj","lat":40.41628,"lon":-120.65301,"city":"Susanville, California"},
+{"c":"KE6NDG","f":444.775,"o":5.0,"t":"CC1","m":"DMR","g":"CN90pk","lat":40.4239,"lon":-120.68752,"city":"Susanville, California"},
+{"c":"KE6NDG","f":444.875,"o":5.0,"t":"CC1","m":"DMR","g":"CN90qj","lat":40.41628,"lon":-120.65301,"city":"Susanville, California"},
+{"c":"KF6CCP","f":444.5,"o":5.0,"t":"103.5","m":"FM","g":"CN90jh","lat":40.30627,"lon":-121.23191,"city":"Chester, California"},
+{"c":"N6TZG","f":440.975,"o":5.0,"t":"100.0","m":"FM","g":"CN90ei","lat":40.35925,"lon":-121.59408,"city":"Mineral, California"},
+{"c":"NA0SA","f":444.575,"o":5.0,"t":"100.0","m":"FM","g":"CN90ev","lat":40.88238,"lon":-121.66082,"city":"Burney, California"},
+{"c":"W6POC","f":145.35,"o":-0.6,"t":"107.2","m":"FM","g":"CN90ev","lat":40.88238,"lon":-121.66082,"city":"Burney, California"},
+{"c":"W6POC","f":440.075,"o":5.0,"t":"","m":"YSF","g":"CN90bv","lat":40.90599,"lon":-121.83361,"city":"Burney, CA"},
+{"c":"W6QWN","f":145.35,"o":-0.6,"t":"107.2","m":"FM","g":"CN90ev","lat":40.88238,"lon":-121.66082,"city":"Burney, California"},
+{"c":"W7OWC","f":927.1375,"o":-25.0,"t":"114.8","m":"FM","g":"CN90nb","lat":40.07545,"lon":-120.83968,"city":"Taylorsville, California"},
+{"c":"WO6P","f":147.03,"o":0.6,"t":"88.5","m":"FM","g":"CN90bl","lat":40.49238,"lon":-121.88916,"city":"Shingletown, California"},
+{"c":"WO6P","f":147.165,"o":0.6,"t":"88.5","m":"FM","g":"CN90bl","lat":40.49255,"lon":-121.889,"city":"Shingletown, CA"},
+{"c":"WO6P","f":440.225,"o":5.0,"t":"100.0","m":"FM","g":"CN90bl","lat":40.49238,"lon":-121.88916,"city":"Shingletown, California"}
+]

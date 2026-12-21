@@ -1,0 +1,15 @@
+[
+{"c":"K9EPD","f":442.1875,"o":5.0,"t":"CC1","m":"DMR","g":"EM68da","lat":38.03061,"lon":-87.67051,"city":"Evansville, Indiana"},
+{"c":"K9GPV","f":447.525,"o":0.0,"t":"167.9","m":"FM","g":"EM68gb","lat":38.08133,"lon":-87.4962,"city":"Evansville, IN USA"},
+{"c":"KB9OHY","f":147.045,"o":0.6,"t":"103.5","m":"FM","g":"EM68so","lat":38.61436,"lon":-86.44176,"city":"Orleans, Indiana"},
+{"c":"KC9CW","f":443.5,"o":5.0,"t":"77.0","m":"FM","g":"EM68is","lat":38.7742,"lon":-87.3078,"city":"Bicknell, IN USA"},
+{"c":"KG4FEJ","f":442.075,"o":5.0,"t":"CC10","m":"DMR","g":"EM68sx","lat":38.99032,"lon":-86.4436,"city":"Bowling Green, Kentucky"},
+{"c":"N9IBQ","f":443.125,"o":5.0,"t":"CC1","m":"DMR","g":"EM68il","lat":38.48067,"lon":-87.26031,"city":"Petersburg, Indiana"},
+{"c":"N9UMJ","f":147.345,"o":-0.6,"t":"CC1","m":"DMR","g":"EM68sr","lat":38.73283,"lon":-86.4736,"city":"Mitchell, Indiana"},
+{"c":"N9UMJ","f":442.25,"o":5.0,"t":"136.5","m":"FM","g":"EM68qr","lat":38.74555,"lon":-86.65415,"city":"Williams, IN USA"},
+{"c":"NA9VY","f":441.7375,"o":5.0,"t":"CC1","m":"DMR","g":"EM68wx","lat":38.9948,"lon":-86.1213,"city":"Freetown, Indiana"},
+{"c":"W9OG","f":145.25,"o":-0.6,"t":"","m":"YSF","g":"EM68fa","lat":38.01023,"lon":-87.57751,"city":"Evansville, IN"},
+{"c":"W9QYQ","f":145.31,"o":-0.6,"t":"107.2","m":"FM","g":"EM68su","lat":38.86116,"lon":-86.48721,"city":"Bedford, IN"},
+{"c":"W9QYQ","f":146.73,"o":-0.6,"t":"107.2","m":"FM","g":"EM68rs","lat":38.75783,"lon":-86.51333,"city":"Mitchell, IN"},
+{"c":"W9QYQ","f":444.05,"o":5.0,"t":"CC1","m":"DMR","g":"EM68rs","lat":38.7635,"lon":-86.5213,"city":"Bedford, Indiana"}
+]

@@ -1,0 +1,11 @@
+[
+{"c":"N8JNA","f":147.12,"o":0.6,"t":"151.4","m":"FM","g":"EN75pa","lat":45.02751,"lon":-84.67475,"city":"Gaylord, MI"},
+{"c":"W8AGB","f":145.11,"o":-0.6,"t":"103.5","m":"FM","g":"EN75ps","lat":45.77303,"lon":-84.72965,"city":"Mackinaw, Michigan"},
+{"c":"W8CCE","f":444.375,"o":5.0,"t":"CC1","m":"DMR","g":"EN75nh","lat":45.3246,"lon":-84.8821,"city":"Mackinaw City, Michigan"},
+{"c":"W8IRA","f":145.29,"o":-0.6,"t":"103.5","m":"FM","g":"EN75qd","lat":45.14279,"lon":-84.66031,"city":"Vanderbilt, MI"},
+{"c":"W8NSA","f":442.675,"o":5.0,"t":"123.0","m":"FM","g":"EN75nh","lat":45.325,"lon":-84.87874,"city":"Petoskey, Michigan"},
+{"c":"W8QPO","f":146.92,"o":-0.6,"t":"114.8","m":"FM","g":"EN75ca","lat":45.02288,"lon":-85.76012,"city":"Leland, MI"},
+{"c":"W8QPO","f":442.15,"o":5.0,"t":"114.8","m":"YSF/FM","g":"EN75mi","lat":45.37334,"lon":-84.95533,"city":"Petoskey, MI"},
+{"c":"W8RPM","f":442.8,"o":5.0,"t":"107.2","m":"FM","g":"EN75qk","lat":45.4275,"lon":-84.6265,"city":"Indian River, MI"},
+{"c":"W8VPC","f":443.225,"o":5.0,"t":"CC1","m":"DMR","g":"EN75ix","lat":45.97197,"lon":-85.26479,"city":"Central Lake, Michigan"}
+]

@@ -1,0 +1,16 @@
+[
+{"c":"K0QBI","f":146.46,"o":0.0,"t":"0.00","m":"FM","g":"EN23ep","lat":43.6486,"lon":-95.5854,"city":"Worthington, MN USA"},
+{"c":"K0QBI","f":146.67,"o":-0.6,"t":"141.3","m":"FM","g":"EN23dm","lat":43.54,"lon":-95.75,"city":"Worthington, MN"},
+{"c":"K0SXR","f":146.64,"o":-0.6,"t":"0.0","m":"FM","g":"EN23sp","lat":43.66,"lon":-94.47,"city":"Fairmont, MN"},
+{"c":"K6ZC","f":443.925,"o":5.0,"t":"0.0","m":"FM","g":"EN23sp","lat":43.63,"lon":-94.46,"city":"Fairmont, MN"},
+{"c":"KG0CK","f":146.82,"o":-0.6,"t":"CC1","m":"DMR","g":"EN23kd","lat":43.13827,"lon":-95.14414,"city":"Spencer, Iowa"},
+{"c":"KG0CK","f":444.7,"o":5.0,"t":"CC1","m":"DMR","g":"EN23kd","lat":43.14507,"lon":-95.14432,"city":"Spencer, Iowa"},
+{"c":"N0PBA","f":444.35,"o":5.0,"t":"136.5","m":"FM","g":"EN23sp","lat":43.64,"lon":-94.48,"city":"Fairmont, MN"},
+{"c":"W0DRK","f":146.79,"o":-0.6,"t":"0.0","m":"FM","g":"EN23dx","lat":43.98,"lon":-95.73,"city":"Slayton, MN"},
+{"c":"W0DRK","f":147.255,"o":0.6,"t":"141.3","m":"FM","g":"EN23ku","lat":43.85,"lon":-95.13,"city":"Windom, MN"},
+{"c":"W0DRK","f":147.36,"o":0.6,"t":"141.3","m":"FM","g":"EN23ev","lat":43.88,"lon":-95.61,"city":"Fulda, MN"},
+{"c":"W0DRK","f":444.25,"o":5.0,"t":"141.3","m":"FM","g":"EN23ku","lat":43.85,"lon":-95.12,"city":"Windom, MN"},
+{"c":"W0DRK","f":444.85,"o":5.0,"t":"141.3","m":"FM","g":"EN23dm","lat":43.54,"lon":-95.75,"city":"Worthington, MN"},
+{"c":"W0VHQ","f":145.31,"o":-0.6,"t":"110.9","m":"YSF/FM","g":"EN23ee","lat":43.18163,"lon":-95.65587,"city":"Sheldon, Iowa"},
+{"c":"W0VHQ","f":443.9,"o":5.0,"t":"","m":"FM","g":"EN23ee","lat":43.18163,"lon":-95.65587,"city":"Sanborn, Iowa"}
+]

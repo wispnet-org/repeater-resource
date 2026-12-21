@@ -1,0 +1,20 @@
+[
+{"c":"K3NQT","f":53.15,"o":-1.0,"t":"123.0","m":"FM","g":"FM09ru","lat":39.84036,"lon":-78.54613,"city":"Chaneysville, PA"},
+{"c":"K3NQT","f":146.79,"o":-0.6,"t":"123.0","m":"FM","g":"FM09ru","lat":39.84036,"lon":-78.54613,"city":"Chaneysville, PA"},
+{"c":"K3SMT","f":443.725,"o":5.0,"t":"127.3","m":"FM","g":"FM09js","lat":39.78644,"lon":-79.17585,"city":"Savage, PA"},
+{"c":"K8BAR","f":444.5,"o":5.0,"t":"100.0","m":"FM","g":"FM09dl","lat":39.47839,"lon":-79.66987,"city":"Kingwood WV"},
+{"c":"K8GP/R","f":224.34,"o":-1.6,"t":"77.0","m":"FM","g":"FM09td","lat":39.13705,"lon":-78.3689,"city":"Winchester, VA"},
+{"c":"KB3CXQ","f":146.41,"o":0.0,"t":"103.5","m":"FM","g":"FM09fg","lat":39.28932,"lon":-79.57071,"city":"Aurora, WV USA"},
+{"c":"KC4RCR","f":444.3,"o":5.0,"t":"141.3","m":"FM","g":"FM09xe","lat":39.17319,"lon":-78.02063,"city":"Clarke County, VA, USA"},
+{"c":"KD2QAR","f":443.0,"o":5.0,"t":"123","m":"FM","g":"FM09il","lat":39.46848,"lon":-79.29017,"city":"Swanton, MD"},
+{"c":"KD8AZC","f":447.875,"o":-5.0,"t":"CC1","m":"DMR","g":"FM09me","lat":39.1698,"lon":-78.97939,"city":"Old Fields, West Virginia"},
+{"c":"KK3L","f":147.24,"o":0.6,"t":"123.0","m":"FM","g":"FM09op","lat":39.63146,"lon":-78.79152,"city":"Cumberland MD"},
+{"c":"KQ3M","f":145.27,"o":-0.6,"t":"123.0","m":"FM","g":"FM09mu","lat":39.83457,"lon":-78.95782,"city":"Hays Mill PA"},
+{"c":"KX8T","f":442.35,"o":5.0,"t":"CC1","m":"DMR","g":"FM09aa","lat":39.02266,"lon":-79.9322,"city":"Belington, West Virginia"},
+{"c":"KX8T","f":444.35,"o":5.0,"t":"CC1","m":"DMR","g":"FM09aa","lat":39.0228,"lon":-79.9319,"city":"Belington, West Virginia"},
+{"c":"N8RAT/R","f":224.74,"o":-1.6,"t":"131.8","m":"FM","g":"FM09xk","lat":39.45126,"lon":-78.06765,"city":"Martinsburg, WV"},
+{"c":"W3DCW","f":441.5,"o":5.0,"t":"123.0","m":"YSF/FM","g":"FM09mu","lat":39.85091,"lon":-78.97308,"city":"Hays Mill, PA"},
+{"c":"W3KKC","f":146.76,"o":-0.6,"t":"123.0","m":"FM","g":"FM09js","lat":39.78712,"lon":-79.18096,"city":"Mount Davis PA"},
+{"c":"W4RKC","f":146.82,"o":-0.6,"t":"146.2","m":"FM","g":"FM09vd","lat":39.14571,"lon":-78.17964,"city":"Winchester, VA"},
+{"c":"W8CUL","f":440.6375,"o":5.0,"t":"CC1","m":"DMR","g":"FM09ap","lat":39.64611,"lon":-79.97329,"city":"Morgantown, West Virginia"}
+]

@@ -1,0 +1,21 @@
+[
+{"c":"AI4LL","f":446.95,"o":0.0,"t":"100","m":"FM","g":"EM97vf","lat":37.23,"lon":-80.244,"city":"CALLAWAY, VA USA"},
+{"c":"KB8PCW","f":146.85,"o":0.6,"t":"100.0","m":"FM","g":"EM97ap","lat":37.64064,"lon":-81.99329,"city":"LOGAN WV"},
+{"c":"KC8AFH","f":145.17,"o":-0.6,"t":"100.0","m":"FM","g":"EM97gs","lat":37.787,"lon":-81.4911,"city":"Beckley"},
+{"c":"KC8PRG","f":443.9,"o":5.0,"t":"100.0","m":"FM","g":"EM97mn","lat":37.56884,"lon":-80.94988,"city":"Pipestem/WestVirginia"},
+{"c":"KD4BNQ","f":441.8,"o":5.0,"t":"CC1","m":"DMR","g":"EM97ri","lat":37.34999,"lon":-80.5372,"city":"Mountain Lake, Virginia"},
+{"c":"KD4EG","f":440.7,"o":5.0,"t":"CC1","m":"DMR","g":"EM97xf","lat":37.23235,"lon":-80.04593,"city":"Roanoke Co., Virginia"},
+{"c":"KS4BO","f":443.675,"o":5.0,"t":"110.9","m":"FM","g":"EM97we","lat":37.18717,"lon":-80.15917,"city":"Roanoke, VA USA"},
+{"c":"N4MGQ","f":145.39,"o":-0.6,"t":"107.2","m":"FM","g":"EM97we","lat":37.19904,"lon":-80.14976,"city":"Roanoke Virginia"},
+{"c":"W4KZK","f":443.75,"o":5.0,"t":"77.0","m":"FM","g":"EM97xe","lat":37.1714,"lon":-80.08169,"city":"Hemp Patch Mountain"},
+{"c":"W8LG","f":443.225,"o":5.0,"t":"CC1","m":"DMR","g":"EM97gs","lat":37.78763,"lon":-81.491,"city":"Bolt, West Virginia"},
+{"c":"W8MOP","f":444.45,"o":5.0,"t":"CC1","m":"DMR","g":"EM97jf","lat":37.22282,"lon":-81.24838,"city":"Bluefield, Virginia"},
+{"c":"W8VT","f":443.8,"o":5.0,"t":"141.3","m":"FM","g":"EM97kx","lat":37.99076,"lon":-81.13462,"city":"Oak Hill WV"},
+{"c":"W9XAM","f":441.875,"o":5.0,"t":"CC1","m":"DMR","g":"EM97kv","lat":37.90245,"lon":-81.13009,"city":"Sbr, West Virginia"},
+{"c":"WB4EOT","f":444.755,"o":5.0,"t":"107.2","m":"FM","g":"EM97xf","lat":37.21496,"lon":-80.00115,"city":"ROANOKE, VA"},
+{"c":"WB8BON","f":443.65,"o":5.0,"t":"107.2","m":"FM","g":"EM97wh","lat":37.30831,"lon":-80.16072,"city":"Roanoke, VA"},
+{"c":"WV8BSA","f":444.025,"o":5.0,"t":"123.0","m":"FM","g":"EM97kv","lat":37.91644,"lon":-81.1244,"city":"Mt Hope, WV"},
+{"c":"WV8CH","f":442.875,"o":5.0,"t":"CC1","m":"DMR","g":"EM97jt","lat":37.8228,"lon":-81.18484,"city":"Alderson, West Virginia"},
+{"c":"WV8CH","f":443.875,"o":5.0,"t":"CC1","m":"DMR","g":"EM97gs","lat":37.78265,"lon":-81.44165,"city":"Mossy, West Virginia"},
+{"c":"WV8CH","f":444.15,"o":5.0,"t":"CC1","m":"DMR","g":"EM97kq","lat":37.7,"lon":-81.1,"city":"Beaver, West Virginia"}
+]

@@ -1,0 +1,17 @@
+[
+{"c":"VA3HD","f":444.725,"o":5.0,"t":"162.2","m":"FM","g":"FN14lk","lat":44.45728,"lon":-77.04633,"city":"Tamworth, Ontario"},
+{"c":"VA3JWO","f":145.37,"o":-0.6,"t":"118.8","m":"FM","g":"FN14ka","lat":44.03038,"lon":-77.11408,"city":"Bloomfield, ON"},
+{"c":"VA3JWO","f":442.3,"o":5.0,"t":"118.8","m":"FM","g":"FN14gk","lat":44.42052,"lon":-77.4817,"city":"Barrie, Ontario"},
+{"c":"VA3JWO","f":446.125,"o":0.0,"t":"118.8","m":"FM","g":"FN14gk","lat":44.42052,"lon":-77.4817,"city":"Madoc, Ontario"},
+{"c":"VA3PTP","f":146.865,"o":-0.6,"t":"CC1","m":"DMR","g":"FN14gm","lat":44.50495,"lon":-77.47281,"city":"Madoc, Canada, Ontario"},
+{"c":"VE3APL","f":147.39,"o":0.6,"t":"162.2","m":"FM","g":"FN14as","lat":44.77112,"lon":-77.99294,"city":"Apsley, ON"},
+{"c":"VE3DRE","f":145.45,"o":-0.6,"t":"","m":"YSF/FM","g":"FN14kp","lat":44.65602,"lon":-77.121,"city":"Kaldar, Ontario, Canada"},
+{"c":"VE3EBC","f":443.95,"o":5.0,"t":"100.0","m":"FM","g":"FN14ab","lat":44.06449,"lon":-77.96671,"city":"Vernonville, Ontario, Canada"},
+{"c":"VE3IEV","f":444.45,"o":5.0,"t":"100","m":"FM","g":"FN14vu","lat":44.84125,"lon":-76.2405,"city":"Perth, ON Canada"},
+{"c":"VE3KBR","f":146.94,"o":-0.6,"t":"151.4","m":"FM","g":"FN14sh","lat":44.29278,"lon":-76.47944,"city":"Kingston, ON Canada"},
+{"c":"VE3KFR","f":145.33,"o":-0.6,"t":"162.2","m":"FM","g":"FN14ch","lat":44.30982,"lon":-77.80636,"city":"Campbellford, Ontario"},
+{"c":"VE3QAR","f":146.985,"o":-0.6,"t":"118.8","m":"FM","g":"FN14he","lat":44.17347,"lon":-77.37486,"city":"Belleville, Ontario"},
+{"c":"VE3RTY","f":443.375,"o":5.0,"t":"162.2","m":"FM","g":"FN14bb","lat":44.04583,"lon":-77.86775,"city":"Colborne, Ontario"},
+{"c":"VE3TET","f":442.975,"o":5.0,"t":"CC1","m":"DMR","g":"FN14ch","lat":44.3101,"lon":-77.80571,"city":"Campbellford, Canada, Ontario"},
+{"c":"VE3THI","f":443.5,"o":5.0,"t":"CC1","m":"DMR","g":"FN14rf","lat":44.2325,"lon":-76.5118,"city":"Kingston, Canada, Ontario"}
+]

@@ -1,0 +1,20 @@
+[
+{"c":"K7ACA","f":145.33,"o":-0.6,"t":"123.0","m":"FM","g":"DN32eh","lat":42.3264,"lon":-113.6553,"city":"Mt Harrison, ID"},
+{"c":"K7RCN","f":447.25,"o":-5.0,"t":"77.0","m":"FM","g":"DN32uc","lat":42.085,"lon":-112.3217,"city":"Malad, ID"},
+{"c":"K7RCN","f":448.95,"o":-5.0,"t":"77.0","m":"FM","g":"DN32uc","lat":42.085,"lon":-112.3217,"city":"Malad ID, ID"},
+{"c":"KC7SNN","f":147.0,"o":-0.6,"t":"100.0","m":"FM","g":"DN32eh","lat":42.3258,"lon":-113.6564,"city":"Burley, ID"},
+{"c":"KD5IDE","f":448.95,"o":-5.0,"t":"77.0","m":"FM","g":"DN32uc","lat":42.085,"lon":-112.3217,"city":"Malad ID, ID"},
+{"c":"KF7FY","f":447.0,"o":0.0,"t":"123.0","m":"FM","g":"DN32su","lat":42.8595,"lon":-112.45341,"city":"Pocatello, ID USA"},
+{"c":"KI7WQR","f":447.9875,"o":-5.0,"t":"CC1","m":"DMR","g":"DN32ve","lat":42.18919,"lon":-112.24752,"city":"Malad City, Idaho"},
+{"c":"N7PI","f":146.62,"o":-0.6,"t":"","m":"FM","g":"DN32st","lat":42.80765,"lon":-112.48789,"city":"Pocatello, ID"},
+{"c":"N7PI","f":147.06,"o":0.6,"t":"100.0","m":"FM","g":"DN32ru","lat":42.86087,"lon":-112.51648,"city":"Pocatello, Idaho"},
+{"c":"N7PI","f":147.36,"o":0.6,"t":"","m":"FM","g":"DN32st","lat":42.80749,"lon":-112.48764,"city":"Pocatello, Idaho"},
+{"c":"N7PI","f":447.1,"o":-5.0,"t":"","m":"FM","g":"DN32st","lat":42.80765,"lon":-112.48789,"city":"Pocatello, ID"},
+{"c":"N7PI","f":448.1,"o":-5.0,"t":"","m":"FM","g":"DN32tq","lat":42.67797,"lon":-112.34553,"city":"Pocatello, ID"},
+{"c":"N7PI","f":449.1,"o":-5.0,"t":"","m":"FM","g":"DN32st","lat":42.80749,"lon":-112.48764,"city":"Pocatello, ID"},
+{"c":"WA7FDR","f":145.27,"o":-0.6,"t":"100.0","m":"FM","g":"DN32eh","lat":42.3283,"lon":-113.6567,"city":"Burley, ID"},
+{"c":"WA7FDR","f":147.55,"o":0.0,"t":"","m":"FM","g":"DN32se","lat":42.185,"lon":-112.455,"city":"Malad, UT"},
+{"c":"WA7FDR","f":447.225,"o":-5.0,"t":"100.0","m":"FM","g":"DN32se","lat":42.185,"lon":-112.455,"city":"Malad, UT"},
+{"c":"WA7UHW","f":449.2,"o":-5.0,"t":"","m":"FM","g":"DN32eh","lat":42.3256,"lon":-113.6575,"city":"Burley, ID"},
+{"c":"WA7VHF","f":447.225,"o":-5.0,"t":"100.0","m":"FM","g":"DN32se","lat":42.185,"lon":-112.455,"city":"Malad, UT"}
+]

@@ -1,0 +1,15 @@
+[
+{"c":"K2CC","f":146.895,"o":-0.6,"t":"151.4","m":"FM","g":"FN24mp","lat":44.6614,"lon":-74.9974,"city":"Potsdam, NY USA"},
+{"c":"K2WW","f":147.075,"o":0.6,"t":"CC1","m":"DMR","g":"FN24op","lat":44.62868,"lon":-74.81383,"city":"Parishville, New York"},
+{"c":"K2WW","f":444.75,"o":5.0,"t":"CC1","m":"DMR","g":"FN24nf","lat":44.22197,"lon":-74.83503,"city":"Cranberry Lake, New York"},
+{"c":"VA3BDR","f":442.1,"o":5.0,"t":"CC1","m":"DMR","g":"FN24do","lat":44.5895,"lon":-75.6843,"city":"Brockville, Canada, Ontario"},
+{"c":"VA3KPP","f":145.29,"o":-0.6,"t":"100.0","m":"FM","g":"FN24iu","lat":44.85057,"lon":-75.32439,"city":"Iroquois ON"},
+{"c":"VE3IRO","f":145.29,"o":-0.6,"t":"100","m":"FM","g":"FN24iu","lat":44.8487,"lon":-75.3162,"city":"Iroquois, ON Canada"},
+{"c":"W2FCP","f":442.6,"o":5.0,"t":"110.9","m":"FM","g":"FN24nr","lat":44.71603,"lon":-74.90533,"city":"Potsdam"},
+{"c":"W2FCP","f":442.7,"o":5.0,"t":"110.9","m":"FM","g":"FN24nr","lat":44.71567,"lon":-74.90516,"city":"West Stockholm, NY"},
+{"c":"W2SLK","f":446.6,"o":-5.0,"t":"CC8","m":"DMR","g":"FN24wh","lat":44.32798,"lon":-74.14005,"city":"Saranac Lake, New York"},
+{"c":"W2SLV","f":442.3,"o":5.0,"t":"CC1","m":"DMR","g":"FN24op","lat":44.62868,"lon":-74.81383,"city":"Parishville, New York"},
+{"c":"W2SLV","f":442.85,"o":5.0,"t":"CC1","m":"DMR","g":"FN24gq","lat":44.69429,"lon":-75.48637,"city":"Ogdensburg, New York"},
+{"c":"W2TUP","f":446.025,"o":-5.0,"t":"CC1","m":"DMR","g":"FN24sf","lat":44.22395,"lon":-74.46406,"city":"Tupper Lake, New York"},
+{"c":"WA2QDP","f":146.41,"o":0.0,"t":"123.0","m":"FM","g":"FN24ah","lat":44.3113,"lon":-75.9754,"city":"Wellesley Island, NY USA"}
+]

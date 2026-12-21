@@ -1,0 +1,15 @@
+[
+{"c":"VE1CFR","f":146.85,"o":-0.6,"t":"0","m":"FM","g":"FN86cj","lat":46.40938,"lon":-63.78829,"city":"Summerside, PE Canada"},
+{"c":"VE1CFR","f":147.315,"o":0.6,"t":"","m":"YSF","g":"FN86cj","lat":46.39904,"lon":-63.79486,"city":"Summerside"},
+{"c":"VE1CFR","f":444.5,"o":5.0,"t":"","m":"FM","g":"FN86cj","lat":46.39904,"lon":-63.79486,"city":"Summerside"},
+{"c":"VE1CRA","f":146.67,"o":-0.6,"t":"100.0","m":"FM","g":"FN86hf","lat":46.21245,"lon":-63.34115,"city":"Charlottetown, PE Canada"},
+{"c":"VE1CRA","f":146.715,"o":-0.6,"t":"","m":"D-STAR","g":"FN86hf","lat":46.21108,"lon":-63.34185,"city":"Churchill"},
+{"c":"VE1CRA","f":443.3,"o":5.0,"t":"CC1","m":"DMR","g":"FN86kg","lat":46.26658,"lon":-63.11954,"city":"Charlottetown, Canada, Prince Edward Island"},
+{"c":"VY2CBC","f":447.75,"o":-5.0,"t":"100.0","m":"FM","g":"FN86hf","lat":46.2112,"lon":-63.33892,"city":"Churchill"},
+{"c":"VY2CRS","f":147.39,"o":0.6,"t":"100.0","m":"FM","g":"FN86jh","lat":46.29405,"lon":-63.17207,"city":"Charlottetown (Winsloe)"},
+{"c":"VY2DSR","f":441.85,"o":5.0,"t":"","m":"D-STAR","g":"FN86gi","lat":46.3711,"lon":-63.43643,"city":"Hazel Grove"},
+{"c":"VY2EKR","f":147.165,"o":0.6,"t":"100.0","m":"FM","g":"FN86qe","lat":46.17089,"lon":-62.65383,"city":"Montague"},
+{"c":"VY2PEI","f":145.15,"o":-0.6,"t":"100.0","m":"FM","g":"FN86hl","lat":46.49125,"lon":-63.3785,"city":"Cavendish (Mayfield)"},
+{"c":"VY2TPH","f":146.94,"o":-0.6,"t":"100.0","m":"FM","g":"FN86gi","lat":46.3711,"lon":-63.43643,"city":"Hazel Grove"},
+{"c":"VY2XU","f":147.57,"o":0.0,"t":"67.0","m":"FM","g":"FN86tc","lat":46.0971,"lon":-62.38171,"city":"Montague, PE Canada"}
+]

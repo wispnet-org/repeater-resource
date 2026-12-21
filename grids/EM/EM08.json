@@ -1,0 +1,14 @@
+[
+{"c":"K0HAM","f":147.135,"o":0.6,"t":"CC1","m":"DMR","g":"EM08po","lat":38.60555,"lon":-98.69747,"city":"Hoisington, KS, Kansas"},
+{"c":"K0USY","f":444.825,"o":0.6,"t":"CC1","m":"DMR","g":"EM08hv","lat":38.90344,"lon":-99.34369,"city":"Hays, Kansas"},
+{"c":"KB0SJR","f":442.0,"o":5.0,"t":"CC1","m":"DMR","g":"EM08nv","lat":38.88269,"lon":-98.85949,"city":"Russell, Kansas"},
+{"c":"KE0PTS","f":442.075,"o":5.0,"t":"CC1","m":"DMR","g":"EM08oj","lat":38.38634,"lon":-98.76631,"city":"Great Bend, Kansas"},
+{"c":"KE0PTS","f":444.325,"o":5.0,"t":"CC1","m":"DMR","g":"EM08lh","lat":38.30513,"lon":-99.02456,"city":"Pawnee Rock, Kansas"},
+{"c":"KE0PTS","f":444.925,"o":5.0,"t":"100","m":"FM","g":"EM08po","lat":38.60554,"lon":-98.69734,"city":"Beaver, Kansas"},
+{"c":"N7JYS","f":224.28,"o":-1.6,"t":"131.8","m":"FM","g":"EM08nu","lat":38.8707,"lon":-98.86169,"city":"Russell, Ks."},
+{"c":"N7JYS","f":442.45,"o":0.0,"t":"162.2","m":"FM","g":"EM08iw","lat":38.93578,"lon":-99.3086,"city":"Russell, Ks."},
+{"c":"N7JYS","f":442.475,"o":0.0,"t":"131.8","m":"FM","g":"EM08nv","lat":38.88988,"lon":-98.846,"city":"Russell KS."},
+{"c":"N7JYS","f":443.575,"o":5.0,"t":"131.8","m":"FM","g":"EM08nu","lat":38.8707,"lon":-98.86169,"city":"Russell, Ks."},
+{"c":"NX0R","f":147.52,"o":0.0,"t":"100","m":"FM","g":"EM08iv","lat":38.87987,"lon":-99.30862,"city":"Hays/KS"},
+{"c":"NX0R","f":446.0,"o":0.0,"t":"100","m":"FM","g":"EM08iv","lat":38.87985,"lon":-99.30864,"city":"Hays/KS"}
+]

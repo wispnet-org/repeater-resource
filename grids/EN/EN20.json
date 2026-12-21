@@ -1,0 +1,21 @@
+[
+{"c":"K0JKS","f":147.315,"o":0.6,"t":"110.9","m":"FM","g":"EN20eb","lat":40.06224,"lon":-95.60247,"city":"Falls City, NE Courthouse"},
+{"c":"KA0RDE","f":442.25,"o":5.0,"t":"CC1","m":"DMR","g":"EN20pp","lat":40.666,"lon":-94.72129,"city":"Bedford, Iowa"},
+{"c":"KB0NWB","f":442.2,"o":5.0,"t":"043","m":"FM","g":"EN20kq","lat":40.6816,"lon":-95.0927,"city":"Clarinda, Iowa"},
+{"c":"KC0SWG","f":145.22,"o":-0.6,"t":"131.8","m":"FM","g":"EN20af","lat":40.23208,"lon":-95.97139,"city":"HUMBOLDT, NEBRASKA"},
+{"c":"KE0SBX","f":440.6,"o":5.0,"t":"100.0","m":"FM","g":"EN20ni","lat":40.35586,"lon":-94.86871,"city":"Maryville, MO"},
+{"c":"KI0AU","f":147.315,"o":0.6,"t":"210.7","m":"FM","g":"EN20eb","lat":40.06368,"lon":-95.60121,"city":"Falls City, NE"},
+{"c":"KI0AU","f":224.06,"o":-1.6,"t":"88.5","m":"FM","g":"EN20eb","lat":40.06741,"lon":-95.61953,"city":"Falls City, NE"},
+{"c":"KI0AU","f":443.75,"o":5.0,"t":"88.5","m":"FM","g":"EN20eb","lat":40.05676,"lon":-95.59537,"city":"Falls City, NE"},
+{"c":"N0GGU","f":444.475,"o":5.0,"t":"CC7","m":"DMR","g":"EN20nj","lat":40.37563,"lon":-94.85737,"city":"Maryville, Missouri"},
+{"c":"N0NHB","f":145.35,"o":-0.6,"t":"146.2","m":"FM","g":"EN20hk","lat":40.44028,"lon":-95.37776,"city":"Tarkio, MO"},
+{"c":"W0AKY","f":443.0,"o":5.0,"t":"67","m":"FM","g":"EN20bq","lat":40.67657,"lon":-95.85936,"city":"Nebraska City, NE"},
+{"c":"W0BYU","f":146.685,"o":-0.6,"t":"94.8","m":"FM","g":"EN20ni","lat":40.34605,"lon":-94.87239,"city":"Maryville, MO"},
+{"c":"W0BYU","f":147.06,"o":0.6,"t":"","m":"YSF/FM","g":"EN20tl","lat":40.48598,"lon":-94.41519,"city":"Grant City, MO"},
+{"c":"WA0RJR","f":442.8,"o":5.0,"t":"CC1","m":"DMR","g":"EN20bp","lat":40.66588,"lon":-95.84031,"city":"Nebraska City, Nebraska"},
+{"c":"WB0OKX","f":443.075,"o":5.0,"t":"CC7","m":"DMR","g":"EN20xg","lat":40.25517,"lon":-94.01006,"city":"Bethany, Missouri"},
+{"c":"WB0YLA","f":147.075,"o":0.6,"t":"146.2","m":"FM","g":"EN20bf","lat":40.23116,"lon":-95.91283,"city":"Humboldt, NE"},
+{"c":"WB0YLA","f":444.5,"o":5.0,"t":"136.5","m":"FM","g":"EN20du","lat":40.87327,"lon":-95.74685,"city":"Thurman, Iowa"},
+{"c":"WB0YLA/R","f":145.39,"o":-0.6,"t":"136.5","m":"FM","g":"EN20du","lat":40.87327,"lon":-95.74685,"city":"Thurman, IA"},
+{"c":"WI0P","f":440.0,"o":5.0,"t":"CC7","m":"DMR","g":"EN20fk","lat":40.42191,"lon":-95.53458,"city":"Turney, Missouri"}
+]

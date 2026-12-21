@@ -1,0 +1,15 @@
+[
+{"c":"K1HF","f":147.375,"o":0.6,"t":"100.0","m":"FM","g":"FN55wj","lat":45.39618,"lon":-68.13557,"city":"Springfield, ME"},
+{"c":"K1PQ","f":146.4,"o":-0.6,"t":"","m":"FM","g":"FN55kg","lat":45.27144,"lon":-69.11671,"city":"Sebec, ME"},
+{"c":"K1PQ","f":444.95,"o":5.0,"t":"103.5","m":"FM","g":"FN55lh","lat":45.30725,"lon":-69.03397,"city":"Brownville, ME"},
+{"c":"KA1EKS","f":145.25,"o":-0.6,"t":"100","m":"FM","g":"FN55no","lat":45.61896,"lon":-68.85896,"city":"South Twin Lake, ME"},
+{"c":"KA1EKS","f":146.745,"o":-0.6,"t":"100","m":"FM","g":"FN55nn","lat":45.55499,"lon":-68.86472,"city":"Long A Township, ME"},
+{"c":"KA1UMG","f":146.64,"o":-0.6,"t":"82.5","m":"FM","g":"FN55ue","lat":45.1709,"lon":-68.31807,"city":"Saponac, ME"},
+{"c":"KB1UAS","f":145.22,"o":-0.6,"t":"CC12","m":"DMR","g":"FN55ia","lat":45.02415,"lon":-69.29,"city":"Dexter, ME"},
+{"c":"KC1FRJ","f":147.0,"o":0.6,"t":"100.0","m":"YSF/FM","g":"FN55sj","lat":45.387,"lon":-68.46975,"city":"Lincoln Center, ME"},
+{"c":"KC1NOC","f":443.2,"o":5.0,"t":"","m":"YSF/FM","g":"FN55tu","lat":45.87278,"lon":-68.38661,"city":"Sherman, ME"},
+{"c":"KQ1L","f":147.0,"o":0.6,"t":"100","m":"FM","g":"FN55sj","lat":45.387,"lon":-68.46975,"city":"Lincoln Center, ME"},
+{"c":"N1BUG","f":147.105,"o":0.6,"t":"103.5","m":"FM","g":"FN55lh","lat":45.30725,"lon":-69.03397,"city":"Brownville, ME"},
+{"c":"N1ME","f":146.94,"o":-0.6,"t":"88.5","m":"FM","g":"FN55sb","lat":45.04729,"lon":-68.48141,"city":"Greenfield, ME"},
+{"c":"WA1UDP","f":146.88,"o":-0.6,"t":"","m":"FM","g":"FN55sx","lat":45.99644,"lon":-68.44614,"city":"Patten, ME"}
+]

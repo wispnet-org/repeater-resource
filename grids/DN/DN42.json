@@ -1,0 +1,14 @@
+[
+{"c":"AC7TJ","f":147.38,"o":0.6,"t":"100.0","m":"FM","g":"DN42id","lat":42.1492,"lon":-111.2525,"city":"Montpelier, UT"},
+{"c":"AE7TA","f":146.8,"o":-0.6,"t":"88.5","m":"FM","g":"DN42am","lat":42.5158,"lon":-111.9236,"city":"Lava Hot Sp, ID"},
+{"c":"AE7TA","f":449.375,"o":-5.0,"t":"88.5","m":"FM","g":"DN42am","lat":42.5158,"lon":-111.9236,"city":"Lava Hot Spr, ID"},
+{"c":"AG7BL","f":147.12,"o":0.6,"t":"123.0","m":"FM","g":"DN42ih","lat":42.32,"lon":-111.2903,"city":"Montpelier, UT"},
+{"c":"AG7BL","f":447.65,"o":-5.0,"t":"123.0","m":"FM","g":"DN42hf","lat":42.2278,"lon":-111.4006,"city":"Paris, ID"},
+{"c":"K7OGM","f":147.5,"o":0.0,"t":"100","m":"FM","g":"DN42hb","lat":42.04176,"lon":-111.39498,"city":"Fish Haven - Bear Lake, ID USA"},
+{"c":"K7OGM","f":448.45,"o":-5.0,"t":"123.0","m":"FM","g":"DN42hc","lat":42.1136,"lon":-111.3889,"city":"Bear Lake, UT"},
+{"c":"KD7LVE","f":145.25,"o":-0.6,"t":"100.0","m":"FM","g":"DN42nm","lat":42.50845,"lon":-110.91434,"city":"Afton, WY"},
+{"c":"KE7EYY","f":448.75,"o":-5.0,"t":"88.5","m":"FM","g":"DN42cc","lat":42.1219,"lon":-111.7856,"city":"Preston ID, UT"},
+{"c":"KE7LVH","f":146.48,"o":0.0,"t":"100","m":"FM","g":"DN42ij","lat":42.39424,"lon":-111.32458,"city":"Bennington, ID USA"},
+{"c":"N7MSM","f":146.64,"o":-0.6,"t":"114.8","m":"FM","g":"DN42mv","lat":42.90131,"lon":-110.98855,"city":"Star Valley, WY"},
+{"c":"WA7FDR","f":145.21,"o":-0.6,"t":"100.0","m":"FM","g":"DN42am","lat":42.5158,"lon":-111.9239,"city":"Sedgewick, ID"}
+]

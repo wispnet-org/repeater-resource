@@ -1,0 +1,18 @@
+[
+{"c":"AB8Y","f":445.8,"o":0.0,"t":"100.0","m":"FM","g":"EN83bd","lat":43.13146,"lon":-83.83422,"city":"Flushing Twp, MI"},
+{"c":"K8DAC","f":147.24,"o":0.6,"t":"103.5","m":"FM","g":"EN83ak","lat":43.41681,"lon":-83.96763,"city":"Saginaw/Michigan"},
+{"c":"K8DAC","f":224.28,"o":-1.6,"t":"100.0","m":"FM","g":"EN83ak","lat":43.41681,"lon":-83.96763,"city":"Saginaw/Michigan"},
+{"c":"KB8SWR","f":440.5,"o":5.0,"t":"88.5","m":"FM","g":"EN83di","lat":43.33367,"lon":-83.72996,"city":"home node"},
+{"c":"KC8KGZ","f":444.65,"o":5.0,"t":"100.00","m":"FM","g":"EN83fg","lat":43.28141,"lon":-83.52968,"city":"Millington, MI"},
+{"c":"KC8KGZ-L","f":147.1,"o":0.6,"t":"100.00","m":"FM","g":"EN83ca","lat":43.00057,"lon":-83.77374,"city":"Flint, Michigan"},
+{"c":"N8ERL","f":145.33,"o":-0.6,"t":"88.5","m":"FM","g":"EN83ak","lat":43.42004,"lon":-83.94904,"city":"Saginaw, Michigan"},
+{"c":"N8JJO","f":147.52,"o":0.0,"t":"100","m":"FM","g":"EN83sc","lat":43.0846,"lon":-82.4728,"city":"Burtchville MI"},
+{"c":"VE3WHO","f":146.955,"o":-0.6,"t":"0.00","m":"FM","g":"EN83ta","lat":43.0161,"lon":-82.3575,"city":"Sarnia, ON Canada"},
+{"c":"W8ACW","f":147.34,"o":0.6,"t":"100","m":"FM","g":"EN83da","lat":43.0212,"lon":-83.70472,"city":"Flint, Michigan"},
+{"c":"W8ACW","f":444.2,"o":5.0,"t":"107.2","m":"FM","g":"EN83da","lat":43.0212,"lon":-83.70472,"city":"Flint, Michigan"},
+{"c":"W8AX","f":146.86,"o":-0.6,"t":"88.5","m":"YSF/FM","g":"EN83nk","lat":43.4182,"lon":-82.91062,"city":"Sandusky"},
+{"c":"W8CMN","f":147.38,"o":0.6,"t":"88.5","m":"FM","g":"EN83da","lat":43.01617,"lon":-83.69002,"city":"Flint, Michigan"},
+{"c":"W8CMN","f":444.6,"o":5.0,"t":"151.4","m":"FM","g":"EN83da","lat":43.01268,"lon":-83.68767,"city":"Flint, Michigan"},
+{"c":"W8LAP","f":146.62,"o":-0.6,"t":"100.0","m":"FM","g":"EN83ib","lat":43.04382,"lon":-83.26263,"city":"Lapeer, Michigan"},
+{"c":"WA2KJC","f":446.5,"o":-5.0,"t":"107.2","m":"FM","g":"EN83dd","lat":43.16294,"lon":-83.72699,"city":"Clio, Michigan"}
+]

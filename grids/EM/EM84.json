@@ -1,0 +1,19 @@
+[
+{"c":"K4MDI","f":438.1,"o":0.0,"t":"91.5","m":"FM","g":"EM84mp","lat":34.65381,"lon":-82.99443,"city":"Seneca, SC"},
+{"c":"K4MDI","f":440.7,"o":0.0,"t":"91.5","m":"FM","g":"EM84mp","lat":34.65381,"lon":-82.99443,"city":"Seneca, SC"},
+{"c":"KA3JIJ","f":145.31,"o":-0.6,"t":"CC1","m":"DMR","g":"EM84ma","lat":34.0,"lon":-83.0,"city":"Gainesville, Georgia"},
+{"c":"KO4MZ","f":145.43,"o":0.6,"t":"CC1","m":"DMR","g":"EM84vw","lat":34.93814,"lon":-82.22721,"city":"Greer, South Carolina"},
+{"c":"KZ4FOX","f":440.6625,"o":5.0,"t":"CC5","m":"DMR","g":"EM84ha","lat":34.01104,"lon":-83.35571,"city":"Athens, Georgia"},
+{"c":"KZ4FOX","f":442.375,"o":5.0,"t":"CC1","m":"DMR","g":"EM84ha","lat":34.01104,"lon":-83.34276,"city":"Athens, Georgia"},
+{"c":"N4BAF","f":147.53,"o":0.0,"t":"0.00","m":"FM","g":"EM84st","lat":34.80681,"lon":-82.44029,"city":"Greenville, SC USA"},
+{"c":"N5GI","f":430.125,"o":0.0,"t":"127.3","m":"FM","g":"EM84vs","lat":34.7601,"lon":-82.2077,"city":"Simpsonville, SC USA"},
+{"c":"W4CMB","f":443.2,"o":5.0,"t":"CC1","m":"DMR","g":"EM84kk","lat":34.452,"lon":-83.11074,"city":"Carnesville, Georgia"},
+{"c":"W4KIP","f":444.9375,"o":5.0,"t":"CC1","m":"DMR","g":"EM84aa","lat":34.0,"lon":-84.0,"city":"Atlanta, Georgia"},
+{"c":"W4NGT","f":147.21,"o":0.6,"t":"100.0","m":"FM","g":"EM84au","lat":34.87297,"lon":-83.93761,"city":"Blairsville, GA"},
+{"c":"W4PFT","f":444.1125,"o":5.0,"t":"CC1","m":"DMR","g":"EM84jj","lat":34.3792,"lon":-83.22754,"city":"Carnesville, Georgia"},
+{"c":"WR4SC","f":145.37,"o":-0.6,"t":"123.0","m":"FM","g":"EM84tw","lat":34.94123,"lon":-82.41068,"city":"Greenville, SC"},
+{"c":"WR4SC","f":441.625,"o":5.0,"t":"91.5","m":"FM","g":"EM84we","lat":34.1954,"lon":-82.16179,"city":"Greenwood, SC"},
+{"c":"WR4SC","f":441.675,"o":5.0,"t":"91.5","m":"FM","g":"EM84tw","lat":34.94123,"lon":-82.41068,"city":"Greenville, SC"},
+{"c":"WX4PG","f":224.4,"o":-1.6,"t":"131.8","m":"FM","g":"EM84qv","lat":34.90037,"lon":-82.6599,"city":"Pickens, SC"},
+{"c":"WX4PG","f":443.45,"o":5.0,"t":"127.3","m":"FM","g":"EM84qv","lat":34.90037,"lon":-82.65989,"city":"Pickens, SC"}
+]

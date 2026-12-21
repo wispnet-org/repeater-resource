@@ -1,0 +1,19 @@
+[
+{"c":"K0PPE","f":145.23,"o":-0.6,"t":"131.8","m":"FM","g":"EN27ma","lat":47.0,"lon":-95.0,"city":"North West, MN"},
+{"c":"KB0MM","f":145.45,"o":-0.6,"t":"0.0","m":"FM","g":"EN27oo","lat":47.6,"lon":-94.82,"city":"Bemidji, MN"},
+{"c":"KC0FTV","f":442.225,"o":5.0,"t":"118.8","m":"FM","g":"EN27lp","lat":47.65,"lon":-95.07,"city":"Pinewood, MN"},
+{"c":"KC0FTV","f":443.225,"o":5.0,"t":"CC6","m":"DMR","g":"EN27nm","lat":47.5405,"lon":-94.8958,"city":"Bemidji, Minnesota"},
+{"c":"KC0FTV","f":443.5,"o":5.0,"t":"CC6","m":"DMR","g":"EN27nm","lat":47.54046,"lon":-94.89579,"city":"Pinewood, Minnesota"},
+{"c":"KC0OQR","f":145.39,"o":-0.6,"t":"CC13","m":"DMR","g":"EN27ol","lat":47.47,"lon":-94.83,"city":"Bemidji, MN"},
+{"c":"KC0OQR","f":147.9,"o":-0.6,"t":"CC13","m":"DMR","g":"EN27ol","lat":47.46684,"lon":-94.82758,"city":"Bemidji, Minnesota"},
+{"c":"KI6PHB","f":438.13,"o":0.0,"t":"100.0","m":"FM","g":"EN27ln","lat":47.57034,"lon":-95.0347,"city":"Bemidji, MN USA"},
+{"c":"NA0H","f":446.525,"o":-5.0,"t":"118.8","m":"FM","g":"EN27jr","lat":47.74032,"lon":-95.18484,"city":"Debs, Minnesota"},
+{"c":"NI0K","f":444.21875,"o":5.0,"t":"CC6","m":"DMR","g":"EN27ks","lat":47.76,"lon":-95.16,"city":"Shevlin, MN"},
+{"c":"NI0K","f":444.95,"o":5.0,"t":"123.0","m":"FM","g":"EN27ol","lat":47.47,"lon":-94.82,"city":"Bemidji, MN"},
+{"c":"W0BJI","f":146.73,"o":-0.6,"t":"123.0","m":"FM","g":"EN27ol","lat":47.47,"lon":-94.82,"city":"Bemidji, MN"},
+{"c":"W0BJI","f":147.105,"o":0.6,"t":"123.0","m":"FM","g":"EN27ks","lat":47.76,"lon":-95.16,"city":"Debs, MN"},
+{"c":"W0BJI","f":147.27,"o":0.6,"t":"123.0","m":"FM","g":"EN27em","lat":47.52,"lon":-95.6,"city":"Lengby, MN"},
+{"c":"W0BJI","f":147.345,"o":0.6,"t":"123.0","m":"FM","g":"EN27sx","lat":47.97,"lon":-94.45,"city":"Kelliher, MN"},
+{"c":"W0BJI","f":444.025,"o":5.0,"t":"71.9","m":"FM","g":"EN27ol","lat":47.48,"lon":-94.83,"city":"Bemidji, MN"},
+{"c":"WA0IUJ","f":147.18,"o":0.6,"t":"82.5","m":"FM","g":"EN27ol","lat":47.47,"lon":-94.82,"city":"Bemidji, MN"}
+]

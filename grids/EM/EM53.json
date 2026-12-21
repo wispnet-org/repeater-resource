@@ -1,0 +1,14 @@
+[
+{"c":"AD5HM","f":440.55,"o":5.0,"t":"CC1","m":"DMR","g":"EM53ol","lat":33.47595,"lon":-88.82113,"city":"Starkville, Mississippi"},
+{"c":"K4CR","f":146.685,"o":-0.6,"t":"77","m":"FM","g":"EM53xg","lat":33.2739,"lon":-88.0667,"city":"Carrollton, Alabama"},
+{"c":"K5DY","f":444.325,"o":5.0,"t":"CC1","m":"DMR","g":"EM53ll","lat":33.49977,"lon":-89.07086,"city":"Maben, Mississippi"},
+{"c":"KB5ZEA","f":146.85,"o":-0.6,"t":"79.7","m":"FM","g":"EM53eb","lat":33.05587,"lon":-89.58527,"city":"Kosciusko, MS"},
+{"c":"KB5ZEA","f":444.675,"o":5.0,"t":"79.7","m":"FM","g":"EM53eb","lat":33.05587,"lon":-89.58527,"city":"Kosciusko, MS"},
+{"c":"KC4UG","f":145.43,"o":-0.6,"t":"110.9","m":"FM","g":"EM53ws","lat":33.75705,"lon":-88.10892,"city":"Vernon, Alabama"},
+{"c":"KC4UG","f":444.5,"o":5.0,"t":"","m":"FM","g":"EM53ws","lat":33.7571,"lon":-88.1089,"city":"Vernon, Alabama"},
+{"c":"KD5FRY","f":441.9,"o":5.0,"t":"CC1","m":"DMR","g":"EM53po","lat":33.58532,"lon":-88.73165,"city":"West Point, Mississippi"},
+{"c":"KD5YBU","f":146.895,"o":-0.6,"t":"141.3","m":"FM","g":"EM53mv","lat":33.89424,"lon":-88.99791,"city":"Houston, MS"},
+{"c":"WB5TZN","f":147.12,"o":0.6,"t":"136.5","m":"FM","g":"EM53jh","lat":33.31012,"lon":-89.17284,"city":"Ackerman, MS"},
+{"c":"WB5TZN","f":147.27,"o":6.0,"t":"CC4","m":"DMR","g":"EM53rt","lat":33.83217,"lon":-88.54167,"city":"Aberdeen, Mississippi"},
+{"c":"WB5TZN","f":444.45,"o":5.0,"t":"210.7","m":"FM","g":"EM53rt","lat":33.82512,"lon":-88.54366,"city":"Aberdeen, MS"}
+]

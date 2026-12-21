@@ -1,0 +1,14 @@
+[
+{"c":"K0TFT","f":146.97,"o":-0.6,"t":"110.9","m":"FM","g":"EN12tl","lat":42.49668,"lon":-96.40588,"city":"Sioux City"},
+{"c":"K9NHP","f":443.75,"o":5.0,"t":"110.9","m":"FM","g":"EN12sl","lat":42.47248,"lon":-96.42279,"city":"South Sioux City, NE"},
+{"c":"K9NHP","f":446.0,"o":0.0,"t":"0","m":"FM","g":"EN12tl","lat":42.47398,"lon":-96.39944,"city":"South Sioux City, NE"},
+{"c":"KI0EO","f":444.25,"o":5.0,"t":"CC1","m":"DMR","g":"EN12vs","lat":42.7724,"lon":-96.1742,"city":"Le Mars, Iowa"},
+{"c":"KI0EO","f":444.625,"o":5.0,"t":"CC1","m":"DMR","g":"EN12vs","lat":42.7724,"lon":-96.1742,"city":"Sioux City, Iowa"},
+{"c":"KI0EO","f":444.675,"o":5.0,"t":"110.9","m":"FM","g":"EN12vs","lat":42.77227,"lon":-96.17415,"city":"Le Mars, IA"},
+{"c":"KI0KO","f":444.4,"o":5.0,"t":"CC1","m":"DMR","g":"EN12sm","lat":42.5057,"lon":-96.4364,"city":"Sioux City, Iowa"},
+{"c":"KS0F","f":443.575,"o":5.0,"t":"110.9","m":"FM","g":"EN12vg","lat":42.285,"lon":-96.215,"city":"Sioux City, IA USA"},
+{"c":"W0OFK","f":146.73,"o":-0.6,"t":"131.8","m":"YSF/FM","g":"EN12ia","lat":42.01767,"lon":-97.31689,"city":"Norfolk, Nebraska"},
+{"c":"W0OFK","f":146.835,"o":-0.6,"t":"131.8","m":"FM","g":"EN12ia","lat":42.0192,"lon":-97.31877,"city":"Norfolk, Nebraska"},
+{"c":"W0OFK","f":442.6,"o":5.0,"t":"","m":"FM","g":"EN12ia","lat":42.01767,"lon":-97.31689,"city":"Norfolk, Nebraska"},
+{"c":"W0OFK","f":444.25,"o":5.0,"t":"88.5","m":"FM","g":"EN12ia","lat":42.0192,"lon":-97.31877,"city":"Norfolk, Nebraska"}
+]

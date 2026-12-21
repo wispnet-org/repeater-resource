@@ -1,0 +1,11 @@
+[
+{"c":"XE1BST","f":146.97,"o":-0.6,"t":"77.0","m":"FM","g":"DL90jj","lat":20.405,"lon":-101.2456,"city":"IRAPUATO, GTO Mexico"},
+{"c":"XE1BST","f":147.18,"o":0.0,"t":"77","m":"FM","g":"DL90gq","lat":20.67919,"lon":-101.41674,"city":"IRAPUATO, GTO Mexico"},
+{"c":"XE1CLE","f":147.0,"o":0.6,"t":"88.5","m":"FM","g":"DL90om","lat":20.53944,"lon":-100.81055,"city":"Celaya, GTO Mexico"},
+{"c":"XE1CRG","f":147.0,"o":0.6,"t":"88.5","m":"FM","g":"DL90nj","lat":20.39967,"lon":-100.88258,"city":"Celaya, Mexico"},
+{"c":"XE1CRG","f":147.33,"o":0.0,"t":"100","m":"FM","g":"DL90gq","lat":20.68382,"lon":-101.41674,"city":"Irapuato-Leon-Salamanca, GTO Mexico"},
+{"c":"XE1CRG","f":433.0375,"o":5.0,"t":"88.5","m":"FM","g":"DL90mi","lat":20.33799,"lon":-100.97051,"city":"Celaya, Mexico"},
+{"c":"XE1GSY","f":438.0125,"o":-5.0,"t":"CC1","m":"DMR","g":"DL90tm","lat":20.52975,"lon":-100.36126,"city":"Queretaro, Mexico, Queretaro"},
+{"c":"XE1RCQ","f":146.82,"o":-0.6,"t":"85.4","m":"FM","g":"DL90tm","lat":20.529,"lon":-100.36,"city":"Queretaro, QRO Mexico"},
+{"c":"XE3ITN / KJ5ITN","f":432.5,"o":0.0,"t":"127.3","m":"FM","g":"DL90om","lat":20.5276,"lon":-100.81064,"city":"Celaya,Guanajuato, Mexico"}
+]
